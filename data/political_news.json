@@ -1,15 +1,28 @@
 [
   {
-    "id": "27e95d03f84a",
-    "title_en": "Eight European countries call on Palestinian Authority to hold elections",
+    "id": "56aae917ad98",
+    "title_en": "Israeli settler industries in West Bank strangling the Palestinian economy",
     "title_ar": "",
-    "excerpt_en": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+    "excerpt_en": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
     "excerpt_ar": "",
     "source": "Al Jazeera",
     "source_region": "international",
     "statement_type": "media_report",
-    "timestamp": "2026-11-29T04:40:10+00:00",
-    "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+    "timestamp": "2026-11-29T10:29:24+00:00",
+    "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "59c50e5a77d3",
+    "title_en": "Spanish journalist assaulted by Israeli settlers",
+    "title_ar": "",
+    "excerpt_en": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while reporting on settler violence in the West Bank.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-11-29T09:39:27+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -75,19 +88,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-11-27T12:39:39+00:00",
     "url": "https://reliefweb.int/report/guinea-bissau/wfp-guinea-bissau-country-brief-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "a63824d38ea5",
-    "title_en": "World: Protection and Solutions cannot wait: UNHCR launches $7.1 billion Global Appeal for 2027",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                                              <p>GENEVA – UNHCR, the UN Refugee Agency, has just released its <a href=\"https://reliefweb.int/report/world/unhcr-global-appeal-2027\">2027 Global Appe",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-11-27T11:33:08+00:00",
-    "url": "https://reliefweb.int/report/world/protection-and-solutions-cannot-wait-unhcr-launches-71-billion-global-appeal-2027",
     "credibility": "medium"
   },
   {
