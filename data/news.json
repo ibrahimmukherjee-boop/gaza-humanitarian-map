@@ -1,31 +1,13 @@
 [
   {
-    "id": "1cabdefe9b8f",
-    "title_en": "WFP Rwanda Country Brief November 2026",
+    "id": "331d4ae3fc37",
+    "title_en": "Brazil: Latin America & The Caribbean Weekly Situation Update as of 27 November 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Rwanda</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/40/ae406897-e369-472c-ad7f-a90aa867083e.png\" /></p>\n                        <",
+    "excerpt_en": "<div class=\"tag country\">Countries: Brazil, Ecuador, Guatemala, Haiti, Honduras</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/publi",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-11-30T07:28:29+00:00",
-    "url": "https://reliefweb.int/report/rwanda/wfp-rwanda-country-brief-november-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0615e81346ce",
-    "title_en": "Mozambique: Humanitarian Snapshot, as of October 2026 [ENG/PT]",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b3/c3/b3c3c38e-4a21-450a",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T07:11:00+00:00",
-    "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-october-2026-engpt",
+    "timestamp": "2026-11-30T15:01:57+00:00",
+    "url": "https://reliefweb.int/report/brazil/latin-america-caribbean-weekly-situation-update-27-november-2026",
     "tags": [
       "humanitarian"
     ],
@@ -35,16 +17,16 @@
     "credibility": "high"
   },
   {
-    "id": "4a595c93822c",
-    "title_en": "WFP Burundi Country Brief, November 2026",
+    "id": "3905035078a0",
+    "title_en": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Burundi</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/8f/f18f7ac3-4d6b-4840-94d4-756307106b86.png\" /></p>\n                        ",
+    "excerpt_en": "<div class=\"tag country\">Countries: Nigeria, Cameroon, Chad, Niger</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f4/e5/f4e581ff-656e-5a9c-814c-54ac2b03f41",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-11-30T06:59:23+00:00",
-    "url": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-november-2026",
+    "timestamp": "2026-11-30T13:03:36+00:00",
+    "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
     "tags": [
-      "aid",
+      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -53,14 +35,32 @@
     "credibility": "high"
   },
   {
-    "id": "0e86a74be9f5",
-    "title_en": "oPt: MSF condemns Israeli drone strike that killed two staff working in Gaza City clinic",
+    "id": "68fea35ce283",
+    "title_en": "UNHCR Lake Chad Basin: Nigerian Refugees & Repatriation Overview - 1 November 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Médecins Sans Frontières</div>\n                                                                                              <p>Statement | 28 November 2026</p>\n<p>We are outraged by the killing last night of two Médecins Sans Frontières (MSF) staff members, ",
+    "excerpt_en": "<div class=\"tag country\">Countries: Nigeria, Cameroon, Chad, Niger</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/1c/161c9cc8-2634-5d73-8be7-92307e1031e",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-11-30T02:42:01+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city-clinic",
+    "timestamp": "2026-11-30T13:03:28+00:00",
+    "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "1fb1b901c008",
+    "title_en": "World: Humanity, Solidarity and Subsidiarity in a Time of Humanitarian Contraction",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Caritas</div>\n                                                                                              <p><em>By Alistair Dutton, Secretary General of Caritas Internationalis, and Karam Abi Yazbeck, Caritas Middle East and North Africa Regional Coordinator</em></p>\n<p>The global",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T13:03:05+00:00",
+    "url": "https://reliefweb.int/report/world/humanity-solidarity-and-subsidiarity-time-humanitarian-contraction",
     "tags": [
       "humanitarian"
     ],
@@ -70,31 +70,14 @@
     "credibility": "high"
   },
   {
-    "id": "55432a350f1a",
-    "title_en": "UNICEF Haiti Humanitarian Situation Report No. 3 - July-September 2026",
+    "id": "5eaf70472566",
+    "title_en": "World: Caritas in a Changing Humanitarian System",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/b4/6db469c3-e1c1-4b8b-959f-c27e344ed697.png\" /></p>\n          ",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Caritas</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/7f/577f71fe-49da-41a3-91bb-7f3a780e6e31.png\" /></p>\n                        <p>Please refer",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-11-30T02:06:39+00:00",
-    "url": "https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-situation-report-no-3-july-september-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b178152b80b0",
-    "title_en": "oPt: UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 27 November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/de/1b/de1b4c49-9c7d-4b16-9fca-ea1c2fc949",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T01:41:23+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-27-november-2026",
+    "timestamp": "2026-11-30T12:03:06+00:00",
+    "url": "https://reliefweb.int/report/world/caritas-changing-humanitarian-system",
     "tags": [
       "humanitarian"
     ],
