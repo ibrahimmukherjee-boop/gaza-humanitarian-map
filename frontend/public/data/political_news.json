@@ -1,15 +1,41 @@
 [
   {
-    "id": "13d14b6cbdd1",
-    "title_en": "War of words: Israel’s ‘Jewish terrorism’ debate",
+    "id": "a7d0fc1159b9",
+    "title_en": "Israel to seek death penalty for Palestinian in first case under new law",
     "title_ar": "",
-    "excerpt_en": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+    "excerpt_en": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-11-30T02:04:11+00:00",
+    "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "726b6a6cd330",
+    "title_en": "WFP Algeria Country Brief, November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Algeria</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/9c/c09c4edf-96c7-4330-b799-1f773056e15c.png\" /></p>\n                        <p>Please refer to the attached file",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-11-30T00:56:01+00:00",
+    "url": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-november-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "3bd882010238",
+    "title_en": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+    "title_ar": "",
+    "excerpt_en": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
     "excerpt_ar": "",
     "source": "Al Jazeera",
     "source_region": "international",
     "statement_type": "media_report",
-    "timestamp": "2026-11-29T19:30:23+00:00",
-    "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+    "timestamp": "2026-11-30T00:02:34+00:00",
+    "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -39,16 +65,16 @@
     "credibility": "high"
   },
   {
-    "id": "a19cdfef913b",
-    "title_en": "Angola: Southern Africa and Indian Ocean (SAIO) region | Food insecurity (October 2026 – May 2027) - DG ECHO Daily Map | 27/11/2026",
+    "id": "4dea819cda09",
+    "title_en": "Madagascar: Southern Africa and Indian Ocean (SAIO) region | Food insecurity (October 2026 – May 2027) - DG ECHO Daily Map | 27/11/2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Angola, Lesotho, Madagascar, Mozambique, Malawi, Eswatini, Zambia, Zimbabwe</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"h",
+    "excerpt_en": "<div class=\"tag country\">Countries: Madagascar, Angola, Eswatini, Lesotho, Malawi, Mozambique, Zambia, Zimbabwe</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><im",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "source_region": "international",
     "statement_type": "military_announcement",
     "timestamp": "2026-11-27T16:17:25+00:00",
-    "url": "https://reliefweb.int/map/angola/southern-africa-and-indian-ocean-saio-region-food-insecurity-october-2026-may-2027-dg-echo-daily-map-27112026",
+    "url": "https://reliefweb.int/map/madagascar/southern-africa-and-indian-ocean-saio-region-food-insecurity-october-2026-may-2027-dg-echo-daily-map-27112026",
     "credibility": "medium"
   },
   {
@@ -75,32 +101,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-11-27T14:00:34+00:00",
     "url": "https://reliefweb.int/report/world/leadership-humanitarian-action-handbook-humanitarian-coordinators-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "b9b5b587ebfa",
-    "title_en": "World: AI and M&E in humanitarian action",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: ALNAP</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/46/37/463755e2-70ed-46d6-bc40-fc2d6adc4520.png\" /></p>\n                        <p>Please refer t",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-11-27T13:53:00+00:00",
-    "url": "https://reliefweb.int/report/world/ai-and-me-humanitarian-action",
-    "credibility": "medium"
-  },
-  {
-    "id": "8d977deb49b0",
-    "title_en": "Guinea-Bissau: WFP Guinea Bissau Country Brief, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Guinea-Bissau</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b9/e1/b9e14d50-1a0e-4394-bd52-69b76fce027f.png\" /></p>\n                  ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-11-27T12:39:39+00:00",
-    "url": "https://reliefweb.int/report/guinea-bissau/wfp-guinea-bissau-country-brief-november-2026",
     "credibility": "medium"
   },
   {
