@@ -1,5 +1,39 @@
 [
   {
+    "id": "55432a350f1a",
+    "title_en": "UNICEF Haiti Humanitarian Situation Report No. 3 - July-September 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/b4/6db469c3-e1c1-4b8b-959f-c27e344ed697.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T02:06:39+00:00",
+    "url": "https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-situation-report-no-3-july-september-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "b178152b80b0",
+    "title_en": "oPt: UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 27 November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/de/1b/de1b4c49-9c7d-4b16-9fca-ea1c2fc949",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T01:41:23+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-27-november-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "726b6a6cd330",
     "title_en": "WFP Algeria Country Brief, November 2026",
     "title_ar": "",
@@ -46,59 +80,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
     "tags": [
       "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "4dea819cda09",
-    "title_en": "Madagascar: Southern Africa and Indian Ocean (SAIO) region | Food insecurity (October 2026 – May 2027) - DG ECHO Daily Map | 27/11/2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Madagascar, Angola, Eswatini, Lesotho, Malawi, Mozambique, Zambia, Zimbabwe</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><im",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-27T16:17:25+00:00",
-    "url": "https://reliefweb.int/map/madagascar/southern-africa-and-indian-ocean-saio-region-food-insecurity-october-2026-may-2027-dg-echo-daily-map-27112026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "02c570310874",
-    "title_en": "Venezuela: Humanitarian Response - Who does what, where, when and for whom? (As of 31 October 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/60/c1/60c15196-4f3",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-27T15:41:19+00:00",
-    "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-humanitarian-response-who-does-what-where-when-and-whom-31-october-2026",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "979d11be1f9f",
-    "title_en": "World: Leadership in Humanitarian Action: Handbook for Humanitarian Coordinators, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Inter-Agency Standing Committee</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/1d/ce1d5b62-9718-46e0-8e59-672d45d2ffbb.png\" /></p>\n               ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-27T14:00:34+00:00",
-    "url": "https://reliefweb.int/report/world/leadership-humanitarian-action-handbook-humanitarian-coordinators-november-2026",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
