@@ -1,5 +1,75 @@
 [
   {
+    "id": "1cabdefe9b8f",
+    "title_en": "WFP Rwanda Country Brief November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Rwanda</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/40/ae406897-e369-472c-ad7f-a90aa867083e.png\" /></p>\n                        <",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T07:28:29+00:00",
+    "url": "https://reliefweb.int/report/rwanda/wfp-rwanda-country-brief-november-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0615e81346ce",
+    "title_en": "Mozambique: Humanitarian Snapshot, as of October 2026 [ENG/PT]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b3/c3/b3c3c38e-4a21-450a",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T07:11:00+00:00",
+    "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-october-2026-engpt",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "4a595c93822c",
+    "title_en": "WFP Burundi Country Brief, November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Burundi</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/8f/f18f7ac3-4d6b-4840-94d4-756307106b86.png\" /></p>\n                        ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T06:59:23+00:00",
+    "url": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-november-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0e86a74be9f5",
+    "title_en": "oPt: MSF condemns Israeli drone strike that killed two staff working in Gaza City clinic",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Médecins Sans Frontières</div>\n                                                                                              <p>Statement | 28 November 2026</p>\n<p>We are outraged by the killing last night of two Médecins Sans Frontières (MSF) staff members, ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-11-30T02:42:01+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city-clinic",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "55432a350f1a",
     "title_en": "UNICEF Haiti Humanitarian Situation Report No. 3 - July-September 2026",
     "title_ar": "",
@@ -26,42 +96,6 @@
     "timestamp": "2026-11-30T01:41:23+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-27-november-2026",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "726b6a6cd330",
-    "title_en": "WFP Algeria Country Brief, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Algeria</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/9c/c09c4edf-96c7-4330-b799-1f773056e15c.png\" /></p>\n                        <p>Please refer to the attached file",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T00:56:01+00:00",
-    "url": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-november-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "f59a4aff6d1f",
-    "title_en": "WFP Libya Market Price Monitoring, October 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Libya</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/35/d735a008-c95c-4d6d-97c7-ec32f0c39c8a.png\" /></p>\n                        <p>Please refer to the attached file.<",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-29T13:26:21+00:00",
-    "url": "https://reliefweb.int/report/libya/wfp-libya-market-price-monitoring-october-2026",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -259,23 +293,6 @@
       "Gaza Strip"
     ],
     "credibility": "high"
-  },
-  {
-    "id": "5620f6e48424",
-    "title_en": "Israeli attacks have turned Gaza into 'toxic wasteland', Oxfam says",
-    "title_ar": "",
-    "excerpt_en": "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-11-23T17:07:25+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
   },
   {
     "id": "c3557b942b48",
