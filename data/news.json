@@ -17,6 +17,59 @@
     "credibility": "medium"
   },
   {
+    "id": "2461433a4ee5",
+    "title_en": "World: Speaking Remarks for Séverine Rey, OCHA MENA Regional Head of Office at the Regional Launch of the Call to Action on Adolescent Girls' Reproductive Health and Rights in Crisis, 30 November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b2/b7/b2b78f8e-625f-4d65-a367-dd7a20a10ce2.png\" /></p>\n                        <p>P",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-01T06:10:59+00:00",
+    "url": "https://reliefweb.int/report/world/speaking-remarks-severine-rey-ocha-mena-regional-head-office-regional-launch-call-action-adolescent-girls-reproductive-health-and-rights-crisis-30-november-2026",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "698ab52ce552",
+    "title_en": "UNICEF FAST FACTS: World AIDS Day [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ca/61/ca61ac6a-4b7b-4eb5-adbb-3b9ccc9e8fac.png\" /></p>\n                        <p>P",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-01T05:03:05+00:00",
+    "url": "https://reliefweb.int/report/world/unicef-fast-facts-world-aids-day-enar",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "d96b715703a9",
+    "title_en": "ICRC Vice-President: Anti-Personnel Mine Ban Convention a shared responsibility for a mine-free world",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p><strong>Speech delivered by Mr Jurg Lauber, vice-president of the International Committee of the Red Cross (ICRC), at the 23rd Meeting of St",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-01T04:27:08+00:00",
+    "url": "https://reliefweb.int/report/world/icrc-vice-president-anti-personnel-mine-ban-convention-shared-responsibility-mine-free-world",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "88c014b601bc",
     "title_en": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
     "title_ar": "",
@@ -190,23 +243,6 @@
     "credibility": "high"
   },
   {
-    "id": "4eb30bb6f3aa",
-    "title_en": "Protesters call on Israel to free Palestinian student held without charge",
-    "title_ar": "",
-    "excerpt_en": "Mahdi Tunsi, 26, was taken from his university dormitory earlier this month and has since been held without charge.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-11-25T10:03:42+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cw62p8z9edjlo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
-  },
-  {
     "id": "d9b8c7e23ec7",
     "title_en": "Today's top news: Ukraine, Yemen, Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo",
     "title_ar": "",
@@ -222,24 +258,6 @@
       "Gaza Strip"
     ],
     "credibility": "high"
-  },
-  {
-    "id": "7d8af312f783",
-    "title_en": "Israeli air strike kills Hamas internal security chief in Gaza",
-    "title_ar": "",
-    "excerpt_en": "Naeem Abu Nahel, who had been in the post for two months, is among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-11-24T15:35:53+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
   },
   {
     "id": "c3557b942b48",
