@@ -1,5 +1,22 @@
 [
   {
+    "id": "13b0ba75607b",
+    "title_en": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+    "title_ar": "",
+    "excerpt_en": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "timestamp": "2026-12-01T06:12:20+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "medium"
+  },
+  {
     "id": "88c014b601bc",
     "title_en": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
     "title_ar": "",
@@ -34,41 +51,6 @@
     "credibility": "medium"
   },
   {
-    "id": "62d81d2589cc",
-    "title_en": "oPt: الشمس ستواصل الإشراق",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Development Programme</div>\n                                                  <p>Please refer to the attached files.</p>\n                        <h2>كيف تساعد المساندة القانونية والنفسية والاجتماعية امرأة فلسطينية على استعادة صوتها ورسم ملامح مستقبلها.</h2",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T18:28:16+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/alshms-stwasl-alashraq",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "29d6c23ea1aa",
-    "title_en": "oPt: Gaza | UCPM and EU humanitarian aid response - DG ECHO Daily Map | 30/11/2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                            <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T17:17:21+00:00",
-    "url": "https://reliefweb.int/map/occupied-palestinian-territory/gaza-ucpm-and-eu-humanitarian-aid-response-dg-echo-daily-map-30112026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "4546a21711eb",
     "title_en": "UN relief chief urges Security Council action to prevent further suffering in the Occupied Palestinian Territory",
     "title_ar": "",
@@ -77,110 +59,6 @@
     "source": "OCHA",
     "timestamp": "2026-11-30T16:49:03+00:00",
     "url": "https://www.unocha.org/news/un-relief-chief-urges-security-council-action-prevent-further-suffering-occupied-palestinian",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "d4d36938e619",
-    "title_en": "Benue State, Nigeria Standard Operating Procedures For prevention of and response to Gender-Based Violence In Humanitarian and Development Operations",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Nigeria</div>\n                                      <div class=\"tag source\">Source: Gender Based Violence Area of Responsibility</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/c1/28c1de2f-01b1-44aa-ad4c-25ef786c9992.png\" /></p>\n                        <p>Please re",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T16:40:33+00:00",
-    "url": "https://reliefweb.int/report/nigeria/benue-state-nigeria-standard-operating-procedures-prevention-and-response-gender-based-violence-humanitarian-and-development-operations",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "331d4ae3fc37",
-    "title_en": "Brazil: Latin America & The Caribbean Weekly Situation Update as of 27 November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Brazil, Ecuador, Guatemala, Haiti, Honduras</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/publi",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T15:01:57+00:00",
-    "url": "https://reliefweb.int/report/brazil/latin-america-caribbean-weekly-situation-update-27-november-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "3905035078a0",
-    "title_en": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Nigeria, Cameroon, Chad, Niger</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f4/e5/f4e581ff-656e-5a9c-814c-54ac2b03f41",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T13:03:36+00:00",
-    "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "68fea35ce283",
-    "title_en": "UNHCR Lake Chad Basin: Nigerian Refugees & Repatriation Overview - 1 November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Nigeria, Cameroon, Chad, Niger</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/1c/161c9cc8-2634-5d73-8be7-92307e1031e",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T13:03:28+00:00",
-    "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "1fb1b901c008",
-    "title_en": "World: Humanity, Solidarity and Subsidiarity in a Time of Humanitarian Contraction",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Caritas</div>\n                                                                                              <p><em>By Alistair Dutton, Secretary General of Caritas Internationalis, and Karam Abi Yazbeck, Caritas Middle East and North Africa Regional Coordinator</em></p>\n<p>The global",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T13:03:05+00:00",
-    "url": "https://reliefweb.int/report/world/humanity-solidarity-and-subsidiarity-time-humanitarian-contraction",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "5eaf70472566",
-    "title_en": "World: Caritas in a Changing Humanitarian System",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Caritas</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/7f/577f71fe-49da-41a3-91bb-7f3a780e6e31.png\" /></p>\n                        <p>Please refer",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-11-30T12:03:06+00:00",
-    "url": "https://reliefweb.int/report/world/caritas-changing-humanitarian-system",
     "tags": [
       "humanitarian"
     ],
