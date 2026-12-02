@@ -1,13 +1,13 @@
 [
   {
-    "id": "d5212695f286",
-    "title_en": "oPt: Gender-based Violence Trends Analysis: Gaza (July to September 2026)",
+    "id": "d815f3cd80d3",
+    "title_en": "oPt: Interim Gaza Debris Management Strategy and Action Plan l Version 2.5 November 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: Gender Based Violence Area of Responsibility, Protection Cluster, United Nations Population Fund</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumb",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Environment Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/14/36146268-23db-45fa-9de1-011b71298d0c.png\" /></",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-02T02:08:23+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gender-based-violence-trends-analysis-gaza-july-september-2026",
+    "timestamp": "2026-12-02T13:36:48+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/interim-gaza-debris-management-strategy-and-action-plan-l-version-25-november-2026",
     "tags": [
       "humanitarian"
     ],
@@ -17,15 +17,52 @@
     "credibility": "high"
   },
   {
-    "id": "b09f3255fec0",
-    "title_en": "oPt: Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the Middle East situation, 30 November 2026",
+    "id": "1abff8a2a991",
+    "title_en": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                              <p><em>As delivered</em></p>\n<p>Thank you, Madam President, and thank you for the opportunity to brief y",
+    "excerpt_en": "<div class=\"tag country\">Countries: Jordan, Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/24/43/2443c23a-b978-5bc9-8787-46ae7524909e.",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-01T20:20:22+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-middle-east-situation-30-november-2026",
+    "timestamp": "2026-12-02T12:03:09+00:00",
+    "url": "https://reliefweb.int/report/jordan/health-access-and-utilization-survey-haus-2026-among-syrian-refugees-living-host-communities-jordan-october-2026",
     "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "a8673fa5629f",
+    "title_en": "oPt: Days after Oxfam warning, Gaza floods see raw sewage engulf tents and threaten water supplies | Oxfam International",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Oxfam</div>\n                                                                                                                <p>This morning, Oxfam received confirmation from the Gaza water utility, Coastal Municipalities Water Utility (CMWU), that sewage over",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-02T11:33:06+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/days-after-oxfam-warning-gaza-floods-see-raw-sewage-engulf-tents-and-threaten-water-supplies-oxfam-international",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2b10142b2193",
+    "title_en": "UNHCR Tunisia Monthly Operational Update (October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Tunisia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/17/0017b94b-94d5-5ed3-99b1-1b0e102139af.png\" /></p>\n           ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-02T11:03:10+00:00",
+    "url": "https://reliefweb.int/report/tunisia/unhcr-tunisia-monthly-operational-update-october-2026",
+    "tags": [
+      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -51,59 +88,6 @@
     "credibility": "medium"
   },
   {
-    "id": "f2e1c81e166f",
-    "title_en": "WFP Ghana Country Brief, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ghana</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/66/2b66f038-b0e5-41d6-a8d7-489896771637.png\" /></p>\n                        <p>Please refer to the attached file.<",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-01T18:54:51+00:00",
-    "url": "https://reliefweb.int/report/ghana/wfp-ghana-country-brief-november-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "42330d249d90",
-    "title_en": "oPt: Urgent Call for International Intervention: Closure of Al-Shabbar Secondary School in Jerusalem Threatens the Right to Education",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Education Cluster</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/34/e0/34e0539c-efc9-4206-ab40-05d806bcbe49.png\" /></p>\n                        <p>Please refer ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-01T18:25:00+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/urgent-call-international-intervention-closure-al-shabbar-secondary-school-jerusalem-threatens-right-education",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b9c85cbf3c09",
-    "title_en": "World: European Civil Protection Pool – Offered and registered response capacities (ecpp) (ECHO Daily Flash of 1 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-01T18:17:29+00:00",
-    "url": "https://reliefweb.int/map/world/european-civil-protection-pool-offered-and-registered-response-capacities-ecpp-echo-daily-flash-1-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "31077368c7be",
     "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Democratic Republic of the Congo",
     "title_ar": "",
@@ -113,60 +97,6 @@
     "timestamp": "2026-12-01T17:36:44+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-democratic-republic-congo",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b6f52a816478",
-    "title_en": "World: Record $1.587 billion committed for refugees as donors back UNHCR’s 2027 appeal",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                                              <p>GENEVA – Donors and partners today committed a record $1.587 billion to UNHCR, the UN Refugee Agency, at its annual Pledging Conference in Geneva, ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-01T16:03:13+00:00",
-    "url": "https://reliefweb.int/report/world/record-1587-billion-committed-refugees-donors-back-unhcrs-2027-appeal",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "7e4644dc4e98",
-    "title_en": "Uganda - Refugee Statistics November 2026 - Active Population by Settlement",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Uganda</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c7/bd/c7bd45d3-e13f-50b3-8772-746567053c33.png\" /></p>\n            ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-01T15:03:20+00:00",
-    "url": "https://reliefweb.int/report/uganda/uganda-refugee-statistics-november-2026-active-population-settlement",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "3a4d52efaae7",
-    "title_en": "Uganda - Refugee Statistics Map November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Uganda</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/df/d7df199a-fd02-503a-8a5d-d4fa25be80fa.png\" /></p>\n            ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-01T15:03:11+00:00",
-    "url": "https://reliefweb.int/map/uganda/uganda-refugee-statistics-map-november-2026",
-    "tags": [
-      "displacement",
       "humanitarian"
     ],
     "location_tags": [
