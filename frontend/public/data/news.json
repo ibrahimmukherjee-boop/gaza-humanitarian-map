@@ -1,22 +1,5 @@
 [
   {
-    "id": "6b7190899b38",
-    "title_en": "oPt: Second deadly storm hits Gaza as children face growing risk from flooding, disease, attacks",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Save the Children</div>\n                                                                                                                <p><strong>GAZA, 2 December 2026 –</strong> A second major storm battered Gaza today, putting children at further risk, wit",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-02T18:33:04+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/second-deadly-storm-hits-gaza-children-face-growing-risk-flooding-disease-attacks",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "09b40d1c25f0",
     "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Sudan",
     "title_ar": "",
@@ -25,41 +8,6 @@
     "source": "OCHA",
     "timestamp": "2026-12-02T18:24:51+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-sudan-0",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "92f39d6db648",
-    "title_en": "WFP The Gambia Country Brief, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Gambia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/cd/16cd4312-22a0-4377-a3cc-d31d522a14dd.png\" /></p>\n                        <p>Please refer to the attached file.",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-02T17:46:11+00:00",
-    "url": "https://reliefweb.int/report/gambia/wfp-gambia-country-brief-november-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "84838341de07",
-    "title_en": "Atrocity Alert No. 505: Nigeria, Ukraine and Israel and the Occupied Palestinian Territory - Global Centre for the Responsibility to Protect",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Nigeria, occupied Palestinian territory, Ukraine</div>\n                                      <div class=\"tag source\">Source: Global Centre for the Responsibility to Protect</div>\n                                                                                              <h2>Atrocity Alert is a weekly publication by the Global Centre for the Responsibility to P",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-02T17:33:08+00:00",
-    "url": "https://reliefweb.int/report/nigeria/atrocity-alert-no-505-nigeria-ukraine-and-israel-and-occupied-palestinian-territory-global-centre-responsibility-protect",
     "tags": [
       "humanitarian"
     ],
