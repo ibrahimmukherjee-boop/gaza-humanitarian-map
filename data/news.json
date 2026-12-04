@@ -1,5 +1,22 @@
 [
   {
+    "id": "191232470e56",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Ukraine",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Ukraine</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Families navigate",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-04T15:47:15+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-ukraine-0",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "1c73da0945f7",
     "title_en": "Syrian Arab Republic : Humanitarian Advocacy Update (Last Updated 4 December 2026)",
     "title_ar": "",
@@ -62,6 +79,42 @@
     "timestamp": "2026-12-04T12:02:59+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-3-december-2026",
     "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "51a7ccc4f4e6",
+    "title_en": "Gaza: Suspected meningitis cases quadruple",
+    "title_ar": "",
+    "excerpt_en": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "timestamp": "2026-12-04T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "54f7603c718d",
+    "title_en": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+    "title_ar": "",
+    "excerpt_en": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "timestamp": "2026-12-04T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+    "tags": [
+      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -133,42 +186,6 @@
     "url": "https://reliefweb.int/report/world/overwhelming-majority-europeans-favour-maintaining-or-increasing-eu-humanitarian-aid",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "c69650a1da69",
-    "title_en": "Uganda Refugee Response: Partner Operational Presence - Quarter 3 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Uganda</div>\n                                      <div class=\"tag source\">Sources: Government of Uganda, UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/93/0e/930e59fb-e63b-5a64-8125-1b67f86a623c.p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-04T11:05:12+00:00",
-    "url": "https://reliefweb.int/report/uganda/uganda-refugee-response-partner-operational-presence-quarter-3-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "a32589cfe6cb",
-    "title_en": "Uganda Refugee Response: National Performance Snapshot - Quarter 3 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Uganda</div>\n                                      <div class=\"tag source\">Sources: Government of Uganda, UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/96/5f/965fee55-e4f8-53e6-87ab-91b8758ada2e.p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-04T11:04:51+00:00",
-    "url": "https://reliefweb.int/report/uganda/uganda-refugee-response-national-performance-snapshot-quarter-3-2026",
-    "tags": [
-      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -350,23 +367,6 @@
     "credibility": "medium"
   },
   {
-    "id": "88c014b601bc",
-    "title_en": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field_",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-11-30T18:59:24+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "723c3010def5",
     "title_en": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
     "title_ar": "",
@@ -500,42 +500,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/11/1168821",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b1e1656139ce",
-    "title_en": "‘Lives are at stake’: Humanitarians call for swift entry of winter supplies in Gaza",
-    "title_ar": "",
-    "excerpt_en": "Winter supplies must enter the Gaza Strip where “lives are at stake”, the UN and partners said in an urgent appeal on Friday, in the wake of deadly rainfall this past weekend.&nbsp;",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "timestamp": "2026-11-13T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168799",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "2171f3fe5baf",
-    "title_en": "Six killed in Israeli airstrike on Gaza’s Nasser Hospital",
-    "title_ar": "",
-    "excerpt_en": "An Israeli airstrike on Gaza’s Nasser Hospital on Wednesday night killed six people, injured 27 others and caused extensive damage.&nbsp;",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "timestamp": "2026-11-12T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168796",
-    "tags": [
-      "health",
       "humanitarian"
     ],
     "location_tags": [
