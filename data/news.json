@@ -105,49 +105,14 @@
     "credibility": "medium"
   },
   {
-    "id": "a35150aa9f52",
-    "title_en": "World: How Can Open Mapping Drive Better Climate-Health Work?",
+    "id": "d0e0f260fff6",
+    "title_en": "oPt: Over 1,000 Gaza Displacement Sites Lack Critical Support as Winter Risks Mount",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Humanitarian OpenStreetMap Team</div>\n                                                                                              <p>Last we left off in these updates, we were having conversations with practitioners within the realms of climate, health, humanitarian response, popul",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: International Organization for Migration</div>\n                                                                                              <p><strong>Geneva, 3 December 2026</strong> – As winter rains once again batter Gaza, threatening already fragile disp",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-03T13:15:26+00:00",
-    "url": "https://reliefweb.int/report/world/how-can-open-mapping-drive-better-climate-health-work",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "d2e5db6e541e",
-    "title_en": "World: The Pulse of Humanitarian Coordination 2025: Overview of IASC Structures at the Country Level (November 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/96/0b96ba13-1c9b-4e46-be1b-de392ac18dd2.png\"",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-03T13:03:38+00:00",
-    "url": "https://reliefweb.int/report/world/pulse-humanitarian-coordination-2025-overview-iasc-structures-country-level-november-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "9160a5b2114a",
-    "title_en": "Syrian Refugees in Jordan, Origin and Location - November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Jordan, Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/39/56/39567e82-9c01-5c7f-98ae-ec1c322f86f7.",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-03T12:03:22+00:00",
-    "url": "https://reliefweb.int/map/jordan/syrian-refugees-jordan-origin-and-location-november-2026",
+    "timestamp": "2026-12-03T14:33:05+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/over-1000-gaza-displacement-sites-lack-critical-support-winter-risks-mount",
     "tags": [
       "displacement",
       "humanitarian"
