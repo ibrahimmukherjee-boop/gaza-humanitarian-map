@@ -1,5 +1,57 @@
 [
   {
+    "id": "84c5b0f76f72",
+    "title_en": "World: United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/67/5367a142-b60d-44a3-8aac-96cc157978b7.png\"",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T01:37:46+00:00",
+    "url": "https://reliefweb.int/report/world/united-nations-launches-champion-initiative-put-persons-disabilities-heart-humanitarian-response",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2729435c00f6",
+    "title_en": "Beyond barriers: How disability inclusion transforms humanitarian aid",
+    "title_ar": "",
+    "excerpt_en": "<span>Beyond barriers: How disability inclusion transforms humanitarian aid</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Eliza Lenged",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-03T21:29:04+00:00",
+    "url": "https://www.unocha.org/news/beyond-barriers-how-disability-inclusion-transforms-humanitarian-aid",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "e372aa3f2e47",
+    "title_en": "Today's top news: Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo, Ukraine, Disability inclusion",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo, Ukraine, Disability inclusion</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field-",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-03T17:03:57+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-occupied-palestinian-territory-democratic-republic-congo-ukraine",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "6c5ac9995ecb",
     "title_en": "Haiti: Violence and displacement in Gros-Morne commune, Artibonite – Situation Report No. 1 (As of 25 November 2026)",
     "title_ar": "",
@@ -88,15 +140,34 @@
     "credibility": "high"
   },
   {
-    "id": "b9e59a3415f9",
-    "title_en": "World: INSO Datapoints: Partner perceptions of drone threats",
+    "id": "9160a5b2114a",
+    "title_en": "Syrian Refugees in Jordan, Origin and Location - November 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: World, Cameroon, Colombia, Democratic Republic of the Congo, Haiti, occupied Palestinian territory, Sudan, Ukraine, Yemen</div>\n                                      <div class=\"tag source\">Source: International NGO Safety Organisation</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int",
+    "excerpt_en": "<div class=\"tag country\">Countries: Jordan, Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/39/56/39567e82-9c01-5c7f-98ae-ec1c322f86f7.",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-03T10:46:55+00:00",
-    "url": "https://reliefweb.int/report/world/inso-datapoints-partner-perceptions-drone-threats",
+    "timestamp": "2026-12-03T12:03:22+00:00",
+    "url": "https://reliefweb.int/map/jordan/syrian-refugees-jordan-origin-and-location-november-2026",
     "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "c6edbb65c9ee",
+    "title_en": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+    "title_ar": "",
+    "excerpt_en": "A five-year-old boy reportedly drowned in floodwater&nbsp;in Gaza&nbsp;as&nbsp;winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.&nbsp;",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "timestamp": "2026-12-03T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+    "tags": [
+      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -113,23 +184,6 @@
     "source": "OCHA",
     "timestamp": "2026-12-03T09:21:56+00:00",
     "url": "https://www.unocha.org/news/united-nations-launches-champion-initiative-put-persons-disabilities-heart-humanitarian",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "ae680113501a",
-    "title_en": "oPt: LTC Palestine (Telecoms Area) Dashboard - November 2026 | Emergency Telecommunications Cluster (ETC)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: occupied Palestinian territory, World</div>\n                                      <div class=\"tag source\">Source: Emergency Telecommunications Cluster</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/9e/369e5009-eb57-5ca6-bfe6-1",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-03T08:33:19+00:00",
-    "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-november-2026-emergency-telecommunications-cluster-etc",
     "tags": [
       "humanitarian"
     ],
@@ -256,23 +310,6 @@
       "Gaza Strip"
     ],
     "credibility": "medium"
-  },
-  {
-    "id": "4546a21711eb",
-    "title_en": "UN relief chief urges Security Council action to prevent further suffering in the Occupied Palestinian Territory",
-    "title_ar": "",
-    "excerpt_en": "<span>UN relief chief urges Security Council action to prevent further suffering in the Occupied Palestinian Territory</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-h",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-11-30T16:49:03+00:00",
-    "url": "https://www.unocha.org/news/un-relief-chief-urges-security-council-action-prevent-further-suffering-occupied-palestinian",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
   },
   {
     "id": "fb746825eafc",

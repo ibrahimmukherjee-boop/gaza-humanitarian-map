@@ -1,15 +1,15 @@
 [
   {
-    "id": "7cc10bdacfb5",
-    "title_en": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+    "id": "84c5b0f76f72",
+    "title_en": "World: United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response",
     "title_ar": "",
-    "excerpt_en": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/67/5367a142-b60d-44a3-8aac-96cc157978b7.png\"",
     "excerpt_ar": "",
-    "source": "Al Jazeera",
+    "source": "ReliefWeb",
     "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-03T16:18:50+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-04T01:37:46+00:00",
+    "url": "https://reliefweb.int/report/world/united-nations-launches-champion-initiative-put-persons-disabilities-heart-humanitarian-response",
     "credibility": "medium"
   },
   {
@@ -39,19 +39,6 @@
     "credibility": "medium"
   },
   {
-    "id": "eda3c702680e",
-    "title_en": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-    "title_ar": "",
-    "excerpt_en": "Motion also calls for sanctions on every Israeli official responsible for blocking humanitarian deliveries.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-03T14:56:18+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "831d3e48b37d",
     "title_en": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
     "title_ar": "",
@@ -63,19 +50,6 @@
     "timestamp": "2026-12-03T14:52:17+00:00",
     "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
     "credibility": "high"
-  },
-  {
-    "id": "3dc6c14727bd",
-    "title_en": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-    "title_ar": "",
-    "excerpt_en": "Aid pleas go unanswered as Gaza reels from torrential rain, resulting in collapsed shelters and overwhelmed hospitals.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-03T13:52:13+00:00",
-    "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-    "credibility": "medium"
   },
   {
     "id": "a35150aa9f52",
@@ -104,56 +78,30 @@
     "credibility": "medium"
   },
   {
-    "id": "ec9a18367815",
-    "title_en": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+    "id": "9160a5b2114a",
+    "title_en": "Syrian Refugees in Jordan, Origin and Location - November 2026",
     "title_ar": "",
-    "excerpt_en": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-03T12:47:07+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "1f48f73eab56",
-    "title_en": "Mother grieves drowned child amid flooding in Gaza",
-    "title_ar": "",
-    "excerpt_en": "A Palestinian child has drowned amid severe flooding in Gaza.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-03T12:08:55+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "b9e59a3415f9",
-    "title_en": "World: INSO Datapoints: Partner perceptions of drone threats",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: World, Cameroon, Colombia, Democratic Republic of the Congo, Haiti, occupied Palestinian territory, Sudan, Ukraine, Yemen</div>\n                                      <div class=\"tag source\">Source: International NGO Safety Organisation</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int",
+    "excerpt_en": "<div class=\"tag country\">Countries: Jordan, Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/39/56/39567e82-9c01-5c7f-98ae-ec1c322f86f7.",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-03T10:46:55+00:00",
-    "url": "https://reliefweb.int/report/world/inso-datapoints-partner-perceptions-drone-threats",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-03T12:03:22+00:00",
+    "url": "https://reliefweb.int/map/jordan/syrian-refugees-jordan-origin-and-location-november-2026",
     "credibility": "medium"
   },
   {
-    "id": "ae680113501a",
-    "title_en": "oPt: LTC Palestine (Telecoms Area) Dashboard - November 2026 | Emergency Telecommunications Cluster (ETC)",
+    "id": "c6edbb65c9ee",
+    "title_en": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: occupied Palestinian territory, World</div>\n                                      <div class=\"tag source\">Source: Emergency Telecommunications Cluster</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/9e/369e5009-eb57-5ca6-bfe6-1",
+    "excerpt_en": "A five-year-old boy reportedly drowned in floodwater&nbsp;in Gaza&nbsp;as&nbsp;winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.&nbsp;",
     "excerpt_ar": "",
-    "source": "ReliefWeb",
+    "source": "UN News",
     "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-03T08:33:19+00:00",
-    "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-november-2026-emergency-telecommunications-cluster-etc",
-    "credibility": "medium"
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-03T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+    "credibility": "high"
   },
   {
     "id": "e56b0dc3dcd6",
