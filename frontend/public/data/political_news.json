@@ -1,5 +1,18 @@
 [
   {
+    "id": "8a2bd023671a",
+    "title_en": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+    "title_ar": "",
+    "excerpt_en": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-05T14:15:20+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "de48eab41494",
     "title_en": "Gaza families face winter storms in fragile, flooded tents",
     "title_ar": "",
@@ -10,19 +23,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-05T10:54:13+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "a35e3bc2762f",
-    "title_en": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
-    "title_ar": "",
-    "excerpt_en": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-05T09:27:29+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -140,32 +140,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-04T11:46:38+00:00",
     "url": "https://reliefweb.int/report/world/faos-global-emergency-and-resilience-appeal-2027-reducing-humanitarian-need",
-    "credibility": "medium"
-  },
-  {
-    "id": "550231333839",
-    "title_en": "oPt: Latest flooding in Gaza is ‘a grave situation of crisis upon crisis for families who have already lost so much,’ says Tearfund",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Tearfund</div>\n                                                                                              <p>As severe winter storms leave 20,000 tents flooded and 2,000 buildings at risk of collapse, Tearfund’s partners are working to provide warm blanket",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-04T11:35:09+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/latest-flooding-gaza-grave-situation-crisis-upon-crisis-families-who-have-already-lost-so-much-says-tearfund",
-    "credibility": "medium"
-  },
-  {
-    "id": "5535f026a55d",
-    "title_en": "World: Overwhelming majority of Europeans favour maintaining or increasing EU humanitarian aid",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                              <p><strong>86% of European citizens favour maintaining or increasing EU humanita",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-04T11:33:39+00:00",
-    "url": "https://reliefweb.int/report/world/overwhelming-majority-europeans-favour-maintaining-or-increasing-eu-humanitarian-aid",
     "credibility": "medium"
   },
   {

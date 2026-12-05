@@ -1,5 +1,109 @@
 [
   {
+    "id": "8726094e4f55",
+    "title_en": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 4 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Haiti, Bolivia (Plurinational State of), Colombia, Ecuador, Peru</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/s",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T20:52:21+00:00",
+    "url": "https://reliefweb.int/report/haiti/latin-america-caribbean-weekly-situation-update-4-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "191232470e56",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Ukraine",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Ukraine</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Families navigate",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-04T15:47:15+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-ukraine-0",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "1c73da0945f7",
+    "title_en": "Syrian Arab Republic : Humanitarian Advocacy Update (Last Updated 4 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: Islamic Relief</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b3/b3/b3b3c42d-80a4-540b-a0fd-08d77b1f1d8a.png\" /></p>\n                 ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T13:03:06+00:00",
+    "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-humanitarian-advocacy-update-last-updated-4-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "f2aac91dd294",
+    "title_en": "oPt: “The flood left us with nothing. I am living in the mud” – Woman raising children alone in Gaza describes horrific conditions as winter worsens",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Women</div>\n                                                                                                                <h2>Flooding has destroyed what little shelter and belongings displaced women and their families have left</h2>\n<p>“Everything was w",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T12:03:19+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/flood-left-us-nothing-i-am-living-mud-woman-raising-children-alone-gaza-describes-horrific-conditions-winter-worsens",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "eda3bb3faa8f",
+    "title_en": "UNHCR Chad | Mapping of Displaced and Migrant Populations in Chad by Province (Nov. 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Chad</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f3/93/f393d58d-19f9-5761-a4c4-839def0cf850.png\" /></p>\n              ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T12:03:09+00:00",
+    "url": "https://reliefweb.int/map/chad/unhcr-chad-mapping-displaced-and-migrant-populations-chad-province-nov-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "6143e6698d5c",
+    "title_en": "oPt: Humanitarian Situation Report | 3 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/60/d",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T12:02:59+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-3-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "51a7ccc4f4e6",
     "title_en": "Gaza: Suspected meningitis cases quadruple",
     "title_ar": "",
@@ -28,6 +132,76 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
     "tags": [
       "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "d99e5b4a788b",
+    "title_en": "oPt: Reported impact snapshot | Gaza Strip (2 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/86/ec86d323-ac59-42",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T11:50:37+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-2-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "418a42a5f35a",
+    "title_en": "World: FAO's Global Emergency and Resilience Appeal 2027: Reducing humanitarian need",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Food and Agriculture Organization of the United Nations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/25/8c/258c7eef-8281-4f60-bbf",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-04T11:46:38+00:00",
+    "url": "https://reliefweb.int/report/world/faos-global-emergency-and-resilience-appeal-2027-reducing-humanitarian-need",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2729435c00f6",
+    "title_en": "Beyond barriers: How disability inclusion transforms humanitarian aid",
+    "title_ar": "",
+    "excerpt_en": "<span>Beyond barriers: How disability inclusion transforms humanitarian aid</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Eliza Lenged",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-03T21:29:04+00:00",
+    "url": "https://www.unocha.org/news/beyond-barriers-how-disability-inclusion-transforms-humanitarian-aid",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "e372aa3f2e47",
+    "title_en": "Today's top news: Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo, Ukraine, Disability inclusion",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo, Ukraine, Disability inclusion</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field-",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-03T17:03:57+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-occupied-palestinian-territory-democratic-republic-congo-ukraine",
+    "tags": [
       "humanitarian"
     ],
     "location_tags": [
@@ -72,6 +246,40 @@
     "credibility": "high"
   },
   {
+    "id": "6e41cc19534e",
+    "title_en": "United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response",
+    "title_ar": "",
+    "excerpt_en": "<span>United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hid",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-03T09:21:56+00:00",
+    "url": "https://www.unocha.org/news/united-nations-launches-champion-initiative-put-persons-disabilities-heart-humanitarian",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "09b40d1c25f0",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Sudan",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Sudan</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"A man walks through",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-02T18:24:51+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-sudan-0",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "e56b0dc3dcd6",
     "title_en": "Inside a West Bank church set on fire by Israeli extremists",
     "title_ar": "",
@@ -87,6 +295,23 @@
       "Gaza Strip"
     ],
     "credibility": "medium"
+  },
+  {
+    "id": "31077368c7be",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Democratic Republic of the Congo",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <i",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-01T17:36:44+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-democratic-republic-congo",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
   },
   {
     "id": "85a5f9d53362",
