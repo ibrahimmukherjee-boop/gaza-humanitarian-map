@@ -1,5 +1,31 @@
 [
   {
+    "id": "533328225816",
+    "title_en": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+    "title_ar": "",
+    "excerpt_en": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-05T01:21:19+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "dec0eaf761a5",
+    "title_en": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+    "title_ar": "",
+    "excerpt_en": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-04T23:47:16+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "12cff8c79877",
     "title_en": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
     "title_ar": "",
