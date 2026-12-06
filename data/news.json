@@ -1,5 +1,22 @@
 [
   {
+    "id": "0be7a3656db6",
+    "title_en": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "title_ar": "",
+    "excerpt_en": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "timestamp": "2026-12-06T09:08:08+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "medium"
+  },
+  {
     "id": "8726094e4f55",
     "title_en": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 4 December 2026",
     "title_ar": "",
@@ -280,23 +297,6 @@
     "credibility": "high"
   },
   {
-    "id": "e56b0dc3dcd6",
-    "title_en": "Inside a West Bank church set on fire by Israeli extremists",
-    "title_ar": "",
-    "excerpt_en": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-12-01T19:05:05+00:00",
-    "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
-  },
-  {
     "id": "31077368c7be",
     "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Democratic Republic of the Congo",
     "title_ar": "",
@@ -381,23 +381,6 @@
       "Gaza Strip"
     ],
     "credibility": "high"
-  },
-  {
-    "id": "343453e23d60",
-    "title_en": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-    "title_ar": "",
-    "excerpt_en": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-11-26T10:14:08+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
   },
   {
     "id": "0179896dff2c",
