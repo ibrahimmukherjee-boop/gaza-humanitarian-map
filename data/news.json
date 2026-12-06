@@ -1,9 +1,26 @@
 [
   {
+    "id": "7dbcfc209c8e",
+    "title_en": "oPt: Gaza Protection Cluster Snapshot | Protection Monitoring | Reporting Period from 1 - 30 November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1a/93/1a933b3a-1ea5-4e4f-8203-68ace8dc22",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-06T11:26:23+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "0be7a3656db6",
     "title_en": "Hamas military chief killed in overnight Gaza strike, says IDF",
     "title_ar": "",
-    "excerpt_en": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "excerpt_en": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
     "excerpt_ar": "",
     "source": "BBC Middle East",
     "timestamp": "2026-12-06T09:08:08+00:00",
@@ -166,24 +183,6 @@
     "timestamp": "2026-12-04T11:50:37+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-2-december-2026",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "418a42a5f35a",
-    "title_en": "World: FAO's Global Emergency and Resilience Appeal 2027: Reducing humanitarian need",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Food and Agriculture Organization of the United Nations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/25/8c/258c7eef-8281-4f60-bbf",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-04T11:46:38+00:00",
-    "url": "https://reliefweb.int/report/world/faos-global-emergency-and-resilience-appeal-2027-reducing-humanitarian-need",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
