@@ -1,16 +1,29 @@
 [
   {
     "id": "0be7a3656db6",
-    "title_en": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "title_en": "Hamas military chief killed in overnight Gaza strike",
     "title_ar": "",
-    "excerpt_en": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "excerpt_en": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
     "excerpt_ar": "",
     "source": "BBC Middle East",
     "source_region": "international",
     "statement_type": "military_announcement",
-    "timestamp": "2026-12-06T09:08:08+00:00",
+    "timestamp": "2026-12-06T12:17:02+00:00",
     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
     "credibility": "high"
+  },
+  {
+    "id": "7dbcfc209c8e",
+    "title_en": "oPt: Gaza Protection Cluster Snapshot | Protection Monitoring | Reporting Period from 1 - 30 November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1a/93/1a933b3a-1ea5-4e4f-8203-68ace8dc22",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-06T11:26:23+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026",
+    "credibility": "medium"
   },
   {
     "id": "84c3d8ddeddf",
@@ -128,32 +141,6 @@
     "timestamp": "2026-12-04T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
     "credibility": "high"
-  },
-  {
-    "id": "d99e5b4a788b",
-    "title_en": "oPt: Reported impact snapshot | Gaza Strip (2 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/86/ec86d323-ac59-42",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-04T11:50:37+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-2-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "418a42a5f35a",
-    "title_en": "World: FAO's Global Emergency and Resilience Appeal 2027: Reducing humanitarian need",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Food and Agriculture Organization of the United Nations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/25/8c/258c7eef-8281-4f60-bbf",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-04T11:46:38+00:00",
-    "url": "https://reliefweb.int/report/world/faos-global-emergency-and-resilience-appeal-2027-reducing-humanitarian-need",
-    "credibility": "medium"
   },
   {
     "id": "831d3e48b37d",

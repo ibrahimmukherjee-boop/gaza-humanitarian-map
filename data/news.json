@@ -1,5 +1,22 @@
 [
   {
+    "id": "0be7a3656db6",
+    "title_en": "Hamas military chief killed in overnight Gaza strike",
+    "title_ar": "",
+    "excerpt_en": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "timestamp": "2026-12-06T12:17:02+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "medium"
+  },
+  {
     "id": "7dbcfc209c8e",
     "title_en": "oPt: Gaza Protection Cluster Snapshot | Protection Monitoring | Reporting Period from 1 - 30 November 2026",
     "title_ar": "",
@@ -15,23 +32,6 @@
       "Gaza Strip"
     ],
     "credibility": "high"
-  },
-  {
-    "id": "0be7a3656db6",
-    "title_en": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "title_ar": "",
-    "excerpt_en": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-12-06T09:08:08+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
   },
   {
     "id": "8726094e4f55",
@@ -166,23 +166,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "d99e5b4a788b",
-    "title_en": "oPt: Reported impact snapshot | Gaza Strip (2 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/86/ec86d323-ac59-42",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-04T11:50:37+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-2-december-2026",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
