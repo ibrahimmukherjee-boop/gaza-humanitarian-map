@@ -1,5 +1,18 @@
 [
   {
+    "id": "9c8382e93663",
+    "title_en": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+    "title_ar": "",
+    "excerpt_en": "Nafez Sabih&#039;s assassination exposes how Israel uses Gaza &#039;truce&#039; to hunt Hamas leaders and sway domestic politics.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-06T13:05:38+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "0be7a3656db6",
     "title_en": "Hamas military chief killed in overnight Gaza strike",
     "title_ar": "",
@@ -23,32 +36,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-06T11:26:23+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "84c3d8ddeddf",
-    "title_en": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-    "title_ar": "",
-    "excerpt_en": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-06T07:14:50+00:00",
-    "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "68c0a1a2a633",
-    "title_en": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-    "title_ar": "",
-    "excerpt_en": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-06T06:17:58+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
     "credibility": "medium"
   },
   {
