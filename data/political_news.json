@@ -1,5 +1,18 @@
 [
   {
+    "id": "dbd11fd400ce",
+    "title_en": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+    "title_ar": "",
+    "excerpt_en": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-06T02:00:38+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "19a78a1eac49",
     "title_en": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
     "title_ar": "",
@@ -49,19 +62,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-05T21:44:31+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "c1f5c37b4609",
-    "title_en": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-    "title_ar": "",
-    "excerpt_en": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-05T19:56:43+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
     "credibility": "medium"
   },
   {
