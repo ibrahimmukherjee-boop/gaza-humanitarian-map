@@ -1,14 +1,103 @@
 [
   {
+    "id": "76c098ae671d",
+    "title_en": "Moyale Emergency: Inter-Agency Refugee Response in Kenya December 2026 Update",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c4/0f/c40fdf0d-e968-5b3c-b4dc-842ae028b978.png\" /></p>\n ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-07T09:03:11+00:00",
+    "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-refugee-response-kenya-december-2026-update",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "6a84c98abc38",
+    "title_en": "World: Global Humanitarian Overview 2027",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                            <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/69/96/6996dd1a-aac2-410c-be0d-818c39dcfc3c.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-07T07:05:26+00:00",
+    "url": "https://reliefweb.int/report/world/global-humanitarian-overview-2027",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2d0854a0199a",
+    "title_en": "Fiji: PCRIC and WFP joint effort to Strengthen Financial Preparedness against Natural Disaster Amid El Niño Concerns",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Fiji, Samoa, Solomon Islands, Tonga, Vanuatu</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e8/a7/e8a77523-a3ab-48",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-07T04:14:50+00:00",
+    "url": "https://reliefweb.int/report/fiji/pcric-and-wfp-joint-effort-strengthen-financial-preparedness-against-natural-disaster-amid-el-nino-concerns",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0f27f58f475f",
+    "title_en": "Global Humanitarian Overview 2027: UN and partners launch $37 billion aid appeal for 2027, imploring the world to ‘choose solidarity’ [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/a3/81a3658f-2298-4122-9a6e-7297a0f906e6.png\"",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-07T00:41:14+00:00",
+    "url": "https://reliefweb.int/report/world/global-humanitarian-overview-2027-un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity-enar",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "4d4de84bc218",
     "title_en": "oPt: Japan-funded assistive devices to support dignity and mobility in Gaza",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UNOPS</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6b/e6/6be62e27-e076-499f-8218-b72c01ea8d2d.png\" /></p>\n                        <p>Please refer to the attac",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UNOPS</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/37/68/3768da59-b0e0-473f-8016-5ef00377d456.png\" /></p>\n                        <p>Please refer to the attac",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-06T15:01:37+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/japan-funded-assistive-devices-support-dignity-and-mobility-gaza",
     "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "c30ca6744324",
+    "title_en": "UNHCR Jordan: Refugee Experience and Satisfaction Survey Summary Report",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Jordan, occupied Palestinian territory, Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8c/be/8cbe3",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-06T13:03:10+00:00",
+    "url": "https://reliefweb.int/report/jordan/unhcr-jordan-refugee-experience-and-satisfaction-survey-summary-report",
+    "tags": [
+      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -42,23 +131,6 @@
     "source": "ReliefWeb",
     "timestamp": "2026-12-06T11:26:23+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "8726094e4f55",
-    "title_en": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 4 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Haiti, Bolivia (Plurinational State of), Colombia, Ecuador, Peru</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/s",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-04T20:52:21+00:00",
-    "url": "https://reliefweb.int/report/haiti/latin-america-caribbean-weekly-situation-update-4-december-2026",
     "tags": [
       "humanitarian"
     ],
