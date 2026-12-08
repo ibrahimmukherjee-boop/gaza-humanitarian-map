@@ -18,16 +18,124 @@
     "credibility": "high"
   },
   {
-    "id": "66dda369b5e1",
-    "title_en": "oPt: Gaza’s water systems are collapsing under Israeli restrictions and destruction",
+    "id": "8bb48ace58f3",
+    "title_en": "Ethiopia: UNHCR Gondar Education Factsheet (July - October 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Médecins Sans Frontières</div>\n                                                                                                                <p><strong>Jerusalem/Amman —</strong> More than <a href=\"https://www.msf.org/gaza-israel-war\" rel=\"noreferrer noopen",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f7/87/f7876b56-7c2f-53a4-a3af-b681294696e0.png\" /></p>\n          ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T03:08:34+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gazas-water-systems-are-collapsing-under-israeli-restrictions-and-destruction",
+    "timestamp": "2026-12-08T07:04:14+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-education-factsheet-july-october-2026",
     "tags": [
-      "aid",
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "40405e7d65e7",
+    "title_en": "Ethiopia: UNHCR Gondar Livelihood and Environment Factsheet (July - October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/ce/eacec4d9-6a01-5872-8845-c61a91f65847.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:04:03+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-livelihood-and-environment-factsheet-july-october-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "e46102abe4e5",
+    "title_en": "Ethiopia: UNHCR Gondar Systems Strengthening Factsheet (January - October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e7/62/e762b389-4954-5095-8f32-04915839ef3e.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:03:54+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-systems-strengthening-factsheet-january-october-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "77be0e321775",
+    "title_en": "Ethiopia: UNHCR Gondar WASH Factsheet (July - October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a6/b2/a6b208ee-ad72-5fb0-9301-a8999fede06a.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:03:44+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-wash-factsheet-july-october-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0b3e0d24a432",
+    "title_en": "Ethiopia: UNHCR Gondar Health Factsheet (July - October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e2/e2/e2e28391-5a0f-5b23-9544-743e318ceed6.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:03:33+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-health-factsheet-july-october-2026",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "421ec8d7c232",
+    "title_en": "Ethiopia: UNHCR Gondar IDP Factsheet (July - October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/21/57/21575671-3921-5810-87fc-559025933f81.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:03:21+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-idp-factsheet-july-october-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "427afbb52195",
+    "title_en": "Ethiopia: UNHCR Gondar Protection Factsheet (July - October 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d8/94/d8948a95-fca2-5e54-b4a5-9de9975c47dc.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:03:09+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-protection-factsheet-july-october-2026",
+    "tags": [
+      "displacement",
       "humanitarian"
     ],
     "location_tags": [
