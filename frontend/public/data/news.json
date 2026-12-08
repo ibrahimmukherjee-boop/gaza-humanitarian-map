@@ -1,13 +1,30 @@
 [
   {
-    "id": "f07da4555b37",
-    "title_en": "WFP Chad Country Brief, November 2026",
+    "id": "2a27788b3b84",
+    "title_en": "Occupied Palestinian Territory Education Cluster Strategy 2027–2028",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Chad</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bd/59/bd59cc36-1ac8-4a8d-9bac-18d86d23fd7d.png\" /></p>\n                        <p>Please refer to the attached file.</",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Education Cluster</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/64/f8/64f86fa8-4568-488a-b35a-2808323b169a.png\" /></p>\n                        <p>Please refer ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T12:27:35+00:00",
-    "url": "https://reliefweb.int/report/chad/wfp-chad-country-brief-november-2026",
+    "timestamp": "2026-12-08T17:06:47+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-education-cluster-strategy-2027-2028",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "de89651beac4",
+    "title_en": "Nepal: Housing Recovery Pathways - Rasuwa-Bhotekoshi Floods Response",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Nepal</div>\n                                      <div class=\"tag source\">Sources: International Federation of Red Cross and Red Crescent Societies, Shelter Cluster</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T16:51:16+00:00",
+    "url": "https://reliefweb.int/report/nepal/housing-recovery-pathways-rasuwa-bhotekoshi-floods-response",
     "tags": [
       "aid",
       "humanitarian"
@@ -18,31 +35,14 @@
     "credibility": "high"
   },
   {
-    "id": "2b50637854fe",
-    "title_en": "World: UNFPA launches US$1 billion humanitarian appeal for 2027 as compounding crises intensify needs of women and girls",
+    "id": "c07046c5ea2d",
+    "title_en": "WFP Sierra Leone Country Brief, December 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: United Nations Population Fund</div>\n                                                                                              <p><em>UNFPA’s 2027 appeal sharpens its focus on the world’s most severe humanitarian crises, building on the life-saving results achieved in 2026 despit",
+    "excerpt_en": "<div class=\"tag country\">Country: Sierra Leone</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/18/7a/187af0db-fe3f-4934-8acb-53ac35e1ab91.png\" /></p>\n                        <p>Please refer to the attached",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T10:03:05+00:00",
-    "url": "https://reliefweb.int/report/world/unfpa-launches-us1-billion-humanitarian-appeal-2027-compounding-crises-intensify-needs-women-and-girls",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "a334e7726214",
-    "title_en": "World: Guidance on Inter-agency Identity Management in Humanitarian Action - December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Sources: International Organization for Migration, UN Children's Fund, UN High Commissioner for Refugees, UN Office for the Coordination of Humanitarian Affairs, World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"ht",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:32:24+00:00",
-    "url": "https://reliefweb.int/report/world/guidance-inter-agency-identity-management-humanitarian-action-december-2026",
+    "timestamp": "2026-12-08T15:55:17+00:00",
+    "url": "https://reliefweb.int/report/sierra-leone/wfp-sierra-leone-country-brief-december-2026",
     "tags": [
       "aid",
       "humanitarian"
@@ -53,14 +53,14 @@
     "credibility": "high"
   },
   {
-    "id": "8bb48ace58f3",
-    "title_en": "Ethiopia: UNHCR Gondar Education Factsheet (July - October 2026)",
+    "id": "443d72ebd4a4",
+    "title_en": "Albania: RCSEE Route Based Approach Western Balkans Factsheet (November 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f7/87/f7876b56-7c2f-53a4-a3af-b681294696e0.png\" /></p>\n          ",
+    "excerpt_en": "<div class=\"tag country\">Countries: Albania, Afghanistan, Algeria, Bosnia and Herzegovina, Egypt, Iran (Islamic Republic of), Montenegro, Morocco, occupied Palestinian territory, Pakistan, Russian Federation, Serbia, Sudan, Syrian Arab Republic, the Republic of North Macedonia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n      ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:04:14+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-education-factsheet-july-october-2026",
+    "timestamp": "2026-12-08T14:03:09+00:00",
+    "url": "https://reliefweb.int/report/albania/rcsee-route-based-approach-western-balkans-factsheet-november-2026",
     "tags": [
       "displacement",
       "humanitarian"
@@ -71,16 +71,16 @@
     "credibility": "high"
   },
   {
-    "id": "40405e7d65e7",
-    "title_en": "Ethiopia: UNHCR Gondar Livelihood and Environment Factsheet (July - October 2026)",
+    "id": "457db311d3f1",
+    "title_en": "WFP Burkina Faso Country Brief, November 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/ce/eacec4d9-6a01-5872-8845-c61a91f65847.png\" /></p>\n          ",
+    "excerpt_en": "<div class=\"tag country\">Country: Burkina Faso</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/87/07/8707a4b9-dccc-426f-bd14-d7ce99bf8df1.png\" /></p>\n                   ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:04:03+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-livelihood-and-environment-factsheet-july-october-2026",
+    "timestamp": "2026-12-08T13:07:49+00:00",
+    "url": "https://reliefweb.int/report/burkina-faso/wfp-burkina-faso-country-brief-november-2026",
     "tags": [
-      "displacement",
+      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -89,16 +89,16 @@
     "credibility": "high"
   },
   {
-    "id": "e46102abe4e5",
-    "title_en": "Ethiopia: UNHCR Gondar Systems Strengthening Factsheet (January - October 2026)",
+    "id": "9efdd365d63d",
+    "title_en": "oPt: AIDA's report Conditional Survival - Aid as an instrument of control and killing in Gaza- Dec 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e7/62/e762b389-4954-5095-8f32-04915839ef3e.png\" /></p>\n          ",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Association of International Development Agencies</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/f0/13f0786f-016d-4699-82",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:03:54+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-systems-strengthening-factsheet-january-october-2026",
+    "timestamp": "2026-12-08T13:07:37+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/aidas-report-conditional-survival-aid-instrument-control-and-killing-gaza-dec-2026",
     "tags": [
-      "displacement",
+      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -107,68 +107,14 @@
     "credibility": "high"
   },
   {
-    "id": "77be0e321775",
-    "title_en": "Ethiopia: UNHCR Gondar WASH Factsheet (July - October 2026)",
+    "id": "90a7a30f6526",
+    "title_en": "World: RB ESA REGION: STRENGTHENING ENGAGEMENT AND PARTNERSHIP WITH ORGANISATIONS LED BY FORCIBLY DISPLACED AND STATELESS PERSONS",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a6/b2/a6b208ee-ad72-5fb0-9301-a8999fede06a.png\" /></p>\n          ",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/6f/836f8684-a346-5a6c-83e5-e14ca317df1b.png\" /></p>\n             ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:03:44+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-wash-factsheet-july-october-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0b3e0d24a432",
-    "title_en": "Ethiopia: UNHCR Gondar Health Factsheet (July - October 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e2/e2/e2e28391-5a0f-5b23-9544-743e318ceed6.png\" /></p>\n          ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:03:33+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-health-factsheet-july-october-2026",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "421ec8d7c232",
-    "title_en": "Ethiopia: UNHCR Gondar IDP Factsheet (July - October 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/21/57/21575671-3921-5810-87fc-559025933f81.png\" /></p>\n          ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:03:21+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-idp-factsheet-july-october-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "427afbb52195",
-    "title_en": "Ethiopia: UNHCR Gondar Protection Factsheet (July - October 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d8/94/d8948a95-fca2-5e54-b4a5-9de9975c47dc.png\" /></p>\n          ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-08T07:03:09+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-protection-factsheet-july-october-2026",
+    "timestamp": "2026-12-08T13:03:09+00:00",
+    "url": "https://reliefweb.int/report/world/rb-esa-region-strengthening-engagement-and-partnership-organisations-led-forcibly-displaced-and-stateless-persons",
     "tags": [
       "displacement",
       "humanitarian"
