@@ -1,5 +1,22 @@
 [
   {
+    "id": "fcc226ade370",
+    "title_en": "Today's top news: Somalia, Occupied Palestinian Territory, Democratic Republic of the Congo, CERF allocation",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Somalia, Occupied Palestinian Territory, Democratic Republic of the Congo, CERF allocation</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidde",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-08T18:10:24+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-somalia-occupied-palestinian-territory-democratic-republic-congo-cerf",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "2a27788b3b84",
     "title_en": "Occupied Palestinian Territory Education Cluster Strategy 2027–2028",
     "title_ar": "",
@@ -25,6 +42,24 @@
     "source": "ReliefWeb",
     "timestamp": "2026-12-08T16:51:16+00:00",
     "url": "https://reliefweb.int/report/nepal/housing-recovery-pathways-rasuwa-bhotekoshi-floods-response",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0de084f4fac3",
+    "title_en": "Surviving the earthquake in Venezuela",
+    "title_ar": "",
+    "excerpt_en": "<span>Surviving the earthquake in Venezuela</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Enni and her son, Moisés, shelter in a trans",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-08T16:05:41+00:00",
+    "url": "https://www.unocha.org/news/surviving-earthquake-venezuela",
     "tags": [
       "aid",
       "humanitarian"
@@ -293,40 +328,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "6e41cc19534e",
-    "title_en": "United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response",
-    "title_ar": "",
-    "excerpt_en": "<span>United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hid",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-03T09:21:56+00:00",
-    "url": "https://www.unocha.org/news/united-nations-launches-champion-initiative-put-persons-disabilities-heart-humanitarian",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "09b40d1c25f0",
-    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Sudan",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Sudan</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"A man walks through",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-02T18:24:51+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-sudan-0",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
