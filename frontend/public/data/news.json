@@ -1,5 +1,41 @@
 [
   {
+    "id": "a334e7726214",
+    "title_en": "World: Guidance on Inter-agency Identity Management in Humanitarian Action - December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Sources: International Organization for Migration, UN Children's Fund, UN High Commissioner for Refugees, UN Office for the Coordination of Humanitarian Affairs, World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"ht",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T07:32:24+00:00",
+    "url": "https://reliefweb.int/report/world/guidance-inter-agency-identity-management-humanitarian-action-december-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "66dda369b5e1",
+    "title_en": "oPt: Gaza’s water systems are collapsing under Israeli restrictions and destruction",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Médecins Sans Frontières</div>\n                                                                                                                <p><strong>Jerusalem/Amman —</strong> More than <a href=\"https://www.msf.org/gaza-israel-war\" rel=\"noreferrer noopen",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T03:08:34+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gazas-water-systems-are-collapsing-under-israeli-restrictions-and-destruction",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "6d6b127a99ac",
     "title_en": "Today's top news: Global Humanitarian Overview, Yemen, Occupied Palestinian Territory, Sudan, Somalia",
     "title_ar": "",
@@ -8,58 +44,6 @@
     "source": "OCHA",
     "timestamp": "2026-12-07T17:49:09+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-global-humanitarian-overview-yemen-occupied-palestinian-territory-sudan",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b9d891de878c",
-    "title_en": "Colombia Humanitarian Fund - Second Reserve Allocation 2026 (As of 01 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Colombia</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/6d/836d1fd2-4b2a-4acd-893e-0331af65a7a7.p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-07T14:29:38+00:00",
-    "url": "https://reliefweb.int/report/colombia/colombia-humanitarian-fund-second-reserve-allocation-2026-01-december-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "828e68b5de7a",
-    "title_en": "Afghanistan: EMR Polio Bulletin - Issue No. 1470, Week 48 (ending on 06/12/2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Afghanistan, Djibouti, Libya, occupied Palestinian territory, Pakistan, Somalia, Sudan, Syrian Arab Republic, Yemen</div>\n                                      <div class=\"tag source\">Source: World Health Organization</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-07T14:03:09+00:00",
-    "url": "https://reliefweb.int/report/afghanistan/emr-polio-bulletin-issue-no-1470-week-48-ending-06122026",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0f65c8c56626",
-    "title_en": "oPt: Palestine Marks 10 Years of the Juvenile Protection Law",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: UN Children's Fund, UN Development Programme, UN Women</div>\n                                                                                              <p><strong>Ramallah, 07 December 2026</strong>– The <strong>Ministry of Social Development</strong> wit",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-07T12:21:50+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-marks-10-years-juvenile-protection-law",
     "tags": [
       "humanitarian"
     ],
@@ -79,60 +63,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
     "tags": [
       "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "de893db09352",
-    "title_en": "WFP Haiti Country Brief, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/3c/123c2314-195f-42cb-924c-bc6bad726178.png\" /></p>\n                        <p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-07T11:12:32+00:00",
-    "url": "https://reliefweb.int/report/haiti/wfp-haiti-country-brief-november-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "3316f699e942",
-    "title_en": "Kenya: Moyale Emergency: Joint Weekly Update - 7 Dec 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                            <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b2/d3/b2d3d500-068a-5f61-929a-9af88466f158.png\" /></p>\n                   ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-07T11:03:18+00:00",
-    "url": "https://reliefweb.int/report/kenya/moyale-emergency-joint-weekly-update-7-dec-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "2c16445042f0",
-    "title_en": "Japan Backs School Meals and Local Farmers in the Central African Republic | World Food Programme",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Central African Republic, Japan</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                              <p>BANGUI, Central African Republic – The United Nations World Food Programme (WFP) today welcomed a JPY 200 million (USD 1.25 million)",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-07T11:03:09+00:00",
-    "url": "https://reliefweb.int/report/central-african-republic/japan-backs-school-meals-and-local-farmers-central-african-republic-world-food-programme",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
