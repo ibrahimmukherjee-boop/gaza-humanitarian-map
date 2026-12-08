@@ -1,5 +1,40 @@
 [
   {
+    "id": "f07da4555b37",
+    "title_en": "WFP Chad Country Brief, November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Chad</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bd/59/bd59cc36-1ac8-4a8d-9bac-18d86d23fd7d.png\" /></p>\n                        <p>Please refer to the attached file.</",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T12:27:35+00:00",
+    "url": "https://reliefweb.int/report/chad/wfp-chad-country-brief-november-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2b50637854fe",
+    "title_en": "World: UNFPA launches US$1 billion humanitarian appeal for 2027 as compounding crises intensify needs of women and girls",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: United Nations Population Fund</div>\n                                                                                              <p><em>UNFPA’s 2027 appeal sharpens its focus on the world’s most severe humanitarian crises, building on the life-saving results achieved in 2026 despit",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-08T10:03:05+00:00",
+    "url": "https://reliefweb.int/report/world/unfpa-launches-us1-billion-humanitarian-appeal-2027-compounding-crises-intensify-needs-women-and-girls",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "a334e7726214",
     "title_en": "World: Guidance on Inter-agency Identity Management in Humanitarian Action - December 2026",
     "title_ar": "",
