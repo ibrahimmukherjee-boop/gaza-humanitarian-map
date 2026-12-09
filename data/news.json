@@ -1,92 +1,5 @@
 [
   {
-    "id": "b5ff03333c07",
-    "title_en": "WFP Algeria Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Algeria</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/04/b9/04b9ebb6-cd98-49cd-b2e0-7212b3568652.png\" /></p>\n                        <p>Please refer to the attached file",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-09T16:26:06+00:00",
-    "url": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "8cd05cb44171",
-    "title_en": "OPT Protection Cluster | West Bank Operational Update | 1 September – 31 October 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/46/67/466750c9-274e-4e38-bb0a-feaf6313c7",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-09T12:29:14+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-west-bank-operational-update-1-september-31-october-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "fcc226ade370",
-    "title_en": "Today's top news: Somalia, Occupied Palestinian Territory, Democratic Republic of the Congo, CERF allocation",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Somalia, Occupied Palestinian Territory, Democratic Republic of the Congo, CERF allocation</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidde",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-08T18:10:24+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-somalia-occupied-palestinian-territory-democratic-republic-congo-cerf",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0de084f4fac3",
-    "title_en": "Surviving the earthquake in Venezuela",
-    "title_ar": "",
-    "excerpt_en": "<span>Surviving the earthquake in Venezuela</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Enni and her son, Moisés, shelter in a trans",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-08T16:05:41+00:00",
-    "url": "https://www.unocha.org/news/surviving-earthquake-venezuela",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "6d6b127a99ac",
-    "title_en": "Today's top news: Global Humanitarian Overview, Yemen, Occupied Palestinian Territory, Sudan, Somalia",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Global Humanitarian Overview, Yemen, Occupied Palestinian Territory, Sudan, Somalia</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-07T17:49:09+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-global-humanitarian-overview-yemen-occupied-palestinian-territory-sudan",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "fb055fa4a9eb",
     "title_en": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
     "title_ar": "",
@@ -122,23 +35,6 @@
     "credibility": "medium"
   },
   {
-    "id": "191232470e56",
-    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Ukraine",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Ukraine</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Families navigate",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-04T15:47:15+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-ukraine-0",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "51a7ccc4f4e6",
     "title_en": "Gaza: Suspected meningitis cases quadruple",
     "title_ar": "",
@@ -167,41 +63,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "2729435c00f6",
-    "title_en": "Beyond barriers: How disability inclusion transforms humanitarian aid",
-    "title_ar": "",
-    "excerpt_en": "<span>Beyond barriers: How disability inclusion transforms humanitarian aid</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Eliza Lenged",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-03T21:29:04+00:00",
-    "url": "https://www.unocha.org/news/beyond-barriers-how-disability-inclusion-transforms-humanitarian-aid",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "e372aa3f2e47",
-    "title_en": "Today's top news: Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo, Ukraine, Disability inclusion",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo, Ukraine, Disability inclusion</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field-",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-03T17:03:57+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-sudan-occupied-palestinian-territory-democratic-republic-congo-ukraine",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [

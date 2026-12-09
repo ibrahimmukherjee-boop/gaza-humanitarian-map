@@ -1,5 +1,31 @@
 [
   {
+    "id": "c75008178108",
+    "title_en": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+    "title_ar": "",
+    "excerpt_en": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-09T19:40:20+00:00",
+    "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "7a79f73bc3e3",
+    "title_en": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+    "title_ar": "",
+    "excerpt_en": "If Smotrich&#039;s &#039;settlement administration&#039; is abolished, authority of the occupied West Bank goes to Defence Ministry.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-09T19:28:05+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "4142ab488611",
     "title_en": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
     "title_ar": "",
@@ -23,32 +49,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-09T17:28:18+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "b5ff03333c07",
-    "title_en": "WFP Algeria Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Algeria</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/04/b9/04b9ebb6-cd98-49cd-b2e0-7212b3568652.png\" /></p>\n                        <p>Please refer to the attached file",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-09T16:26:06+00:00",
-    "url": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "8cd05cb44171",
-    "title_en": "OPT Protection Cluster | West Bank Operational Update | 1 September – 31 October 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/46/67/466750c9-274e-4e38-bb0a-feaf6313c7",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-09T12:29:14+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-west-bank-operational-update-1-september-31-october-2026",
     "credibility": "medium"
   },
   {
