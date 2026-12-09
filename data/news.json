@@ -1,31 +1,13 @@
 [
   {
-    "id": "460548a144a5",
-    "title_en": "World: Representation for Central and South-East Europe Funding Update, 30 November 2026",
+    "id": "b5ff03333c07",
+    "title_en": "WFP Algeria Country Brief, December 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/71/ba/71ba3ccc-0f9c-58aa-a2b0-707f33188d40.png\" /></p>\n             ",
+    "excerpt_en": "<div class=\"tag country\">Country: Algeria</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/04/b9/04b9ebb6-cd98-49cd-b2e0-7212b3568652.png\" /></p>\n                        <p>Please refer to the attached file",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-09T09:03:13+00:00",
-    "url": "https://reliefweb.int/report/world/representation-central-and-south-east-europe-funding-update-30-november-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0b8d2e8957da",
-    "title_en": "oPt: WFP Palestine Food Security Analysis - Palestine Market Monitor - November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/79/0b/790b1f69-3e79-435f-af18-d02917fcf919.png\" /></p>\n ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-09T08:49:07+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-food-security-analysis-palestine-market-monitor-november-2026",
+    "timestamp": "2026-12-09T16:26:06+00:00",
+    "url": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-december-2026",
     "tags": [
       "aid",
       "humanitarian"
@@ -36,16 +18,15 @@
     "credibility": "high"
   },
   {
-    "id": "e5125478953f",
-    "title_en": "Rehabilitation in Health and Humanitarian Emergencies - World Rehabilitation Alliance Policy Dialogue 1 (12 October 2026)",
+    "id": "8cd05cb44171",
+    "title_en": "OPT Protection Cluster | West Bank Operational Update | 1 September – 31 October 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: World Health Organization</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/24/03/24030683-8012-4cbb-8b84-41aca0cc0202.png\" /></p>\n                     ",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/46/67/466750c9-274e-4e38-bb0a-feaf6313c7",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-09T07:08:27+00:00",
-    "url": "https://reliefweb.int/report/world/rehabilitation-health-and-humanitarian-emergencies-world-rehabilitation-alliance-policy-dialogue-1-12-october-2026",
+    "timestamp": "2026-12-09T12:29:14+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-west-bank-operational-update-1-september-31-october-2026",
     "tags": [
-      "health",
       "humanitarian"
     ],
     "location_tags": [
@@ -290,23 +271,6 @@
     "source": "BBC Middle East",
     "timestamp": "2026-12-01T06:12:20+00:00",
     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
-  },
-  {
-    "id": "723c3010def5",
-    "title_en": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-    "title_ar": "",
-    "excerpt_en": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-11-30T18:41:40+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
     "tags": [
       "humanitarian"
     ],
