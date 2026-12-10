@@ -1,5 +1,75 @@
 [
   {
+    "id": "092c3ebf9664",
+    "title_en": "HAITI : Violence and displacement in Port-au-Prince and Carrefour communes Flash Update No. 1",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                            <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/31/bb311825-51fb-4a65-847d-54e5def64edc.png\" /></p>\n          ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-10T20:31:42+00:00",
+    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-port-au-prince-and-carrefour-communes-flash-update-no-1",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "a09b24a0036a",
+    "title_en": "Barbados: The State of Anticipatory Action in the Caribbean in 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Barbados, Antigua and Barbuda, Belize, Cuba, Dominica, Dominican Republic, Haiti, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago</div>\n                                      <div class=\"tag source\">Sources: Caribbean Disaster Emergency Management Agency, UN Office for the Coordination of Humanitarian Affairs</div>\n      ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-10T19:26:48+00:00",
+    "url": "https://reliefweb.int/report/barbados/state-anticipatory-action-caribbean-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "6cdf0b9e3671",
+    "title_en": "oPt: WFP Palestine Emergency Response External Situation Report #101, 10 December (Reporting period: 1-30 November 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6b/9d/6b9d3726-5e31-40da-b95f-88661a1b8b14.png\" /></p>\n                        <p>Please ref",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-10T19:05:38+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-101-10-december-reporting-period-1-30-november-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "b6da8f2ace3e",
+    "title_en": "Today's top news: Afghanistan, Yemen, Occupied Palestinian Territory, South Sudan, Ukraine, Democratic Republic of the Congo",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Afghanistan, Yemen, Occupied Palestinian Territory, South Sudan, Ukraine, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image fi",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-10T18:38:12+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-afghanistan-yemen-occupied-palestinian-territory-south-sudan-ukraine",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "84fb575bdaa8",
     "title_en": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
     "title_ar": "",
@@ -156,23 +226,6 @@
     "credibility": "medium"
   },
   {
-    "id": "191232470e56",
-    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Ukraine",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Ukraine</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Families navigate",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-04T15:47:15+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-ukraine-0",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "51a7ccc4f4e6",
     "title_en": "Gaza: Suspected meningitis cases quadruple",
     "title_ar": "",
@@ -199,24 +252,6 @@
     "source": "UN News",
     "timestamp": "2026-12-04T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "2729435c00f6",
-    "title_en": "Beyond barriers: How disability inclusion transforms humanitarian aid",
-    "title_ar": "",
-    "excerpt_en": "<span>Beyond barriers: How disability inclusion transforms humanitarian aid</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Eliza Lenged",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-03T21:29:04+00:00",
-    "url": "https://www.unocha.org/news/beyond-barriers-how-disability-inclusion-transforms-humanitarian-aid",
     "tags": [
       "aid",
       "humanitarian"
