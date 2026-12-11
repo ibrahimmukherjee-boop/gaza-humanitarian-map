@@ -1,5 +1,31 @@
 [
   {
+    "id": "56fea20065ae",
+    "title_en": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 11 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Haiti, Ecuador, Guatemala, Mexico, Paraguay, Peru</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-11T18:40:14+00:00",
+    "url": "https://reliefweb.int/report/haiti/latin-america-caribbean-weekly-situation-update-11-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "a6d13b093177",
+    "title_en": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+    "title_ar": "",
+    "excerpt_en": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-11T16:54:56+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "202dfca7e8b5",
     "title_en": "Muslim student referred to counter-terrorism unit after Palestine protests",
     "title_ar": "",
@@ -13,19 +39,6 @@
     "credibility": "medium"
   },
   {
-    "id": "11fd3bb0148f",
-    "title_en": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-    "title_ar": "",
-    "excerpt_en": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-11T13:24:53+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "e771e2273351",
     "title_en": "WFP Sao Tome and Principe Country Brief, November 2026",
     "title_ar": "",
@@ -36,45 +49,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-11T12:59:47+00:00",
     "url": "https://reliefweb.int/report/sao-tome-and-principe/wfp-sao-tome-and-principe-country-brief-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "dced3a7a91bb",
-    "title_en": "Israel did not commit genocide alone: Complicity demands consequences",
-    "title_ar": "",
-    "excerpt_en": "Citizen-led tribunals can help hold governments across the world to account for their complicity in Gaza.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-11T12:53:23+00:00",
-    "url": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "7b09895b3dca",
-    "title_en": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
-    "title_ar": "",
-    "excerpt_en": "Jake Strasser drew cheers at The Game Awards as he urged an Xbox boycott over Microsoft’s ties to the Israeli military.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-11T12:49:26+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "34f59c8ced7f",
-    "title_en": "‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel?",
-    "title_ar": "",
-    "excerpt_en": "Much depends on how Israel&#039;s allies meet the moment, analysts say, as they expect little to change for Palestinians.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-11T12:39:36+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
     "credibility": "medium"
   },
   {

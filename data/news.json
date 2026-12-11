@@ -1,5 +1,22 @@
 [
   {
+    "id": "56fea20065ae",
+    "title_en": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 11 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Haiti, Ecuador, Guatemala, Mexico, Paraguay, Peru</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-11T18:40:14+00:00",
+    "url": "https://reliefweb.int/report/haiti/latin-america-caribbean-weekly-situation-update-11-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "e771e2273351",
     "title_en": "WFP Sao Tome and Principe Country Brief, November 2026",
     "title_ar": "",
@@ -257,23 +274,6 @@
     "url": "https://www.unocha.org/news/surviving-earthquake-venezuela",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "6d6b127a99ac",
-    "title_en": "Today's top news: Global Humanitarian Overview, Yemen, Occupied Palestinian Territory, Sudan, Somalia",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Global Humanitarian Overview, Yemen, Occupied Palestinian Territory, Sudan, Somalia</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-07T17:49:09+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-global-humanitarian-overview-yemen-occupied-palestinian-territory-sudan",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
