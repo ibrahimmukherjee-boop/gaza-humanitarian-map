@@ -1,13 +1,31 @@
 [
   {
-    "id": "caccd3daafda",
-    "title_en": "World: Fast facts: UNICEF marks 80 years of transforming children’s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
+    "id": "f0467f986746",
+    "title_en": "oPt: Gaza Shelter & Household Items, Monthly Fact Sheet - November 2026 (Data as of 30 Nov 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: World, Burkina Faso, Kenya</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                              <p><strong>NEW YORK, 11 December 2026 –</strong> Founded in the aftermath of World War II to help children facing hunger, disease, and displac",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: International Organization for Migration, Norwegian Refugee Council, Shelter Cluster</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-11T00:33:05+00:00",
-    "url": "https://reliefweb.int/report/world/fast-facts-unicef-marks-80-years-transforming-childrens-lives-yet-millions-remain-vulnerable-conflict-poverty-climate-hazards-and-inequality",
+    "timestamp": "2026-12-11T06:10:13+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-shelter-household-items-monthly-fact-sheet-november-2026-data-30-nov-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "f0c692219744",
+    "title_en": "Israel/OPT: States must pressure newly formed Israeli government to end state-driven settler violence and impunity",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Amnesty International</div>\n                                                                                              <p>The international community must pressure the newly formed Israeli government, which was announced yesterday, to immediately dismantle",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-11T06:05:51+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/israelopt-states-must-pressure-newly-formed-israeli-government-end-state-driven-settler-violence-and-impunity",
     "tags": [
       "humanitarian"
     ],
@@ -17,14 +35,86 @@
     "credibility": "high"
   },
   {
-    "id": "092c3ebf9664",
-    "title_en": "HAITI : Violence and displacement in Port-au-Prince and Carrefour communes Flash Update No. 1",
+    "id": "760fb7b77832",
+    "title_en": "oPt: “Aid is a double-edged sword.” Community views on an accountable, dignified and sustainable transition in the Gaza Strip - Brief | August 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                            <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/31/bb311825-51fb-4a65-847d-54e5def64edc.png\" /></p>\n          ",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Ground Truth Solutions</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/20/90/20907f2a-cca6-4669-b1e4-1acb52a0a141.png\" /></p>",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-10T20:31:42+00:00",
-    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-port-au-prince-and-carrefour-communes-flash-update-no-1",
+    "timestamp": "2026-12-11T05:54:02+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/aid-double-edged-sword-community-views-accountable-dignified-and-sustainable-transition-gaza-strip-brief-august-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "6dc11688ffb0",
+    "title_en": "oPt: A people-driven blueprint for recovery in Palestine. Community perceptions on agency, aid and rebuilding in the West Bank and the Gaza Strip - October 2026 [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Ground Truth Solutions</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0d/15/0d15af38-09e5-4591-9ba2-2182c6d7f380.png\" /></p>",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-11T05:49:17+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/people-driven-blueprint-recovery-palestine-community-perceptions-agency-aid-and-rebuilding-west-bank-and-gaza-strip-october-2026-enar",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "43184b04fb48",
+    "title_en": "Kenya: Humanitarian aid stalled in Moyale as 60,000 people wait for relief",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Source: Médecins Sans Frontières</div>\n                                                                                                                <p><strong>Moyale, Kenya, 10 December 2026:</strong> More than 45 days after fleeing violence in Ethiopia, thousands of people in",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-11T05:12:17+00:00",
+    "url": "https://reliefweb.int/report/kenya/kenya-humanitarian-aid-stalled-moyale-60000-people-wait-relief",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "4299457a96d6",
+    "title_en": "oPt: First death of newborn infant from hypothermia reported by Nasser Hospital in Gaza",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Medical Aid for Palestinians</div>\n                                                                                                                <p><strong>Medical teams at Nasser Hospital have reported the death of an 11-day-old baby due to hypothermia as ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-11T04:54:09+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/first-death-newborn-infant-hypothermia-reported-nasser-hospital-gaza",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "ea7c94a016fd",
+    "title_en": "oPt: Gaza Quarterly Protection Monitoring and Analysis Report (July - September 2026): Trapped in a Cycle of Violence: From Recurrent Harm to Protracted Protection Crisis",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Danish Refugee Council</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0e/c4/0ec4afd9-f8c8-4e39-a75d-c4ed489ac006.png\" /></p>",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-11T04:23:26+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-quarterly-protection-monitoring-and-analysis-report-july-september-2026-trapped-cycle-violence-recurrent-harm-protracted-protection-crisis",
     "tags": [
       "displacement",
       "humanitarian"
@@ -35,33 +125,15 @@
     "credibility": "high"
   },
   {
-    "id": "a09b24a0036a",
-    "title_en": "Barbados: The State of Anticipatory Action in the Caribbean in 2026",
+    "id": "f67b22d9c4eb",
+    "title_en": "oPt: Beyond the wounds of war: Gaza’s quiet fight against cancer",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Barbados, Antigua and Barbuda, Belize, Cuba, Dominica, Dominican Republic, Haiti, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago</div>\n                                      <div class=\"tag source\">Sources: Caribbean Disaster Emergency Management Agency, UN Office for the Coordination of Humanitarian Affairs</div>\n      ",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Canadian Lutheran World Relief</div>\n                                                                                              <p><strong>December 10, 2026</strong><br /><strong>By Muhammad Tahir</strong></p>\n<p>In Gaza, where survival has become a daily ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-10T19:26:48+00:00",
-    "url": "https://reliefweb.int/report/barbados/state-anticipatory-action-caribbean-2026",
+    "timestamp": "2026-12-11T03:05:11+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/beyond-wounds-war-gazas-quiet-fight-against-cancer",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "6cdf0b9e3671",
-    "title_en": "oPt: WFP Palestine Emergency Response External Situation Report #101, 10 December (Reporting period: 1-30 November 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6b/9d/6b9d3726-5e31-40da-b95f-88661a1b8b14.png\" /></p>\n                        <p>Please ref",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-10T19:05:38+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-101-10-december-reporting-period-1-30-november-2026",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
