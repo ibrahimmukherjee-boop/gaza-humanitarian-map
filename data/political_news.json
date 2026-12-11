@@ -1,5 +1,18 @@
 [
   {
+    "id": "eca8a6ca6ac2",
+    "title_en": "Netanyahu is out. So what’s next for Palestinians?",
+    "title_ar": "",
+    "excerpt_en": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-11T02:45:56+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "caccd3daafda",
     "title_en": "World: Fast facts: UNICEF marks 80 years of transforming children’s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
     "title_ar": "",
@@ -39,19 +52,6 @@
     "credibility": "medium"
   },
   {
-    "id": "5e3e20459f45",
-    "title_en": "Palestinian teenager buried after Israel returns body held for a year",
-    "title_ar": "",
-    "excerpt_en": "The body of 15-year-old Bilal Sabarneh was returned to his family after being held by Israel for more than a year.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-10T20:09:00+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "a09b24a0036a",
     "title_en": "Barbados: The State of Anticipatory Action in the Caribbean in 2026",
     "title_ar": "",
@@ -75,19 +75,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-10T19:05:38+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-101-10-december-reporting-period-1-30-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "84fb575bdaa8",
-    "title_en": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Central African Republic</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/11/33/1133e412-3a23-4f9e-807",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-10T15:45:45+00:00",
-    "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-97-8-december-2026",
     "credibility": "medium"
   },
   {
