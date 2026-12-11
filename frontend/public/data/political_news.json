@@ -1,5 +1,31 @@
 [
   {
+    "id": "caccd3daafda",
+    "title_en": "World: Fast facts: UNICEF marks 80 years of transforming children’s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: World, Burkina Faso, Kenya</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                              <p><strong>NEW YORK, 11 December 2026 –</strong> Founded in the aftermath of World War II to help children facing hunger, disease, and displac",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-11T00:33:05+00:00",
+    "url": "https://reliefweb.int/report/world/fast-facts-unicef-marks-80-years-transforming-childrens-lives-yet-millions-remain-vulnerable-conflict-poverty-climate-hazards-and-inequality",
+    "credibility": "medium"
+  },
+  {
+    "id": "5d1a5f53656e",
+    "title_en": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+    "title_ar": "",
+    "excerpt_en": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-10T22:04:32+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "092c3ebf9664",
     "title_en": "HAITI : Violence and displacement in Port-au-Prince and Carrefour communes Flash Update No. 1",
     "title_ar": "",
@@ -62,32 +88,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-10T15:45:45+00:00",
     "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-97-8-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "9ecfeafb2f44",
-    "title_en": "oPt: Without Income: The Economic Realities, Coping Strategies and Livelihood Priorities of Persons With and Without Disabilities in the Gaza Strip",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Atfaluna Society for Deaf Children</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e8/a5/e8a50ace-a37c-4e6e-87c9-25b2599cfb33",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-10T13:53:56+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/without-income-economic-realities-coping-strategies-and-livelihood-priorities-persons-and-without-disabilities-gaza-strip",
-    "credibility": "medium"
-  },
-  {
-    "id": "e43851929442",
-    "title_en": "UNHCR Mauritania - Economic Inclusion Factsheet - December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Mauritania</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2f/09/2f094836-9a8d-55f7-ada8-d40d22df0fcd.png\" /></p>\n        ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-10T13:03:21+00:00",
-    "url": "https://reliefweb.int/report/mauritania/unhcr-mauritania-economic-inclusion-factsheet-december-2026",
     "credibility": "medium"
   },
   {
