@@ -1,5 +1,39 @@
 [
   {
+    "id": "643d33767eb1",
+    "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "title_ar": "",
+    "excerpt_en": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "timestamp": "2026-12-12T12:44:39+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "medium"
+  },
+  {
+    "id": "9d26efb3884d",
+    "title_en": "Bringing war-torn Gaza’s historic Firas Market back to life",
+    "title_ar": "",
+    "excerpt_en": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "timestamp": "2026-12-12T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "56fea20065ae",
     "title_en": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 11 December 2026",
     "title_ar": "",
@@ -377,24 +411,6 @@
     "source": "UN News",
     "timestamp": "2026-11-20T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/11/1168849",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "c5340db25657",
-    "title_en": "Winter rains deepen Gaza crisis amid restricted access and aid cuts",
-    "title_ar": "",
-    "excerpt_en": "Gaza is facing a deepening shelter, sanitation and food security crisis as winter rains flood makeshift shelters, destroy scarce food supplies and leave displaced families struggling to stay warm and fed.&nbsp;",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "timestamp": "2026-11-17T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168821",
     "tags": [
       "aid",
       "humanitarian"
