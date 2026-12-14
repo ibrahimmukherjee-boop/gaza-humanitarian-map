@@ -17,6 +17,23 @@
     "credibility": "high"
   },
   {
+    "id": "c3d9314defbf",
+    "title_en": "oPt: Statement on Gaza by Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, 13 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                              <p>I am concluding another week of practical discussions in the Middle East.</p>\n<p>Regrettably I did no",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-14T16:08:22+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/statement-gaza-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-13-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "d575f05630d2",
     "title_en": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
     "title_ar": "",
@@ -27,6 +44,41 @@
     "url": "https://www.unocha.org/news/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
     "tags": [
       "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "a0c8e9141de1",
+    "title_en": "World: UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/02/f1/02f13c56-6276-52b2-a60d-686b5f7603cd.png\" /></p>\n             ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-14T14:03:09+00:00",
+    "url": "https://reliefweb.int/report/world/unhcr-regional-bureau-europe-mixed-movements-arrival-trends-2026-q3",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0b94d23838dc",
+    "title_en": "oPt: UNICEF State of Palestine Humanitarian Winter Situation Update (Gaza Strip and West Bank) - 12 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/d3/bfd3ade5-b907-4a7a-ac7d-514c94c015",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-14T13:11:23+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+    "tags": [
       "humanitarian"
     ],
     "location_tags": [
