@@ -1,92 +1,5 @@
 [
   {
-    "id": "748ea896c290",
-    "title_en": "Today's top news: Occupied Palestinian Territory, Ukraine, Democratic Republic of the Congo, Sudan, Haiti, Afghanistan",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Occupied Palestinian Territory, Ukraine, Democratic Republic of the Congo, Sudan, Haiti, Afghanistan</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--l",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-14T17:18:06+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-ukraine-democratic-republic-congo-sudan-haiti",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "c3d9314defbf",
-    "title_en": "oPt: Statement on Gaza by Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, 13 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                              <p>I am concluding another week of practical discussions in the Middle East.</p>\n<p>Regrettably I did no",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-14T16:08:22+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/statement-gaza-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-13-december-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "d575f05630d2",
-    "title_en": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-    "title_ar": "",
-    "excerpt_en": "<span>UN relief chief urges immediate action to seize opening for more aid into Gaza</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"Peo",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-14T14:37:05+00:00",
-    "url": "https://www.unocha.org/news/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "a0c8e9141de1",
-    "title_en": "World: UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/02/f1/02f13c56-6276-52b2-a60d-686b5f7603cd.png\" /></p>\n             ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-14T14:03:09+00:00",
-    "url": "https://reliefweb.int/report/world/unhcr-regional-bureau-europe-mixed-movements-arrival-trends-2026-q3",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0b94d23838dc",
-    "title_en": "oPt: UNICEF State of Palestine Humanitarian Winter Situation Update (Gaza Strip and West Bank) - 12 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/d3/bfd3ade5-b907-4a7a-ac7d-514c94c015",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-14T13:11:23+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "30b2778e30fe",
     "title_en": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
     "title_ar": "",
@@ -129,23 +42,6 @@
     "source": "UN News",
     "timestamp": "2026-12-12T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b6da8f2ace3e",
-    "title_en": "Today's top news: Afghanistan, Yemen, Occupied Palestinian Territory, South Sudan, Ukraine, Democratic Republic of the Congo",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Afghanistan, Yemen, Occupied Palestinian Territory, South Sudan, Ukraine, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image fi",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-10T18:38:12+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-afghanistan-yemen-occupied-palestinian-territory-south-sudan-ukraine",
     "tags": [
       "humanitarian"
     ],
