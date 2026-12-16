@@ -1,39 +1,5 @@
 [
   {
-    "id": "5bfe138080de",
-    "title_en": "World: Leadership in Humanitarian Action: Handbook for Humanitarian Coordinators (2027 Edition)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: Inter-Agency Standing Committee</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/eb/44/eb44da5f-38f8-46de-b573-efe73c68e802.png\" /></p>\n               ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-16T02:57:41+00:00",
-    "url": "https://reliefweb.int/report/world/leadership-humanitarian-action-handbook-humanitarian-coordinators-2027-edition",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b14bc8e9b86d",
-    "title_en": "Preliminary satellite-derived flood impact assessment - Gaza Strip (occupied Palestinian territory) - Report issued 15 Dec. 2026, based on data as of 11 Dec. 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Satellite Centre</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/de/17de17b9-bf12-4ac9-87ed-52019b634e36.png\" /></p>\n  ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-16T02:27:21+00:00",
-    "url": "https://reliefweb.int/map/occupied-palestinian-territory/preliminary-satellite-derived-flood-impact-assessment-gaza-strip-occupied-palestinian-territory-report-issued-15-dec-2026-based-data-11-dec-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "cb8b55d31f0e",
     "title_en": "Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia",
     "title_ar": "",
@@ -83,23 +49,6 @@
       "Gaza Strip"
     ],
     "credibility": "medium"
-  },
-  {
-    "id": "842468f0778e",
-    "title_en": "Haiti: National Response Situation Report No. 4 As of 31 October 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/fd/c4/fdc422aa-d006-40d3-9312",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-15T14:11:27+00:00",
-    "url": "https://reliefweb.int/report/haiti/haiti-national-response-situation-report-no-4-31-october-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
   },
   {
     "id": "748ea896c290",
