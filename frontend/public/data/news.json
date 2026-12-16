@@ -1,5 +1,39 @@
 [
   {
+    "id": "cb8b55d31f0e",
+    "title_en": "Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidde",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-15T17:34:35+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-central-emergency-response-fund-occupied-palestinian-territory-yemen-ukraine",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "7377fcd4c594",
+    "title_en": "UN relief chief urges donors to renew support for CERF as humanitarian needs grow",
+    "title_ar": "",
+    "excerpt_en": "<span>UN relief chief urges donors to renew support for CERF as humanitarian needs grow</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article>\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--label-hidden field__item\">  <img alt=\"",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-15T17:00:36+00:00",
+    "url": "https://www.unocha.org/news/un-relief-chief-urges-donors-renew-support-cerf-humanitarian-needs-grow",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "81e2e9cbe0f3",
     "title_en": "Israel and EU's top diplomats promise to repair strained relations",
     "title_ar": "",
