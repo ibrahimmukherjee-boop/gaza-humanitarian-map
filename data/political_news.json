@@ -1,5 +1,44 @@
 [
   {
+    "id": "404ba2f7ef9a",
+    "title_en": "Kenya: Humanitarian situation of displaced people in Moyale, Marsabit County Flash Update No. 3 (17 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/05/fc/05fc765f-2b",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-17T13:10:44+00:00",
+    "url": "https://reliefweb.int/report/kenya/kenya-humanitarian-situation-displaced-people-moyale-marsabit-county-flash-update-no-3-17-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "a438cff89174",
+    "title_en": "Attacks on Health Care in the occupied Palestinian territory (16 - 30 November 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Insecurity Insight</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/90/54/90544519-a10b-4eaa-abc7-5cf7123474d9.png\" /></p>\n   ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-17T12:46:32+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/attacks-health-care-occupied-palestinian-territory-16-30-november-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "aa888091c736",
+    "title_en": "WFP Nepal External Situation Report, 17 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Nepal</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/ff/2bff8de9-dc7f-4897-9d7a-523611165b10.png\" /></p>\n                        <p>Please refer to the attached file.<",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-17T12:45:27+00:00",
+    "url": "https://reliefweb.int/report/nepal/wfp-nepal-external-situation-report-17-december-2026",
+    "credibility": "medium"
+  },
+  {
     "id": "60e6c82a2bf8",
     "title_en": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
     "title_ar": "",
@@ -23,6 +62,19 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-17T10:22:54+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "7fade1154f6b",
+    "title_en": "Maldives, Sri Lanka | Tropical cyclone Kaani - DG ECHO Daily Map | 16/12/2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Sri Lanka, Maldives</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnai",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-17T10:20:23+00:00",
+    "url": "https://reliefweb.int/map/sri-lanka/maldives-sri-lanka-tropical-cyclone-kaani-dg-echo-daily-map-16122026",
     "credibility": "medium"
   },
   {
