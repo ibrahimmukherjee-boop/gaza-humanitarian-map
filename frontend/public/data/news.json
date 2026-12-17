@@ -1,5 +1,40 @@
 [
   {
+    "id": "ea51bb584593",
+    "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumb",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-17T18:17:24+00:00",
+    "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "e1ff7072c285",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-17T17:53:54+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "b44c8fe7b0f0",
     "title_en": "Israel's new government condemned for advancing plans for 3,000 settler homes",
     "title_ar": "",
@@ -98,24 +133,6 @@
     "url": "https://reliefweb.int/report/kenya/kenya-humanitarian-situation-displaced-people-moyale-marsabit-county-flash-update-no-3-17-december-2026",
     "tags": [
       "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "a438cff89174",
-    "title_en": "Attacks on Health Care in the occupied Palestinian territory (16 - 30 November 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Insecurity Insight</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/90/54/90544519-a10b-4eaa-abc7-5cf7123474d9.png\" /></p>\n   ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-17T12:46:32+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/attacks-health-care-occupied-palestinian-territory-16-30-november-2026",
-    "tags": [
-      "health",
       "humanitarian"
     ],
     "location_tags": [
