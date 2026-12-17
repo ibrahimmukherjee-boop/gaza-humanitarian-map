@@ -1,5 +1,18 @@
 [
   {
+    "id": "abc91e2b6f8d",
+    "title_en": "Another miserable night in Gaza",
+    "title_ar": "",
+    "excerpt_en": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-17T00:07:52+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "a8ce585627fd",
     "title_en": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
     "title_ar": "",
@@ -49,6 +62,45 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-16T18:53:17+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "dfb98c8b51da",
+    "title_en": "HAITI: Violence and displacement in the communes of Port-au-Prince and Carrefour Flash Update No. 2 As of 15 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d5/6a/d56a354f-9da0-4e9c-9040",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-16T16:47:09+00:00",
+    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "ba65b0fb8888",
+    "title_en": "WFP Guatemala Country Brief December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Guatemala</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a7/12/a7129a92-56e3-4afc-9d83-93cbbb982504.png\" /></p>\n                        <p>Please refer to the attached fi",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-16T15:02:21+00:00",
+    "url": "https://reliefweb.int/report/guatemala/wfp-guatemala-country-brief-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "62c3baf5761e",
+    "title_en": "WFP Benin Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Benin</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a8/cc/a8cc129a-1c30-4d4a-8fa2-a57ded3a9768.png\" /></p>\n                        <p",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-16T12:29:35+00:00",
+    "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
     "credibility": "medium"
   },
   {
