@@ -1,5 +1,18 @@
 [
   {
+    "id": "d418618fa4d3",
+    "title_en": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+    "title_ar": "",
+    "excerpt_en": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-17T19:22:09+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "ea51bb584593",
     "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
     "title_ar": "",
@@ -23,19 +36,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-17T18:17:15+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "7a992c12a310",
-    "title_en": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-    "title_ar": "",
-    "excerpt_en": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-17T16:42:17+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -78,19 +78,6 @@
     "credibility": "medium"
   },
   {
-    "id": "4c3cff210f23",
-    "title_en": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-    "title_ar": "",
-    "excerpt_en": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-17T14:13:23+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "9ff12f12e01b",
     "title_en": "WFP Kenya Country Brief, November 2026",
     "title_ar": "",
@@ -117,23 +104,10 @@
     "credibility": "medium"
   },
   {
-    "id": "404ba2f7ef9a",
-    "title_en": "Kenya: Humanitarian situation of displaced people in Moyale, Marsabit County Flash Update No. 3 (17 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/05/fc/05fc765f-2b",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-17T13:10:44+00:00",
-    "url": "https://reliefweb.int/report/kenya/kenya-humanitarian-situation-displaced-people-moyale-marsabit-county-flash-update-no-3-17-december-2026",
-    "credibility": "medium"
-  },
-  {
     "id": "69a342a35912",
     "title_en": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
     "title_ar": "",
-    "excerpt_en": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+    "excerpt_en": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues ",
     "excerpt_ar": "",
     "source": "UN News",
     "source_region": "international",
