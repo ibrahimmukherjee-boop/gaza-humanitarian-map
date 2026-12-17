@@ -1,5 +1,22 @@
 [
   {
+    "id": "63566f53787b",
+    "title_en": "oPt: Gaza: Israeli Forces Kill, Wound Children [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Human Rights Watch</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/94/3e/943e9cba-18a4-4018-bce4-86702976be7d.png\" /></p>\n   ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-17T06:12:55+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-kill-wound-children-enar",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "da22f0e746ba",
     "title_en": "World: The Model Humanitarian: Ensuring AI Has Humanitarian Values (December 2026)",
     "title_ar": "",
@@ -17,24 +34,6 @@
     "credibility": "high"
   },
   {
-    "id": "dfb98c8b51da",
-    "title_en": "HAITI: Violence and displacement in the communes of Port-au-Prince and Carrefour Flash Update No. 2 As of 15 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d5/6a/d56a354f-9da0-4e9c-9040",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-16T16:47:09+00:00",
-    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "17c67e479b05",
     "title_en": "UN relief chief urges action to champion disability inclusion in humanitarian responses",
     "title_ar": "",
@@ -44,24 +43,6 @@
     "timestamp": "2026-12-16T16:40:01+00:00",
     "url": "https://www.unocha.org/news/un-relief-chief-urges-action-champion-disability-inclusion-humanitarian-responses",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "ba65b0fb8888",
-    "title_en": "WFP Guatemala Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Guatemala</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a7/12/a7129a92-56e3-4afc-9d83-93cbbb982504.png\" /></p>\n    ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-16T15:02:21+00:00",
-    "url": "https://reliefweb.int/report/guatemala/wfp-guatemala-country-brief-december-2026",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
