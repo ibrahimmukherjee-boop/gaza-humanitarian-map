@@ -1,5 +1,39 @@
 [
   {
+    "id": "2f2824bd4bb3",
+    "title_en": "Statement on Haiti by Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/28/1728e89a-a095-483a-8142-63f6ca202874.png\"",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-18T18:16:21+00:00",
+    "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "374cc10cbefa",
+    "title_en": "Ecuador: Latin America & The Caribbean Weekly Situation Update as of 18 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                     ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-18T18:08:02+00:00",
+    "url": "https://reliefweb.int/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "5b08ecea011a",
     "title_en": "Paraguay | Recent floods - DG ECHO Daily Map | 18/12/2026",
     "title_ar": "",
@@ -60,42 +94,6 @@
     "source": "ReliefWeb",
     "timestamp": "2026-12-18T13:18:12+00:00",
     "url": "https://reliefweb.int/report/niger/wfp-niger-country-brief-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "48928aeb59e6",
-    "title_en": "Northern Mozambique: 10,000s of people flee escalating violence",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: Norwegian Refugee Council</div>\n                                                                                              <h2>Northern Mozambique: 10,000s of people flee escalating violence</h2>\n<p>Nearly 68,000 people have been forced to flee their homes in northern Mozambi",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T12:33:05+00:00",
-    "url": "https://reliefweb.int/report/mozambique/northern-mozambique-10000s-people-flee-escalating-violence",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "ca01e90daa3f",
-    "title_en": "WFP Ecuador Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ecuador</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/20/37/203725c3-0b33-484b-8610-424994b5a67a.png\" /></p>\n                        ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T12:29:12+00:00",
-    "url": "https://reliefweb.int/report/ecuador/wfp-ecuador-country-brief-december-2026",
     "tags": [
       "aid",
       "humanitarian"
