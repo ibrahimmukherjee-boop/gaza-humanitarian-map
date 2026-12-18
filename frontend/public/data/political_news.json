@@ -1,5 +1,57 @@
 [
   {
+    "id": "cf9fe7364699",
+    "title_en": "1-month-old baby dies from extreme cold in Gaza",
+    "title_ar": "",
+    "excerpt_en": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-18T11:14:11+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "6e7e849a38c6",
+    "title_en": "WFP Central African Republic Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Central African Republic</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/a4/c0a4745e-c06f-48d6-a569-d0d51908c7d5.png\" /></p>\n                        <p>Please refer to ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-18T10:50:38+00:00",
+    "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "c147c731ba43",
+    "title_en": "oPt: “The dismantling of a generation’s future”: As child marriage rates rise in Gaza, calls mount to ensure girls’ rights and choices",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: United Nations Population Fund</div>\n                                                                                              <p><strong>GAZA STRIP, State of Palestine –</strong> Before October 2023, Shaimaa* was determined to finish school, go to univer",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-18T07:40:27+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/dismantling-generations-future-child-marriage-rates-rise-gaza-calls-mount-ensure-girls-rights-and-choices",
+    "credibility": "medium"
+  },
+  {
+    "id": "cd03dd3b5541",
+    "title_en": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+    "title_ar": "",
+    "excerpt_en": "Experts anticipate Israel&#039;s new government may show greater willingness to advance the stalled Gaza peace plan.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-18T07:30:34+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "f0a6ddce6d65",
     "title_en": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
     "title_ar": "",
@@ -10,45 +62,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-18T06:30:04+00:00",
     "url": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
-    "credibility": "medium"
-  },
-  {
-    "id": "16d79da5352c",
-    "title_en": "oPt: Amnesty International briefing to the UN Security Council on the situation in Gaza",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Amnesty International</div>\n                                                                                              <p><em><strong>Amnesty International Researcher on Israel and the Occupied Palestinian Territory, Budour Hassan, briefed the UN Security ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-18T05:45:47+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/amnesty-international-briefing-un-security-council-situation-gaza",
-    "credibility": "medium"
-  },
-  {
-    "id": "dd23ae6de529",
-    "title_en": "Fiji: WFP Pacific Situation Report on El Niño Drought Response #1, 18 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Fiji, Kiribati, Marshall Islands, Republic of Naoero, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-18T04:30:35+00:00",
-    "url": "https://reliefweb.int/report/fiji/wfp-pacific-situation-report-el-nino-drought-response-1-18-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "975e7e75553e",
-    "title_en": "Disaster Management Reference Handbook (December 2026) - India",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: India, Sri Lanka</div>\n                                      <div class=\"tag source\">Source: Center for Excellence in Disaster Management and Humanitarian Assistance</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-18T02:19:21+00:00",
-    "url": "https://reliefweb.int/report/india/disaster-management-reference-handbook-december-2026-india",
     "credibility": "medium"
   },
   {
