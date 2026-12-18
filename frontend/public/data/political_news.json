@@ -1,5 +1,18 @@
 [
   {
+    "id": "6f5948ea6fac",
+    "title_en": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+    "title_ar": "",
+    "excerpt_en": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-18T20:06:49+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "b595376cca86",
     "title_en": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
     "title_ar": "",
@@ -88,19 +101,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-18T14:32:14+00:00",
     "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
-    "credibility": "medium"
-  },
-  {
-    "id": "2c86ca2b520c",
-    "title_en": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-    "title_ar": "",
-    "excerpt_en": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-18T13:54:52+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
     "credibility": "medium"
   },
   {
