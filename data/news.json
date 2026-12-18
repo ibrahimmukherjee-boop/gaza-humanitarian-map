@@ -1,5 +1,40 @@
 [
   {
+    "id": "5b08ecea011a",
+    "title_en": "Paraguay | Recent floods - DG ECHO Daily Map | 18/12/2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Paraguay</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thu",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-18T15:17:26+00:00",
+    "url": "https://reliefweb.int/map/paraguay/paraguay-recent-floods-dg-echo-daily-map-18122026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "dc64b4b4281c",
+    "title_en": "Johanniter launch humanitarian assistance project in Mozambique’s Cabo Delgado as El Niño intensifies risks",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: Johanniter-Unfall-Hilfe</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/31/c4/31c41814-3836-4b4a-b6c5-69283ee471bb.png\" /></p>\n                  ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-18T14:32:14+00:00",
+    "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "12e7b6bbae00",
     "title_en": "oPt: A UNFPA Framework for Adolescent Girls’ Programming in Palestine",
     "title_ar": "",
@@ -18,33 +53,15 @@
   },
   {
     "id": "a572e3921a19",
-    "title_en": "WFP Niger Country Brief December 2026",
+    "title_en": "WFP Niger Country Brief, December 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Niger</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/71/8d7120b9-a396-4028-9694-dd4f377b8480.png\" /></p>\n                        <p>Please refer to the attached file.<",
+    "excerpt_en": "<div class=\"tag country\">Country: Niger</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/71/8d7120b9-a396-4028-9694-dd4f377b8480.png\" /></p>\n                        <p",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-18T13:18:12+00:00",
     "url": "https://reliefweb.int/report/niger/wfp-niger-country-brief-december-2026",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "530ed0b6329b",
-    "title_en": "World: What brings people back? Reflections on trust and humanitarian action | The Chronicles of Displacement",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: ODI - Humanitarian Practice Network</div>\n                                                                                              <p><em>By <strong>Roy Gebrayel</strong></em></p>\n<p>Accountability in humanitarian action is a curious concept. It is everywhere in some circles, ba",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T12:39:40+00:00",
-    "url": "https://reliefweb.int/report/world/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement",
-    "tags": [
-      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -79,76 +96,6 @@
     "source": "ReliefWeb",
     "timestamp": "2026-12-18T12:29:12+00:00",
     "url": "https://reliefweb.int/report/ecuador/wfp-ecuador-country-brief-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "cf2d868fb23c",
-    "title_en": "oPt: Humanitarian Situation Report | 17 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d4/7",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T12:26:36+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-17-december-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "c29ea45801c8",
-    "title_en": "oPt: Reported impact snapshot | Gaza Strip (16 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/af/49/af4976ca-6a1c-4f",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T12:24:46+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-16-december-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "cabc710fbb3f",
-    "title_en": "World: UNHCR: Route-Based Approach: At a Glance - (December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/80/a1/80a19e9b-68ba-55ad-bfc2-6e34c1180179.png\" /></p>\n             ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T12:03:11+00:00",
-    "url": "https://reliefweb.int/report/world/unhcr-route-based-approach-glance-december-2026",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "6e7e849a38c6",
-    "title_en": "WFP Central African Republic Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Central African Republic</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/a4/c0a4745e-c06f-48d6-a569-d0d51908c7d5.png\" /></p>\n       ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T10:50:38+00:00",
-    "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
     "tags": [
       "aid",
       "humanitarian"
