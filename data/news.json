@@ -1,57 +1,5 @@
 [
   {
-    "id": "6e7e849a38c6",
-    "title_en": "WFP Central African Republic Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Central African Republic</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/a4/c0a4745e-c06f-48d6-a569-d0d51908c7d5.png\" /></p>\n       ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T10:50:38+00:00",
-    "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "c147c731ba43",
-    "title_en": "oPt: “The dismantling of a generation’s future”: As child marriage rates rise in Gaza, calls mount to ensure girls’ rights and choices",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: United Nations Population Fund</div>\n                                                                                              <p><strong>GAZA STRIP, State of Palestine –</strong> Before October 2023, Shaimaa* was determined to finish school, go to univer",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T07:40:27+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/dismantling-generations-future-child-marriage-rates-rise-gaza-calls-mount-ensure-girls-rights-and-choices",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "f0a6ddce6d65",
-    "title_en": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Burundi, Rwanda, Uganda, United Republic of Tanzania</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/26/9c/269c04c3-2",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-18T06:30:04+00:00",
-    "url": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "02a3e01cfeca",
     "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
     "title_ar": "",
@@ -67,23 +15,6 @@
       "Gaza Strip"
     ],
     "credibility": "medium"
-  },
-  {
-    "id": "e1ff7072c285",
-    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-17T17:53:54+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
   },
   {
     "id": "b44c8fe7b0f0",
@@ -114,57 +45,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "17c67e479b05",
-    "title_en": "UN relief chief urges action to champion disability inclusion in humanitarian responses",
-    "title_ar": "",
-    "excerpt_en": "<span>UN relief chief urges action to champion disability inclusion in humanitarian responses</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thum",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-16T16:40:01+00:00",
-    "url": "https://www.unocha.org/news/un-relief-chief-urges-action-champion-disability-inclusion-humanitarian-responses",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "cb8b55d31f0e",
-    "title_en": "Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"f",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-15T17:34:35+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-central-emergency-response-fund-occupied-palestinian-territory-yemen-ukraine",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "7377fcd4c594",
-    "title_en": "UN relief chief urges donors to renew support for CERF as humanitarian needs grow",
-    "title_ar": "",
-    "excerpt_en": "<span>UN relief chief urges donors to renew support for CERF as humanitarian needs grow</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail ",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-15T17:00:36+00:00",
-    "url": "https://www.unocha.org/news/un-relief-chief-urges-donors-renew-support-cerf-humanitarian-needs-grow",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
