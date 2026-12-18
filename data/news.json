@@ -3,7 +3,7 @@
     "id": "ea51bb584593",
     "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumb",
+    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previe",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-17T18:17:24+00:00",
@@ -27,6 +27,41 @@
     "timestamp": "2026-12-17T17:53:54+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
     "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "8c5e6db2a768",
+    "title_en": "oPt: Remarks by the Assistant Secretary-General at the Security Council on the Middle East [as delivered] (17 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Department of Political and Peacebuilding Affairs</div>\n                                                                                              <p><strong>New York, UN</strong></p>\n<p>Khaled Khiari, Assistant Secretary-General for the Middle East, Eu",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-17T17:33:07+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-assistant-secretary-general-security-council-middle-east-delivered-17-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2849db7c36c8",
+    "title_en": "ACNUR Chile: Hoja Informativa Estadística Población Venezolana - Junio 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Chile, Afghanistan, Colombia, Cuba, occupied Palestinian territory, Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/st",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-17T16:03:34+00:00",
+    "url": "https://reliefweb.int/report/chile/acnur-chile-hoja-informativa-estadistica-poblacion-venezolana-junio-2026",
+    "tags": [
+      "displacement",
       "humanitarian"
     ],
     "location_tags": [
