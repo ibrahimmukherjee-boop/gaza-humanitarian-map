@@ -104,6 +104,24 @@
     "credibility": "high"
   },
   {
+    "id": "8fe1fdbe0ce7",
+    "title_en": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "title_ar": "",
+    "excerpt_en": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "timestamp": "2026-12-18T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "02a3e01cfeca",
     "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
     "title_ar": "",
@@ -390,41 +408,6 @@
     "source": "UN News",
     "timestamp": "2026-11-29T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0179896dff2c",
-    "title_en": "Türk warns of widening risk of atrocity crimes against Palestinians",
-    "title_ar": "",
-    "excerpt_en": "UN human rights chief Volker Türk on Wednesday warned of a widening risk of further atrocity crimes by Israel against Palestinians, saying violence in the occupied West Bank in recent months has heightened existential fears.",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "timestamp": "2026-11-25T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "47a84167ae20",
-    "title_en": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-    "title_ar": "",
-    "excerpt_en": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "timestamp": "2026-11-25T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
     "tags": [
       "health",
       "humanitarian"
