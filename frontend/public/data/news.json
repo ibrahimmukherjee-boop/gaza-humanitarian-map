@@ -1,5 +1,92 @@
 [
   {
+    "id": "6ec1aee39045",
+    "title_en": "UNHCR Jordan: Participatory Assessment Report- (January-July 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Jordan</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b7/1c/b71c8562-ba4f-53d1-b1af-0e6ad4d69103.png\" /></p>\n            ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T09:03:10+00:00",
+    "url": "https://reliefweb.int/report/jordan/unhcr-jordan-participatory-assessment-report-january-july-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "0c7391268db8",
+    "title_en": "occupied Palestinian territory (oPt) Situation Analysis: [30/11/2026] - [06/12/2026]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Data Friendly Space</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/ac/82ac756e-0ad3-5db9-ae80-dcd1cd27b2bd.png\" /></p>\n  ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T07:33:01+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-situation-analysis-30112026-06122026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "66d663224dbc",
+    "title_en": "World: ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (2026-2030)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Sources: Association of Southeast Asian Nations, UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/cc/",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T06:59:54+00:00",
+    "url": "https://reliefweb.int/report/world/asean-un-joint-strategic-plan-action-disaster-management-v-2026-2030",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "57b827e1b5b6",
+    "title_en": "Cuba: Humanitarian Action for Children 2027 - Latin America and Caribbean Region",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Cuba, Antigua and Barbuda, Argentina, Barbados, Belize, Bolivia (Plurinational State of), Brazil, Chile, Costa Rica, Dominica, Dominican Republic, Ecuador, El Salvador, Grenada, Guatemala, Guyana, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago, Urug",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T06:26:36+00:00",
+    "url": "https://reliefweb.int/report/cuba/humanitarian-action-children-2027-latin-america-and-caribbean-region",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "610e5d877a5a",
+    "title_en": "WFP Cambodia Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Cambodia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/9c/ce9c6c26-e4de-4a20-8914-063d6cb525d4.png\" /></p>\n                       ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T05:07:49+00:00",
+    "url": "https://reliefweb.int/report/cambodia/wfp-cambodia-country-brief-december-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "8fe1fdbe0ce7",
     "title_en": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
     "title_ar": "",
@@ -35,6 +122,23 @@
     "credibility": "medium"
   },
   {
+    "id": "e1ff7072c285",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-17T17:53:54+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "b44c8fe7b0f0",
     "title_en": "Israel's new government condemned for advancing plans for 3,000 settler homes",
     "title_ar": "",
@@ -63,6 +167,57 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
     "tags": [
       "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "17c67e479b05",
+    "title_en": "UN relief chief urges action to champion disability inclusion in humanitarian responses",
+    "title_ar": "",
+    "excerpt_en": "<span>UN relief chief urges action to champion disability inclusion in humanitarian responses</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thum",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-16T16:40:01+00:00",
+    "url": "https://www.unocha.org/news/un-relief-chief-urges-action-champion-disability-inclusion-humanitarian-responses",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "cb8b55d31f0e",
+    "title_en": "Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news:  Central Emergency Response Fund, Occupied Palestinian Territory, Yemen, Ukraine, Colombia</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"f",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-15T17:34:35+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-central-emergency-response-fund-occupied-palestinian-territory-yemen-ukraine",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "7377fcd4c594",
+    "title_en": "UN relief chief urges donors to renew support for CERF as humanitarian needs grow",
+    "title_ar": "",
+    "excerpt_en": "<span>UN relief chief urges donors to renew support for CERF as humanitarian needs grow</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail ",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-15T17:00:36+00:00",
+    "url": "https://www.unocha.org/news/un-relief-chief-urges-donors-renew-support-cerf-humanitarian-needs-grow",
+    "tags": [
       "humanitarian"
     ],
     "location_tags": [
