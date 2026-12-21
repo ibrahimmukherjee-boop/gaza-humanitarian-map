@@ -1,5 +1,57 @@
 [
   {
+    "id": "762edec5a00a",
+    "title_en": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p>Palestinians in Gaza live surrounded by wastewater. It makes people ill. Heavy rains and winter flooding only make ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T13:40:13+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-where-winter-flooding-turns-wastewater-serious-public-health-hazard",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "515f33ce7994",
+    "title_en": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Indonesia, Malaysia, Philippines</div>\n                                      <div class=\"tag source\">Source: ASEAN Coordinating Centre for Humanitarian Assistance</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e9/0a/e90a45d0-4397",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T12:37:15+00:00",
+    "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-51-14-20-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "25db7ab0714b",
+    "title_en": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Nepal</div>\n                                      <div class=\"tag source\">Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident Coordinator in Nepal</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/pre",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-21T11:45:30+00:00",
+    "url": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-situation-report-no-14-16-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "6ec1aee39045",
     "title_en": "UNHCR Jordan: Participatory Assessment Report- (January-July 2026)",
     "title_ar": "",
@@ -10,75 +62,6 @@
     "url": "https://reliefweb.int/report/jordan/unhcr-jordan-participatory-assessment-report-january-july-2026",
     "tags": [
       "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "0c7391268db8",
-    "title_en": "occupied Palestinian territory (oPt) Situation Analysis: [30/11/2026] - [06/12/2026]",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Data Friendly Space</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/ac/82ac756e-0ad3-5db9-ae80-dcd1cd27b2bd.png\" /></p>\n  ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T07:33:01+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-situation-analysis-30112026-06122026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "66d663224dbc",
-    "title_en": "World: ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (2026-2030)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Sources: Association of Southeast Asian Nations, UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/cc/",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T06:59:54+00:00",
-    "url": "https://reliefweb.int/report/world/asean-un-joint-strategic-plan-action-disaster-management-v-2026-2030",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "57b827e1b5b6",
-    "title_en": "Cuba: Humanitarian Action for Children 2027 - Latin America and Caribbean Region",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Cuba, Antigua and Barbuda, Argentina, Barbados, Belize, Bolivia (Plurinational State of), Brazil, Chile, Costa Rica, Dominica, Dominican Republic, Ecuador, El Salvador, Grenada, Guatemala, Guyana, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago, Urug",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T06:26:36+00:00",
-    "url": "https://reliefweb.int/report/cuba/humanitarian-action-children-2027-latin-america-and-caribbean-region",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "610e5d877a5a",
-    "title_en": "WFP Cambodia Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Cambodia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/9c/ce9c6c26-e4de-4a20-8914-063d6cb525d4.png\" /></p>\n                       ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T05:07:49+00:00",
-    "url": "https://reliefweb.int/report/cambodia/wfp-cambodia-country-brief-december-2026",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -234,23 +217,6 @@
     "source": "BBC Middle East",
     "timestamp": "2026-12-13T18:45:13+00:00",
     "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
-  },
-  {
-    "id": "643d33767eb1",
-    "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "title_ar": "",
-    "excerpt_en": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-12-12T12:44:39+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
     "tags": [
       "humanitarian"
     ],
