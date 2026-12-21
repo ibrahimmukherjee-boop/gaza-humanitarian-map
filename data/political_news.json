@@ -1,5 +1,44 @@
 [
   {
+    "id": "f59829325cb2",
+    "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "title_ar": "",
+    "excerpt_en": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-21T22:44:35+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "credibility": "high"
+  },
+  {
+    "id": "eada79c040bc",
+    "title_en": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+    "title_ar": "",
+    "excerpt_en": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-21T21:21:22+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "3e8ebe485892",
+    "title_en": "US issues travel restrictions on four members of UK-based Palestine Action",
+    "title_ar": "",
+    "excerpt_en": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-21T20:00:50+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "0ec9a89cee66",
     "title_en": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
     "title_ar": "",
@@ -23,19 +62,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-21T16:47:53+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "97a40d7e704d",
-    "title_en": "At least three killed after Israel shells UNRWA building in Gaza",
-    "title_ar": "",
-    "excerpt_en": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-21T16:01:21+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
     "credibility": "medium"
   },
   {
