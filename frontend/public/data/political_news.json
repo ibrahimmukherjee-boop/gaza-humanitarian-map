@@ -1,5 +1,57 @@
 [
   {
+    "id": "97a40d7e704d",
+    "title_en": "At least three killed after Israel shells UNRWA building in Gaza",
+    "title_ar": "",
+    "excerpt_en": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-21T16:01:21+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "882a9fe8f56a",
+    "title_en": "WFP Bangladesh Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Bangladesh</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png\" /></p>\n                        <p>Please refer to the attached f",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-21T14:19:49+00:00",
+    "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "3186e6eb7c4b",
+    "title_en": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p>The International Committee of the Red Cross (ICRC) and Africa Centres for Disease Control and Prevention (Africa CDC) held a joint event in",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-21T13:54:00+00:00",
+    "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
+    "credibility": "medium"
+  },
+  {
+    "id": "7787e7204ed8",
+    "title_en": "The humanitarian response to the June 2026 earthquakes in Venezuela - Lessons for the current phase, the transition and the design of 2027 projects (November 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Source: Instituto de Estudios sobre Conflictos y Acción Humanitaria</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/aa/9c/aa9cecc",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-21T13:47:46+00:00",
+    "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/humanitarian-response-june-2026-earthquakes-venezuela-lessons-current-phase-transition-and-design-2027-projects-november-2026",
+    "credibility": "medium"
+  },
+  {
     "id": "762edec5a00a",
     "title_en": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
     "title_ar": "",
@@ -49,19 +101,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-21T11:45:30+00:00",
     "url": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-situation-report-no-14-16-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "6ec1aee39045",
-    "title_en": "UNHCR Jordan: Participatory Assessment Report- (January-July 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Jordan</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b7/1c/b71c8562-ba4f-53d1-b1af-0e6ad4d69103.png\" /></p>\n            ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-21T09:03:10+00:00",
-    "url": "https://reliefweb.int/report/jordan/unhcr-jordan-participatory-assessment-report-january-july-2026",
     "credibility": "medium"
   },
   {
