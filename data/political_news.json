@@ -1,5 +1,83 @@
 [
   {
+    "id": "92ed7d412104",
+    "title_en": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-22T15:17:22+00:00",
+    "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
+    "credibility": "medium"
+  },
+  {
+    "id": "8d6bcb0ebb98",
+    "title_en": "WFP Indonesia Country Brief, November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Indonesia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/63/406323e9-094a-44fa-b007-fc07a6b1cc9d.png\" /></p>\n                        <p>Please refer to the attached fi",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T14:41:36+00:00",
+    "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-november-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "8b1069cf8a61",
+    "title_en": "Israeli students shave heads in solidarity with detained Palestinian",
+    "title_ar": "",
+    "excerpt_en": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T13:36:17+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "4402726695cf",
+    "title_en": "Israeli drone strike kills three in central Gaza",
+    "title_ar": "",
+    "excerpt_en": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-22T13:36:01+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "4b3178f0b0c9",
+    "title_en": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+    "title_ar": "",
+    "excerpt_en": "Critics say the visit&#039;s aim is &#039;whitewashing&#039; the image of Israel&#039;s new government as Gaza faces continued attacks.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-22T13:31:45+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "6264db9687e8",
+    "title_en": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+    "title_ar": "",
+    "excerpt_en": "Israel&#039;s new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-22T13:00:55+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "598caf4c2469",
     "title_en": "WFP Liberia Country Brief, December 2026",
     "title_ar": "",
@@ -39,6 +117,19 @@
     "credibility": "medium"
   },
   {
+    "id": "42020f72a276",
+    "title_en": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "title_ar": "",
+    "excerpt_en": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-22T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "credibility": "high"
+  },
+  {
     "id": "f8d2c67b7c5a",
     "title_en": "Fiji: WFP Pacific Islands Country Brief, December 2026",
     "title_ar": "",
@@ -75,32 +166,6 @@
     "statement_type": "military_announcement",
     "timestamp": "2026-12-22T10:50:57+00:00",
     "url": "https://reliefweb.int/report/world/dg-echo-ercc-analytical-brief-el-nino-4th-update-18-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "223bd218cc7f",
-    "title_en": "Ethiopia: Volunteers reconnect separated family members",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p><strong>In refugee and displaced people sites across the country, volunteers from the Ethiopian Red Cross Society (ERCS) bring hope and r",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T09:03:03+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/ethiopia-volunteers-reconnect-separated-family-members",
-    "credibility": "medium"
-  },
-  {
-    "id": "3c8518c0d16e",
-    "title_en": "oPt: Gaza floods: Israel’s restrictions leave over half a million children without safe shelter",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Save the Children</div>\n                                                                                                                <p><strong>GAZA, 8 November 2026</strong> – Gaza's first winter storm flooded around 70,000 tents in a single day this week",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T08:41:00+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-floods-israels-restrictions-leave-over-half-million-children-without-safe-shelter",
     "credibility": "medium"
   },
   {
@@ -218,19 +283,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-01T06:12:20+00:00",
     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-    "credibility": "high"
-  },
-  {
-    "id": "fb746825eafc",
-    "title_en": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-    "title_ar": "",
-    "excerpt_en": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-11-29T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
     "credibility": "high"
   }
 ]

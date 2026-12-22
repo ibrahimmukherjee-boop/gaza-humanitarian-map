@@ -1,5 +1,41 @@
 [
   {
+    "id": "92ed7d412104",
+    "title_en": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-22T15:17:22+00:00",
+    "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "8d6bcb0ebb98",
+    "title_en": "WFP Indonesia Country Brief, November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Indonesia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/63/406323e9-094a-44fa-b007-fc07a6b1cc9d.png\" /></p>\n                        <p>Please refer to the attached fi",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-22T14:41:36+00:00",
+    "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-november-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "598caf4c2469",
     "title_en": "WFP Liberia Country Brief, December 2026",
     "title_ar": "",
@@ -79,42 +115,6 @@
     "source": "ReliefWeb",
     "timestamp": "2026-12-22T10:50:57+00:00",
     "url": "https://reliefweb.int/report/world/dg-echo-ercc-analytical-brief-el-nino-4th-update-18-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "223bd218cc7f",
-    "title_en": "Ethiopia: Volunteers reconnect separated family members",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p><strong>In refugee and displaced people sites across the country, volunteers from the Ethiopian Red Cross Society (ERCS) bring hope and r",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-22T09:03:03+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/ethiopia-volunteers-reconnect-separated-family-members",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "3c8518c0d16e",
-    "title_en": "oPt: Gaza floods: Israel’s restrictions leave over half a million children without safe shelter",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Save the Children</div>\n                                                                                                                <p><strong>GAZA, 8 November 2026</strong> – Gaza's first winter storm flooded around 70,000 tents in a single day this week",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-22T08:41:00+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-floods-israels-restrictions-leave-over-half-million-children-without-safe-shelter",
     "tags": [
       "aid",
       "humanitarian"

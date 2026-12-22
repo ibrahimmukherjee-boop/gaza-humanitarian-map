@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-22T13:07:32.070704+00:00",
-  "refresh_heartbeat": "2026-12-22T13:07:32.070704+00:00",
-  "news_last_updated": "2026-12-22T13:07:32.070704+00:00",
-  "political_last_updated": "2026-12-22T13:07:32.070704+00:00",
-  "latest_headline_at": "2026-12-22T12:45:55+00:00",
+  "last_updated": "2026-12-22T15:30:41.705109+00:00",
+  "refresh_heartbeat": "2026-12-22T15:30:41.705109+00:00",
+  "news_last_updated": "2026-12-22T15:30:41.705109+00:00",
+  "political_last_updated": "2026-12-22T15:30:41.705109+00:00",
+  "latest_headline_at": "2026-12-22T15:17:22+00:00",
   "sources": [
     "OpenStreetMap",
     "ReliefWeb",
