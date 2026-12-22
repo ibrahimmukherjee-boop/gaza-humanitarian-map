@@ -1,5 +1,70 @@
 [
   {
+    "id": "bdf824bd43a3",
+    "title_en": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+    "title_ar": "",
+    "excerpt_en": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T17:50:37+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "ecbfce26b880",
+    "title_en": "Israeli attacks kill five Palestinians across Gaza",
+    "title_ar": "",
+    "excerpt_en": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-22T17:15:14+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "299aed700343",
+    "title_en": "WFP Mauritania Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mauritania</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/49/1e/491e1dc2-d9fc-470c-8583-f29516ca9f7d.png\" /></p>\n                        <p>Please refer to the attached f",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T16:01:51+00:00",
+    "url": "https://reliefweb.int/report/mauritania/wfp-mauritania-country-brief-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "166f480906cc",
+    "title_en": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+    "title_ar": "",
+    "excerpt_en": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T15:50:33+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "a286f5710a98",
+    "title_en": "WFP Ghana Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ghana</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/b7/e4b7c859-7f7e-49ee-8e4f-ad53088e2542.png\" /></p>\n                        <p>Please refer to the attached file.<",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T15:44:43+00:00",
+    "url": "https://reliefweb.int/report/ghana/wfp-ghana-country-brief-december-2026",
+    "credibility": "medium"
+  },
+  {
     "id": "92ed7d412104",
     "title_en": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
     "title_ar": "",
@@ -10,6 +75,19 @@
     "statement_type": "military_announcement",
     "timestamp": "2026-12-22T15:17:22+00:00",
     "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
+    "credibility": "medium"
+  },
+  {
+    "id": "3194599e4673",
+    "title_en": "World: UNHCR–MMC Collaboration: Stronger Evidence, Better Protection along Routes",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/db/63dbd645-f615-5338-a7a6-f11692e0b064.png\" /></p>\n             ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-22T15:03:10+00:00",
+    "url": "https://reliefweb.int/report/world/unhcr-mmc-collaboration-stronger-evidence-better-protection-along-routes",
     "credibility": "medium"
   },
   {
@@ -42,7 +120,7 @@
     "id": "4402726695cf",
     "title_en": "Israeli drone strike kills three in central Gaza",
     "title_ar": "",
-    "excerpt_en": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
+    "excerpt_en": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
     "excerpt_ar": "",
     "source": "Al Jazeera",
     "source_region": "international",
@@ -91,6 +169,19 @@
     "credibility": "medium"
   },
   {
+    "id": "05224511eef2",
+    "title_en": "UNRWA Syria, Lebanon and Jordan Humanitarian Appeal 2027",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Syrian Arab Republic, Jordan, Lebanon</div>\n                                      <div class=\"tag source\">Source: UN Relief and Works Agency for Palestine Refugees in the Near East</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-22T12:43:34+00:00",
+    "url": "https://reliefweb.int/report/syrian-arab-republic/unrwa-syria-lebanon-and-jordan-humanitarian-appeal-2027",
+    "credibility": "medium"
+  },
+  {
     "id": "f053dceb0a62",
     "title_en": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026",
     "title_ar": "",
@@ -101,19 +192,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-22T12:39:49+00:00",
     "url": "https://reliefweb.int/report/cameroon/unicef-cameroon-humanitarian-flash-update-no-6-cholera-outbreak-23-october-18-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "f735b8f670d1",
-    "title_en": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-    "title_ar": "",
-    "excerpt_en": "Residents fear mass displacement as soldiers seize homes.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-22T12:12:37+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -128,45 +206,6 @@
     "timestamp": "2026-12-22T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
     "credibility": "high"
-  },
-  {
-    "id": "f8d2c67b7c5a",
-    "title_en": "Fiji: WFP Pacific Islands Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Fiji</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2d/93/2d938f42-dc6f-45eb-8793-1dff841a9fc9.png\" /></p>\n                        <p>Please refer to the attached file.</",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T11:45:35+00:00",
-    "url": "https://reliefweb.int/report/fiji/wfp-pacific-islands-country-brief-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "42fe60b6a5bf",
-    "title_en": "Cameroon Operational Presence | 3W (Who does What Where) January to September 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/8a/8f8af0a0-0c28-492b-8712-3372504e5062.p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-22T11:10:07+00:00",
-    "url": "https://reliefweb.int/report/cameroon/cameroon-operational-presence-3w-who-does-what-where-january-september-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "d88f1bb9b8c7",
-    "title_en": "World: DG ECHO ERCC Analytical Brief: El Niño – 4th Update (18 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-22T10:50:57+00:00",
-    "url": "https://reliefweb.int/report/world/dg-echo-ercc-analytical-brief-el-nino-4th-update-18-december-2026",
-    "credibility": "medium"
   },
   {
     "id": "f59829325cb2",
