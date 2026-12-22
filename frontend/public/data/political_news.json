@@ -1,5 +1,31 @@
 [
   {
+    "id": "0b916b3fe935",
+    "title_en": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+    "title_ar": "",
+    "excerpt_en": "In its first full week, Israel&#039;s new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-22T05:30:27+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "eeb4649ee8ae",
+    "title_en": "Palestinian man saves puppy after Israeli demolition",
+    "title_ar": "",
+    "excerpt_en": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T03:58:42+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "f59829325cb2",
     "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "title_ar": "",
@@ -36,19 +62,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-18T02:02:10+00:00",
     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "credibility": "high"
-  },
-  {
-    "id": "b44c8fe7b0f0",
-    "title_en": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "title_ar": "",
-    "excerpt_en": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-17T15:55:52+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
     "credibility": "high"
   },
   {

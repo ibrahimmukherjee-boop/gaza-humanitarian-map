@@ -18,23 +18,6 @@
     "credibility": "medium"
   },
   {
-    "id": "645ee076fafa",
-    "title_en": "Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-21T18:24:45+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-south-sudan-sudan-democratic-republic-congo-occupied-palestinian-territory",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "8fe1fdbe0ce7",
     "title_en": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
     "title_ar": "",
@@ -62,41 +45,6 @@
     "timestamp": "2026-12-18T02:02:10+00:00",
     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
-  },
-  {
-    "id": "e1ff7072c285",
-    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-17T17:53:54+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "b44c8fe7b0f0",
-    "title_en": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "title_ar": "",
-    "excerpt_en": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-12-17T15:55:52+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "health",
       "humanitarian"
     ],
     "location_tags": [
