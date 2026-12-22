@@ -1,5 +1,31 @@
 [
   {
+    "id": "066d9168e748",
+    "title_en": "Jerusalem Daily: French FM visits Gaza crossing",
+    "title_ar": "",
+    "excerpt_en": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T19:39:23+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "6fdd9968f73e",
+    "title_en": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+    "title_ar": "",
+    "excerpt_en": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T19:30:41+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "bdf824bd43a3",
     "title_en": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
     "title_ar": "",
@@ -101,58 +127,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-22T14:41:36+00:00",
     "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "8b1069cf8a61",
-    "title_en": "Israeli students shave heads in solidarity with detained Palestinian",
-    "title_ar": "",
-    "excerpt_en": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T13:36:17+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "4402726695cf",
-    "title_en": "Israeli drone strike kills three in central Gaza",
-    "title_ar": "",
-    "excerpt_en": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-22T13:36:01+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "4b3178f0b0c9",
-    "title_en": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-    "title_ar": "",
-    "excerpt_en": "Critics say the visit&#039;s aim is &#039;whitewashing&#039; the image of Israel&#039;s new government as Gaza faces continued attacks.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-22T13:31:45+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "6264db9687e8",
-    "title_en": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-    "title_ar": "",
-    "excerpt_en": "Israel&#039;s new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-22T13:00:55+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
     "credibility": "medium"
   },
   {
