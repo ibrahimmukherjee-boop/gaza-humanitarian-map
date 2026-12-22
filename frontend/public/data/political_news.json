@@ -1,5 +1,18 @@
 [
   {
+    "id": "8b11d036849f",
+    "title_en": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+    "title_ar": "",
+    "excerpt_en": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-22T21:09:30+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "066d9168e748",
     "title_en": "Jerusalem Daily: French FM visits Gaza crossing",
     "title_ar": "",
@@ -26,32 +39,6 @@
     "credibility": "medium"
   },
   {
-    "id": "bdf824bd43a3",
-    "title_en": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-    "title_ar": "",
-    "excerpt_en": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T17:50:37+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "ecbfce26b880",
-    "title_en": "Israeli attacks kill five Palestinians across Gaza",
-    "title_ar": "",
-    "excerpt_en": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-22T17:15:14+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "299aed700343",
     "title_en": "WFP Mauritania Country Brief, December 2026",
     "title_ar": "",
@@ -62,19 +49,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-22T16:01:51+00:00",
     "url": "https://reliefweb.int/report/mauritania/wfp-mauritania-country-brief-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "166f480906cc",
-    "title_en": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-    "title_ar": "",
-    "excerpt_en": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T15:50:33+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -153,19 +127,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-22T12:43:34+00:00",
     "url": "https://reliefweb.int/report/syrian-arab-republic/unrwa-syria-lebanon-and-jordan-humanitarian-appeal-2027",
-    "credibility": "medium"
-  },
-  {
-    "id": "f053dceb0a62",
-    "title_en": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/eb/51/eb5181e2-01f6-4856-a0e0-1071121d0675.png\" /></p>\n       ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-22T12:39:49+00:00",
-    "url": "https://reliefweb.int/report/cameroon/unicef-cameroon-humanitarian-flash-update-no-6-cholera-outbreak-23-october-18-december-2026",
     "credibility": "medium"
   },
   {
