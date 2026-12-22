@@ -1,5 +1,70 @@
 [
   {
+    "id": "42fe60b6a5bf",
+    "title_en": "Cameroon Operational Presence | 3W (Who does What Where) January to September 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/8a/8f8af0a0-0c28-492b-8712-3372504e5062.p",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-22T11:10:07+00:00",
+    "url": "https://reliefweb.int/report/cameroon/cameroon-operational-presence-3w-who-does-what-where-january-september-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "d88f1bb9b8c7",
+    "title_en": "World: DG ECHO ERCC Analytical Brief: El Niño – 4th Update (18 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-22T10:50:57+00:00",
+    "url": "https://reliefweb.int/report/world/dg-echo-ercc-analytical-brief-el-nino-4th-update-18-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "223bd218cc7f",
+    "title_en": "Ethiopia: Volunteers reconnect separated family members",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p><strong>In refugee and displaced people sites across the country, volunteers from the Ethiopian Red Cross Society (ERCS) bring hope and r",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T09:03:03+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/ethiopia-volunteers-reconnect-separated-family-members",
+    "credibility": "medium"
+  },
+  {
+    "id": "3c8518c0d16e",
+    "title_en": "oPt: Gaza floods: Israel’s restrictions leave over half a million children without safe shelter",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Save the Children</div>\n                                                                                                                <p><strong>GAZA, 8 November 2026</strong> – Gaza's first winter storm flooded around 70,000 tents in a single day this week",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-22T08:41:00+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-floods-israels-restrictions-leave-over-half-million-children-without-safe-shelter",
+    "credibility": "medium"
+  },
+  {
+    "id": "4b63cd06b68f",
+    "title_en": "Southeast Türkiye Protection Sector Achievements - November 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Türkiye, Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/74/3b740714-b9cd-551d-8530-a5acf13a793a",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-22T07:05:25+00:00",
+    "url": "https://reliefweb.int/report/turkiye/southeast-turkiye-protection-sector-achievements-november-2026",
+    "credibility": "medium"
+  },
+  {
     "id": "0b916b3fe935",
     "title_en": "Palestine Weekly: New Israeli government talks change, but attacks continue",
     "title_ar": "",
@@ -10,19 +75,6 @@
     "statement_type": "official_statement",
     "timestamp": "2026-12-22T05:30:27+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "eeb4649ee8ae",
-    "title_en": "Palestinian man saves puppy after Israeli demolition",
-    "title_ar": "",
-    "excerpt_en": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T03:58:42+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
     "credibility": "medium"
   },
   {
