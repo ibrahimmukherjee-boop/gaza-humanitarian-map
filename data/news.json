@@ -1,22 +1,5 @@
 [
   {
-    "id": "699f939db798",
-    "title_en": "oPt: UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/9e/279e3e90-e0f7-436d-b4f4-4e77665d30",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-22T00:16:49+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "f59829325cb2",
     "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "title_ar": "",
@@ -35,41 +18,6 @@
     "credibility": "medium"
   },
   {
-    "id": "81facefa7105",
-    "title_en": "Colombia: Flash Update 01 - Desplazamiento masivo y restricciones a la movilidad en comunidades indígenas de Nuquí (Chocó) - 21 de diciembre de 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Colombia</div>\n                                      <div class=\"tag source\">Sources: El Equipo Humanitario País Colombia, UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d6/d3/",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T22:36:43+00:00",
-    "url": "https://reliefweb.int/report/colombia/colombia-flash-update-01-desplazamiento-masivo-y-restricciones-la-movilidad-en-comunidades-indigenas-de-nuqui-choco-21-de-diciembre-de-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "537362eef8d1",
-    "title_en": "World: 2026 Hurricane Season (June – November) - DG ECHO Daily Map | 21/12/2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T19:17:26+00:00",
-    "url": "https://reliefweb.int/map/world/2026-hurricane-season-june-november-dg-echo-daily-map-21122026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "645ee076fafa",
     "title_en": "Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine",
     "title_ar": "",
@@ -79,59 +27,6 @@
     "timestamp": "2026-12-21T18:24:45+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-south-sudan-sudan-democratic-republic-congo-occupied-palestinian-territory",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "3186e6eb7c4b",
-    "title_en": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p>The International Committee of the Red Cross (ICRC) and Africa Centres for Disease Control and Prevention (Africa CDC) held a joint event in",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T13:54:00+00:00",
-    "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "7787e7204ed8",
-    "title_en": "The humanitarian response to the June 2026 earthquakes in Venezuela - Lessons for the current phase, the transition and the design of 2027 projects (November 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Source: Instituto de Estudios sobre Conflictos y Acción Humanitaria</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/aa/9c/aa9cecc",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T13:47:46+00:00",
-    "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/humanitarian-response-june-2026-earthquakes-venezuela-lessons-current-phase-transition-and-design-2027-projects-november-2026",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "762edec5a00a",
-    "title_en": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: International Committee of the Red Cross</div>\n                                                                                              <p>Palestinians in Gaza live surrounded by wastewater. It makes people ill. Heavy rains and winter flooding only make ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-21T13:40:13+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-where-winter-flooding-turns-wastewater-serious-public-health-hazard",
-    "tags": [
-      "health",
       "humanitarian"
     ],
     "location_tags": [
