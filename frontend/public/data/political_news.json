@@ -1,5 +1,57 @@
 [
   {
+    "id": "524ee434c6f2",
+    "title_en": "Israeli attacks kill at least four people in Gaza",
+    "title_ar": "",
+    "excerpt_en": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-23T10:39:05+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "7935695f086a",
+    "title_en": "oPt: A restored health clinic brings hope for women and newborns in Gaza",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: United Nations Population Fund</div>\n                                                  <p>Please refer to the attached file.</p>\n                        <p><strong>GAZA STRIP, State of Palestine</strong> – “I came here for medical tests to make sure my baby a",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-23T09:52:26+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/restored-health-clinic-brings-hope-women-and-newborns-gaza",
+    "credibility": "medium"
+  },
+  {
+    "id": "8dd364e530d0",
+    "title_en": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+    "title_ar": "",
+    "excerpt_en": "Holy Family Church offers refuge and traditions for Gaza Christians facing war&#039;s devastation this Christmas season.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-23T08:33:21+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "9f55c3d1d25a",
+    "title_en": "UNRWA Situation Report #241 on the Humanitarian Crisis in the Occupied Palestinian Territory (the Gaza Strip and the West Bank, including East Jerusalem) [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: UN Relief and Works Agency for Palestine Refugees in the Near East</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/p",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-23T06:40:37+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar",
+    "credibility": "medium"
+  },
+  {
     "id": "42020f72a276",
     "title_en": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
     "title_ar": "",
