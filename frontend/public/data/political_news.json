@@ -1,5 +1,18 @@
 [
   {
+    "id": "6a55957eb5a9",
+    "title_en": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+    "title_ar": "",
+    "excerpt_en": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-23T19:10:14+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "d26c3ce99524",
     "title_en": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
     "title_ar": "",
@@ -42,26 +55,13 @@
     "id": "770acafec08e",
     "title_en": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                      <p>Please refer to the attached file.</p>\n                        <p><strong>Port-au-Prince, 23 December 2026</strong> – Humanitarian par",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/08/95/0895a824-d3b5-443a-becf-fdef1f17dc8f.png\"",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "source_region": "international",
     "statement_type": "diplomatic",
     "timestamp": "2026-12-23T14:18:07+00:00",
     "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
-    "credibility": "medium"
-  },
-  {
-    "id": "57b7ca3e2d27",
-    "title_en": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-    "title_ar": "",
-    "excerpt_en": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-23T14:16:50+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -101,19 +101,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-23T11:11:41+00:00",
     "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "18bb58b61f9f",
-    "title_en": "WFP Egypt Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Egypt</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bc/a1/bca1d5f4-6c84-4424-8b67-48a3d86e5414.png\" /></p>\n                        <p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-23T11:05:08+00:00",
-    "url": "https://reliefweb.int/report/egypt/wfp-egypt-country-brief-december-2026",
     "credibility": "medium"
   },
   {

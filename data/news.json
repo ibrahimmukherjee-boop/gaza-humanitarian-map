@@ -1,5 +1,22 @@
 [
   {
+    "id": "654fab6741e9",
+    "title_en": "Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-t",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-23T17:51:47+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-haiti-occupied-palestinian-territory-sudan-ukraine-afghanistan-fiji",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "ff7877c9e764",
     "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026",
     "title_ar": "",
@@ -21,7 +38,7 @@
     "id": "770acafec08e",
     "title_en": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                      <p>Please refer to the attached file.</p>\n                        <p><strong>Port-au-Prince, 23 December 2026</strong> – Humanitarian par",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/08/95/0895a824-d3b5-443a-becf-fdef1f17dc8f.png\"",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-23T14:18:07+00:00",
@@ -80,24 +97,6 @@
     "timestamp": "2026-12-23T11:11:41+00:00",
     "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "18bb58b61f9f",
-    "title_en": "WFP Egypt Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Egypt</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bc/a1/bca1d5f4-6c84-4424-8b67-48a3d86e5414.png\" /></p>\n                        <p",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T11:05:08+00:00",
-    "url": "https://reliefweb.int/report/egypt/wfp-egypt-country-brief-december-2026",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
@@ -186,23 +185,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
     "tags": [
       "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "e1ff7072c285",
-    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
-    "title_ar": "",
-    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class",
-    "excerpt_ar": "",
-    "source": "OCHA",
-    "timestamp": "2026-12-17T17:53:54+00:00",
-    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
