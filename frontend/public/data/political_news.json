@@ -1,5 +1,31 @@
 [
   {
+    "id": "d01fb43c5981",
+    "title_en": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/5f/97/5f971ec7-518e-4df4-a0d6-443fc6f37050.png\" /></p>\n                        <p>Please ref",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-23T21:57:40+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "4172e5234255",
+    "title_en": "International force to deploy to Gaza by February: Board of Peace official",
+    "title_ar": "",
+    "excerpt_en": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has &#039;concrete timeline&#039;.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-23T21:43:13+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "6a55957eb5a9",
     "title_en": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
     "title_ar": "",
@@ -10,32 +36,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-23T19:10:14+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "d26c3ce99524",
-    "title_en": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-    "title_ar": "",
-    "excerpt_en": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-23T16:34:23+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "0505d0d3dc09",
-    "title_en": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-    "title_ar": "",
-    "excerpt_en": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-23T16:12:58+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
     "credibility": "medium"
   },
   {
