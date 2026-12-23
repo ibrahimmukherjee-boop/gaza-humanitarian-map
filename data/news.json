@@ -1,5 +1,22 @@
 [
   {
+    "id": "3e2e770ffb2f",
+    "title_en": "oPt: Gaza ends 2026 with a deadly winter and no respite from crisis",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: CARE</div>\n                                                                                                                <h2>Statement from Beckie Ryan, Humanitarian Response Director, CARE Palestine (West Bank/Gaza)</h2>\n<p><strong>December 22, 2026</stron",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-22T19:03:04+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-ends-2026-deadly-winter-and-no-respite-crisis",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "e8aa35191695",
     "title_en": "Today’s top news: Occupied Palestinian Territory, Yemen, Democratic Republic of the Congo, South Sudan, Zambia, 2026 Humanitarian Response",
     "title_ar": "",
@@ -43,60 +60,6 @@
     "source": "ReliefWeb",
     "timestamp": "2026-12-22T15:44:43+00:00",
     "url": "https://reliefweb.int/report/ghana/wfp-ghana-country-brief-december-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "92ed7d412104",
-    "title_en": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/preview",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-22T15:17:22+00:00",
-    "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "3194599e4673",
-    "title_en": "World: UNHCR–MMC Collaboration: Stronger Evidence, Better Protection along Routes",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/db/63dbd645-f615-5338-a7a6-f11692e0b064.png\" /></p>\n             ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-22T15:03:10+00:00",
-    "url": "https://reliefweb.int/report/world/unhcr-mmc-collaboration-stronger-evidence-better-protection-along-routes",
-    "tags": [
-      "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "8d6bcb0ebb98",
-    "title_en": "WFP Indonesia Country Brief, November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Indonesia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/63/406323e9-094a-44fa-b007-fc07a6b1cc9d.png\" /></p>\n                        <p>Please refer to the attached fi",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-22T14:41:36+00:00",
-    "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-november-2026",
     "tags": [
       "aid",
       "humanitarian"
