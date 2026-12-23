@@ -13,32 +13,6 @@
     "credibility": "medium"
   },
   {
-    "id": "066d9168e748",
-    "title_en": "Jerusalem Daily: French FM visits Gaza crossing",
-    "title_ar": "",
-    "excerpt_en": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T19:39:23+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "6fdd9968f73e",
-    "title_en": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-    "title_ar": "",
-    "excerpt_en": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T19:30:41+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "299aed700343",
     "title_en": "WFP Mauritania Country Brief, December 2026",
     "title_ar": "",
@@ -101,32 +75,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-22T14:41:36+00:00",
     "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "598caf4c2469",
-    "title_en": "WFP Liberia Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Liberia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/48/bd/48bd6766-7cd3-4a25-ad8d-7e6839d708ce.png\" /></p>\n                        <p>Please refer to the attached file",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-22T12:45:55+00:00",
-    "url": "https://reliefweb.int/report/liberia/wfp-liberia-country-brief-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "05224511eef2",
-    "title_en": "UNRWA Syria, Lebanon and Jordan Humanitarian Appeal 2027",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Syrian Arab Republic, Jordan, Lebanon</div>\n                                      <div class=\"tag source\">Source: UN Relief and Works Agency for Palestine Refugees in the Near East</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-22T12:43:34+00:00",
-    "url": "https://reliefweb.int/report/syrian-arab-republic/unrwa-syria-lebanon-and-jordan-humanitarian-appeal-2027",
     "credibility": "medium"
   },
   {
