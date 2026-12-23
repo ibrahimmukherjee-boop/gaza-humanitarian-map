@@ -1,5 +1,41 @@
 [
   {
+    "id": "ff7877c9e764",
+    "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumb",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-23T15:17:22+00:00",
+    "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-23122026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "770acafec08e",
+    "title_en": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                      <p>Please refer to the attached file.</p>\n                        <p><strong>Port-au-Prince, 23 December 2026</strong> – Humanitarian par",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-23T14:18:07+00:00",
+    "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "fb1214e3b1b0",
     "title_en": "Solomon Islands: Choiseul Water Security: Water, sanitation and hygiene (WASH) | Drought risk and El Niño context | 29 October-4 November 2026",
     "title_ar": "",
@@ -62,24 +98,6 @@
     "url": "https://reliefweb.int/report/egypt/wfp-egypt-country-brief-december-2026",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "827766b3741a",
-    "title_en": "Türkiye: Cash-based Interventions Technical Working Group (CBI TWG) National Meeting Minutes (26 November 2026, Online Meeting) [EN/TR]",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Türkiye</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ad/36/ad364bc4-fda7-5d60-b211-649d0c67262d.png\" /></p>\n           ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T10:03:17+00:00",
-    "url": "https://reliefweb.int/report/turkiye/cash-based-interventions-technical-working-group-cbi-twg-national-meeting-minutes-26-november-2026-online-meeting-entr-0",
-    "tags": [
-      "displacement",
       "humanitarian"
     ],
     "location_tags": [
