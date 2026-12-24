@@ -1,5 +1,18 @@
 [
   {
+    "id": "3d3132bccd13",
+    "title_en": "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png\"",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-24T22:19:23+00:00",
+    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
+    "credibility": "medium"
+  },
+  {
     "id": "eadb72379a7b",
     "title_en": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
     "title_ar": "",
@@ -127,19 +140,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-24T07:04:10+00:00",
     "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "eea7f7e878c4",
-    "title_en": "oPt: Shelters Flood Impact & Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: The International Charter: Space and Major Disasters, UN Satellite Centre</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-24T03:38:37+00:00",
-    "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-khan-yunis-governorate-imagery-analysis-11122026-published-18122026-v1",
     "credibility": "medium"
   },
   {
