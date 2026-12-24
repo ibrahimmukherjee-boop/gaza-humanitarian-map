@@ -1,5 +1,44 @@
 [
   {
+    "id": "a91c5160eac7",
+    "title_en": "WFP Pakistan Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Pakistan</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png\" /></p>\n                        <p>Please refer to the attached fil",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-24T09:03:04+00:00",
+    "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-country-brief-december-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "4f196831e19e",
+    "title_en": "Kazakhstan: UNHCR Representation to Central Asia - Population figures at a glance Mid-Year Statistical Report figures (as of 30 June 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7a/66/7a668",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-24T07:04:10+00:00",
+    "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
+    "credibility": "medium"
+  },
+  {
+    "id": "a60872b78f1a",
+    "title_en": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "title_ar": "",
+    "excerpt_en": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-24T06:29:52+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "eea7f7e878c4",
     "title_en": "oPt: Shelters Flood Impact & Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
     "title_ar": "",
@@ -101,19 +140,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-24T02:55:24+00:00",
     "url": "https://reliefweb.int/report/mozambique/unicef-mozambique-humanitarian-situation-report-no-8-august-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "172d80ec9edf",
-    "title_en": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-    "title_ar": "",
-    "excerpt_en": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem&#039;s separation wall.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-23T23:08:24+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
     "credibility": "medium"
   },
   {
