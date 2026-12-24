@@ -1,13 +1,13 @@
 [
   {
-    "id": "d01fb43c5981",
-    "title_en": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
+    "id": "059cebfea3ee",
+    "title_en": "oPt: WFP Palestine Emergency Response External Situation Report #102, 23 December 2026 (Reporting period: 1-15 December 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/5f/97/5f971ec7-518e-4df4-a0d6-443fc6f37050.png\" /></p>\n                        <p>Please ref",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/5f/97/5f971ec7-518e-4df4-a0d6-443fc6f3",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-23T21:57:40+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-102-23-december-2026-reporting-period-1-15-december-2026",
     "tags": [
       "aid",
       "humanitarian"
@@ -38,7 +38,7 @@
     "id": "ff7877c9e764",
     "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumb",
+    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previe",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-23T15:17:22+00:00",
@@ -53,68 +53,16 @@
     "credibility": "high"
   },
   {
-    "id": "770acafec08e",
-    "title_en": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
+    "id": "eca7abdbef78",
+    "title_en": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour [EN/HT]",
     "title_ar": "",
     "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/08/95/0895a824-d3b5-443a-becf-fdef1f17dc8f.png\"",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-23T14:18:07+00:00",
-    "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
+    "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour-enht",
     "tags": [
       "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "fb1214e3b1b0",
-    "title_en": "Solomon Islands: Choiseul Water Security: Water, sanitation and hygiene (WASH) | Drought risk and El Niño context | 29 October-4 November 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Solomon Islands</div>\n                                      <div class=\"tag source\">Source: Humanitarian Assistance And Disaster Relief Institute</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9e/d4/9ed4979c-ffb9-",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T12:19:32+00:00",
-    "url": "https://reliefweb.int/report/solomon-islands/choiseul-water-security-water-sanitation-and-hygiene-wash-drought-risk-and-el-nino-context-29-october-4-november-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "8fd4da642074",
-    "title_en": "World: Help shape what works at scale: An open call for solutions to persistent humanitarian problems",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: World</div>\n                                      <div class=\"tag source\">Sources: ELRHA, International Rescue Committee</div>\n                                                                                              <p>Knowing what works is not always enough. Promising solutions often fail to reach people affected by crisis – not because they don't work, but ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T11:50:04+00:00",
-    "url": "https://reliefweb.int/report/world/help-shape-what-works-scale-open-call-solutions-persistent-humanitarian-problems",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "f5989703e75e",
-    "title_en": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Cambodia</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e9/b9/e9b954c1-9f09-4bcc-a371-58923ba9cb82.png\" /></p>\n       ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T11:11:41+00:00",
-    "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
