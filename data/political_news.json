@@ -1,5 +1,18 @@
 [
   {
+    "id": "172d80ec9edf",
+    "title_en": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+    "title_ar": "",
+    "excerpt_en": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem&#039;s separation wall.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-23T23:08:24+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "d01fb43c5981",
     "title_en": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
     "title_ar": "",
@@ -23,19 +36,6 @@
     "statement_type": "official_statement",
     "timestamp": "2026-12-23T21:43:13+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "6a55957eb5a9",
-    "title_en": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-    "title_ar": "",
-    "excerpt_en": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-23T19:10:14+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
     "credibility": "medium"
   },
   {
