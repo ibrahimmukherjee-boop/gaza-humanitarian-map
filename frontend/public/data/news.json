@@ -1,15 +1,138 @@
 [
   {
-    "id": "059cebfea3ee",
-    "title_en": "oPt: WFP Palestine Emergency Response External Situation Report #102, 23 December 2026 (Reporting period: 1-15 December 2026)",
+    "id": "eea7f7e878c4",
+    "title_en": "oPt: Shelters Flood Impact & Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/5f/97/5f971ec7-518e-4df4-a0d6-443fc6f3",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: The International Charter: Space and Major Disasters, UN Satellite Centre</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-23T21:57:40+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-102-23-december-2026-reporting-period-1-15-december-2026",
+    "timestamp": "2026-12-24T03:38:37+00:00",
+    "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-khan-yunis-governorate-imagery-analysis-11122026-published-18122026-v1",
     "tags": [
       "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "c2f2d9235407",
+    "title_en": "oPt: Shelter Flood and Storm Impact & Exposure Analysis in Gaza Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: The International Charter: Space and Major Disasters, UN Satellite Centre</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T03:32:47+00:00",
+    "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-and-storm-impact-exposure-analysis-gaza-governorate-imagery-analysis-11122026-published-18122026-v1",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "33d966ce6bbf",
+    "title_en": "oPt: Shelters Flood Impact & Exposure Analysis in North Gaza Governorate, Gaza (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: The International Charter: Space and Major Disasters, UN Satellite Centre</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T03:29:39+00:00",
+    "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-north-gaza-governorate-gaza-imagery-analysis-11122026-published-18122026-v1",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "404e22014807",
+    "title_en": "oPt: Shelter Flood Impact Analysis in the Gaza Strip by Neighbourhood (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: The International Charter: Space and Major Disasters, UN Satellite Centre</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T03:16:47+00:00",
+    "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-impact-analysis-gaza-strip-neighbourhood-imagery-analysis-11122026-published-22122026-v1",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "fa927d752924",
+    "title_en": "oPt: Shelter Flood Impact Analysis in the Gaza Strip (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Sources: The International Charter: Space and Major Disasters, UN Satellite Centre</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T03:05:08+00:00",
+    "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-impact-analysis-gaza-strip-imagery-analysis-11122026-published-22122026-v1",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "ac446bcbeffd",
+    "title_en": "UNICEF Mozambique Humanitarian Situation Report No 10, October 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/9e/179e3091-a7db-4c70-877d-4c364e986f6a.png\" /></p>\n     ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T03:00:45+00:00",
+    "url": "https://reliefweb.int/report/mozambique/unicef-mozambique-humanitarian-situation-report-no-10-october-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "f1b53cf5f415",
+    "title_en": "UNICEF Mozambique Humanitarian Situation Report No 9, September 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ff/0d/ff0d0d1c-980c-4727-b70c-011270ff75bf.png\" /></p>\n     ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T02:59:03+00:00",
+    "url": "https://reliefweb.int/report/mozambique/unicef-mozambique-humanitarian-situation-report-no-9-september-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "14f8b6d128b3",
+    "title_en": "UNICEF Mozambique Humanitarian Situation Report No 8, August 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ef/cb/efcbd65a-e983-4449-869b-21917d995361.png\" /></p>\n     ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-24T02:55:24+00:00",
+    "url": "https://reliefweb.int/report/mozambique/unicef-mozambique-humanitarian-situation-report-no-8-august-2026",
+    "tags": [
       "humanitarian"
     ],
     "location_tags": [
@@ -27,42 +150,6 @@
     "timestamp": "2026-12-23T17:51:47+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-haiti-occupied-palestinian-territory-sudan-ukraine-afghanistan-fiji",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "ff7877c9e764",
-    "title_en": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Serbia</div>\n                                      <div class=\"tag source\">Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previe",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T15:17:22+00:00",
-    "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-23122026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "eca7abdbef78",
-    "title_en": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour [EN/HT]",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/08/95/0895a824-d3b5-443a-becf-fdef1f17dc8f.png\"",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-23T14:18:07+00:00",
-    "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour-enht",
-    "tags": [
-      "displacement",
       "humanitarian"
     ],
     "location_tags": [
