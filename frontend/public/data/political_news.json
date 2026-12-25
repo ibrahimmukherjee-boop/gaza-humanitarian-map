@@ -1,5 +1,31 @@
 [
   {
+    "id": "241c62df8074",
+    "title_en": "Israeli strikes leave widespread destruction across Gaza",
+    "title_ar": "",
+    "excerpt_en": "Israeli strikes leave widespread destruction across Gaza",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-25T19:15:44+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "c743c89d3117",
+    "title_en": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+    "title_ar": "",
+    "excerpt_en": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-25T18:45:31+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "e3a77e30e656",
     "title_en": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
     "title_ar": "",
@@ -13,56 +39,17 @@
     "credibility": "medium"
   },
   {
-    "id": "8265087c6a35",
-    "title_en": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+    "id": "9399c1497c62",
+    "title_en": "Christmas in Gaza: Wishes of peace and justice for all",
     "title_ar": "",
-    "excerpt_en": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+    "excerpt_en": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
     "excerpt_ar": "",
-    "source": "Al Jazeera",
+    "source": "UN News",
     "source_region": "international",
     "statement_type": "media_report",
-    "timestamp": "2026-12-25T12:05:58+00:00",
-    "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "7cf11f4e5754",
-    "title_en": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-    "title_ar": "",
-    "excerpt_en": "Gaza&#039;s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-25T11:32:57+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "4a40338ae88b",
-    "title_en": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-    "title_ar": "",
-    "excerpt_en": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-25T10:37:24+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "9b6a4d52f1d7",
-    "title_en": "Israel finds its military most likely killed captive soldier in Gaza",
-    "title_ar": "",
-    "excerpt_en": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-25T09:54:06+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-    "credibility": "medium"
+    "timestamp": "2026-12-25T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+    "credibility": "high"
   },
   {
     "id": "3d3132bccd13",
