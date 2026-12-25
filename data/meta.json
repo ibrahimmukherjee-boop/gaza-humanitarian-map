@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-25T03:27:18.743406+00:00",
-  "refresh_heartbeat": "2026-12-25T03:27:18.743406+00:00",
-  "news_last_updated": "2026-12-25T03:27:18.743406+00:00",
-  "political_last_updated": "2026-12-25T03:27:18.743406+00:00",
-  "latest_headline_at": "2026-12-22T12:00:00+00:00",
+  "last_updated": "2026-12-25T08:32:38.825965+00:00",
+  "refresh_heartbeat": "2026-12-25T08:32:38.825965+00:00",
+  "news_last_updated": "2026-12-25T08:32:38.825965+00:00",
+  "political_last_updated": "2026-12-25T08:32:38.825965+00:00",
+  "latest_headline_at": "2026-12-24T22:19:23+00:00",
   "sources": [
     "OpenStreetMap",
     "ReliefWeb",
@@ -11,7 +11,7 @@
     "Curated hotlines"
   ],
   "facilities_count": 10,
-  "news_count": 10,
+  "news_count": 24,
   "note_en": "Verify all locations and phone numbers locally before acting. Data may be delayed.",
   "note_ar": "تحقق من جميع المواقع وأرقام الهاتف محلياً قبل التصرف. قد تتأخر البيانات."
 }
