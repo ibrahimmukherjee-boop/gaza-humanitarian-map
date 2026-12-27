@@ -1,5 +1,18 @@
 [
   {
+    "id": "75dc35d19d8d",
+    "title_en": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+    "title_ar": "",
+    "excerpt_en": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-27T22:41:07+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "5c8c2cc22852",
     "title_en": "Gaza’s displaced children share their wishes for 2027",
     "title_ar": "",
@@ -10,32 +23,6 @@
     "statement_type": "media_report",
     "timestamp": "2026-12-27T16:31:03+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "643cd0019de9",
-    "title_en": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-    "title_ar": "",
-    "excerpt_en": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-27T15:00:43+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "835a063ce628",
-    "title_en": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-    "title_ar": "",
-    "excerpt_en": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-27T14:54:31+00:00",
-    "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -153,19 +140,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-24T09:36:05+00:00",
     "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-99-22-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "a91c5160eac7",
-    "title_en": "WFP Pakistan Country Brief, December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Pakistan</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png\" /></p>\n     ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-24T09:03:04+00:00",
-    "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-country-brief-december-2026",
     "credibility": "medium"
   },
   {
