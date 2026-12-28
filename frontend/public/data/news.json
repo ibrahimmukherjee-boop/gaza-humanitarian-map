@@ -1,15 +1,82 @@
 [
   {
-    "id": "6f31c713f3db",
-    "title_en": "Nearly US$1 million in new funding to strengthen protection for 16,100 refugees and host community members in Uganda",
+    "id": "d6621da6f8ae",
+    "title_en": "Burkina Faso : Aperçu du financement du Plan de réponse humanitaire (HNRP) 2026 (15 décembre 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Uganda</div>\n                                      <div class=\"tag source\">Source: Danish Refugee Council</div>\n                                                                                              <p>Kampala, 18 December 2026 – More than 16,000 refugees and vulnerable host community members in Uganda's West Nile region are expected to benefit from protect",
+    "excerpt_en": "<div class=\"tag country\">Country: Burkina Faso</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ed/1e/ed1ed5c9-e347-40c5-bca7-b61cb16843",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-28T11:17:56+00:00",
-    "url": "https://reliefweb.int/report/uganda/nearly-us1-million-new-funding-strengthen-protection-16100-refugees-and-host-community-members-uganda",
+    "timestamp": "2026-12-28T14:15:30+00:00",
+    "url": "https://reliefweb.int/report/burkina-faso/burkina-faso-apercu-du-financement-du-plan-de-reponse-humanitaire-hnrp-2026-15-decembre-2026",
     "tags": [
-      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "e40f0529a79d",
+    "title_en": "Occupied Palestinian Territory Emergency Response Activity Update #62, 1 - 30 November 2026 [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: International Organization for Migration</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2f/f5/2ff5c778-2a4",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-28T14:09:19+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-emergency-response-activity-update-62-1-30-november-2026-enar",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "467e2cc4c683",
+    "title_en": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/da/36daa436-0742-4ca4-8f02",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-28T13:37:34+00:00",
+    "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "9d37ed8bbd51",
+    "title_en": "Solomon Islands: Choiseul Logistics and Access Assessment, Field assessment: 29 October – 5 November 2026 (Updated 16 November 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Solomon Islands</div>\n                                      <div class=\"tag source\">Source: Humanitarian Assistance And Disaster Relief Institute</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/59/4c/594c0132-917c-",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-28T13:31:17+00:00",
+    "url": "https://reliefweb.int/report/solomon-islands/choiseul-logistics-and-access-assessment-field-assessment-29-october-5-november-2026-updated-16-november-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "2231df102efe",
+    "title_en": "Indonesia: ASEAN Weekly Disaster Update Week 52 | 21 – 27 Dec 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Indonesia, Malaysia, Philippines, Thailand</div>\n                                      <div class=\"tag source\">Source: ASEAN Coordinating Centre for Humanitarian Assistance</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/20/bb2",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-28T13:18:43+00:00",
+    "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-52-21-27-dec-2026",
+    "tags": [
       "humanitarian"
     ],
     "location_tags": [
