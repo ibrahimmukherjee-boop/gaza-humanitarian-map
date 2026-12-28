@@ -1,18 +1,5 @@
 [
   {
-    "id": "75dc35d19d8d",
-    "title_en": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-    "title_ar": "",
-    "excerpt_en": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-27T22:41:07+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "a7e763740a68",
     "title_en": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "title_ar": "",
@@ -37,32 +24,6 @@
     "timestamp": "2026-12-25T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
     "credibility": "high"
-  },
-  {
-    "id": "3d3132bccd13",
-    "title_en": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 1 (as of 19 december 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png\"",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-24T22:19:23+00:00",
-    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "872adc5a0c8b",
-    "title_en": "Spain Sea and Land Arrivals - November 2026 (1 Jan - 30 Nov 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Spain, World</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/44/2b44d713-98be-5c8f-8ff5-2d6594dd8cb1.png\" /></p>\n    ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-24T16:03:11+00:00",
-    "url": "https://reliefweb.int/report/spain/spain-sea-and-land-arrivals-november-2026-1-jan-30-nov-2026",
-    "credibility": "medium"
   },
   {
     "id": "42020f72a276",
