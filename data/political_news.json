@@ -1,7 +1,46 @@
 [
   {
+    "id": "cec2a47eb257",
+    "title_en": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: World, Nigeria, occupied Palestinian territory, Somalia, South Sudan, Sudan, Yemen</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-29T13:47:05+00:00",
+    "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
+    "credibility": "medium"
+  },
+  {
+    "id": "26d82611e113",
+    "title_en": "oPt: Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: International Federation of Red Cross and Red Crescent Societies</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/pre",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2026-12-29T12:51:05+00:00",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+    "credibility": "medium"
+  },
+  {
+    "id": "a0c09bb650d3",
+    "title_en": "Cameroon: NWSW MSNA 2026 Child Protection Snapshot",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Sources: Child Protection Area of Responsibility, IMPACT Initiatives, REACH Initiative, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbn",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-29T12:43:45+00:00",
+    "url": "https://reliefweb.int/report/cameroon/nwsw-msna-2026-child-protection-snapshot",
+    "credibility": "medium"
+  },
+  {
     "id": "9cc6b16c5dc2",
-    "title_en": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+    "title_en": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
     "title_ar": "",
     "excerpt_en": "Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
     "excerpt_ar": "",
@@ -10,32 +49,6 @@
     "statement_type": "official_statement",
     "timestamp": "2026-12-29T10:59:24+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "e4ca314422c1",
-    "title_en": "UNICEF Viet Nam El Niño Early Warning Situation Report No. 3 (13 October to 28 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Viet Nam</div>\n                                      <div class=\"tag source\">Source: UN Children's Fund</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/54/3b545e42-4cc4-49da-a8e0-7d68bd5efde6.png\" /></p>\n       ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-29T09:17:52+00:00",
-    "url": "https://reliefweb.int/report/viet-nam/unicef-viet-nam-el-nino-early-warning-situation-report-no-3-13-october-28-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "a70542193721",
-    "title_en": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-    "title_ar": "",
-    "excerpt_en": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-29T07:39:20+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
     "credibility": "medium"
   },
   {
