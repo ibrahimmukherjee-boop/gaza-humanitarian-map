@@ -1,5 +1,76 @@
 [
   {
+    "id": "85bf827ff9c3",
+    "title_en": "Today's top news: Sudan, Ethiopia, Occupied Palestinian Territory, Yemen",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Sudan, Ethiopia, Occupied Palestinian Territory, Yemen</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--ty",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-29T18:10:53+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "5ffcbc30de5d",
+    "title_en": "Venezuela: Humanitarian Response - Who does what, where, when and for whom? (As of 30 November 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/47/11/47116d12-68d",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-29T16:39:17+00:00",
+    "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-humanitarian-response-who-does-what-where-when-and-whom-30-november-2026",
+    "tags": [
+      "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "5ac179a26953",
+    "title_en": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/ce/82ce27a1-0c38-4f84-9d26-2f762ff4034d.png\" /></p>\n                       ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-29T14:14:32+00:00",
+    "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "353e64d58558",
+    "title_en": "Kenya: Moyale Emergency: Inter-Agency Education Rapid Assessment",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Sources: Government of Kenya, UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/90/e4904070-781b-5cc8-a523-bdab",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-29T14:03:10+00:00",
+    "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "cec2a47eb257",
     "title_en": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
     "title_ar": "",
@@ -35,14 +106,14 @@
     "credibility": "high"
   },
   {
-    "id": "a0c09bb650d3",
+    "id": "038dbf011668",
     "title_en": "Cameroon: NWSW MSNA 2026 Child Protection Snapshot",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Sources: Child Protection Area of Responsibility, IMPACT Initiatives, REACH Initiative, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbn",
+    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Sources: Child Protection Area of Responsibility, IMPACT Initiatives, REACH Initiative, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.i",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-29T12:43:45+00:00",
-    "url": "https://reliefweb.int/report/cameroon/nwsw-msna-2026-child-protection-snapshot",
+    "url": "https://reliefweb.int/report/cameroon/cameroon-nwsw-msna-2026-child-protection-snapshot",
     "tags": [
       "humanitarian"
     ],
