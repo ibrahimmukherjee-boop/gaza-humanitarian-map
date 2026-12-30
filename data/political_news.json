@@ -1,5 +1,18 @@
 [
   {
+    "id": "6e793edfec53",
+    "title_en": "Israel joining UNICEF board despite killing more than 20,000 children",
+    "title_ar": "",
+    "excerpt_en": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2026-12-30T13:56:46+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "62e76d8f7ade",
     "title_en": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
     "title_ar": "",
@@ -75,19 +88,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-30T09:16:55+00:00",
     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "d9a0bfd5d31b",
-    "title_en": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-    "title_ar": "",
-    "excerpt_en": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-30T08:56:02+00:00",
-    "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -218,19 +218,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-04T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-    "credibility": "high"
-  },
-  {
-    "id": "c6edbb65c9ee",
-    "title_en": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-    "title_ar": "",
-    "excerpt_en": "A five-year-old boy reportedly drowned in floodwater&nbsp;in Gaza&nbsp;as&nbsp;winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.&nbsp;",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-03T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
     "credibility": "high"
   },
   {
