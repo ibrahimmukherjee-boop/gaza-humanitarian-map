@@ -13,19 +13,6 @@
     "credibility": "medium"
   },
   {
-    "id": "8b71f89e1a87",
-    "title_en": "Palestinian-American father held in Israel’s Ofer prison without charge",
-    "title_ar": "",
-    "excerpt_en": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-29T23:12:08+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "b28ca18f17da",
     "title_en": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
     "title_ar": "",
@@ -49,45 +36,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-29T16:39:17+00:00",
     "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-humanitarian-response-who-does-what-where-when-and-whom-30-november-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "5ac179a26953",
-    "title_en": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/ce/82ce27a1-0c38-4f84-9d26-2f762ff4034d",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "diplomatic",
-    "timestamp": "2026-12-29T14:14:32+00:00",
-    "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "353e64d58558",
-    "title_en": "Kenya: Moyale Emergency: Inter-Agency Education Rapid Assessment",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Kenya, Ethiopia</div>\n                                      <div class=\"tag source\">Sources: Government of Kenya, UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/90/e4904070-781b-5cc8-a523-bdab",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2026-12-29T14:03:10+00:00",
-    "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment",
-    "credibility": "medium"
-  },
-  {
-    "id": "cec2a47eb257",
-    "title_en": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: World, Nigeria, occupied Palestinian territory, Somalia, South Sudan, Sudan, Yemen</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-29T13:47:05+00:00",
-    "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
     "credibility": "medium"
   },
   {
