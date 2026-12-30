@@ -1,5 +1,23 @@
 [
   {
+    "id": "0922b62560e3",
+    "title_en": "Poland: Protection Sector meeting - Meeting Minutes (30 October 2026) [EN/PL]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Poland</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/93/c9/93c9f4b5-8469-56e5-8694-688f0dd0854f.png\" /></p>\n            ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-29T23:14:02+00:00",
+    "url": "https://reliefweb.int/report/poland/poland-protection-sector-meeting-meeting-minutes-30-october-2026-enpl",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "b28ca18f17da",
     "title_en": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
     "title_ar": "",
@@ -55,7 +73,7 @@
     "id": "5ac179a26953",
     "title_en": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/ce/82ce27a1-0c38-4f84-9d26-2f762ff4034d.png\" /></p>\n                       ",
+    "excerpt_en": "<div class=\"tag country\">Country: Mozambique</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/ce/82ce27a1-0c38-4f84-9d26-2f762ff4034d",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "timestamp": "2026-12-29T14:14:32+00:00",
@@ -98,40 +116,6 @@
     "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
     "tags": [
       "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "26d82611e113",
-    "title_en": "oPt: Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: International Federation of Red Cross and Red Crescent Societies</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/pre",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-29T12:51:05+00:00",
-    "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "038dbf011668",
-    "title_en": "Cameroon: NWSW MSNA 2026 Child Protection Snapshot",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Sources: Child Protection Area of Responsibility, IMPACT Initiatives, REACH Initiative, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.i",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-29T12:43:45+00:00",
-    "url": "https://reliefweb.int/report/cameroon/cameroon-nwsw-msna-2026-child-protection-snapshot",
-    "tags": [
       "humanitarian"
     ],
     "location_tags": [
