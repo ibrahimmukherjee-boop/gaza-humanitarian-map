@@ -1,13 +1,13 @@
 [
   {
-    "id": "bf08ad3cda01",
-    "title_en": "WFP Sri Lanka Country Brief, December 2026",
+    "id": "dcf0c9cc3cdb",
+    "title_en": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Sri Lanka</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/79/b3/79b3ac44-fb4a-4fc6-a137-c6a0ce83a445.png\" /></p>\n                        <p>Please refer to the attached fi",
+    "excerpt_en": "<div class=\"tag country\">Country: Bangladesh</div>\n                                      <div class=\"tag source\">Source: Qatar Red Crescent Society</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png\" /></",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-30T08:12:30+00:00",
-    "url": "https://reliefweb.int/report/sri-lanka/wfp-sri-lanka-country-brief-december-2026",
+    "timestamp": "2026-12-30T11:59:51+00:00",
+    "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
     "tags": [
       "aid",
       "humanitarian"
@@ -18,16 +18,15 @@
     "credibility": "high"
   },
   {
-    "id": "0922b62560e3",
-    "title_en": "Poland: Protection Sector meeting - Meeting Minutes (30 October 2026) [EN/PL]",
+    "id": "dc95b8eb660f",
+    "title_en": "Cameroon Humanitarian Update - December 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Poland</div>\n                                      <div class=\"tag source\">Source: UN High Commissioner for Refugees</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/93/c9/93c9f4b5-8469-56e5-8694-688f0dd0854f.png\" /></p>\n            ",
+    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.p",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-29T23:14:02+00:00",
-    "url": "https://reliefweb.int/report/poland/poland-protection-sector-meeting-meeting-minutes-30-october-2026-enpl",
+    "timestamp": "2026-12-30T11:35:14+00:00",
+    "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
     "tags": [
-      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -36,14 +35,32 @@
     "credibility": "high"
   },
   {
-    "id": "b28ca18f17da",
-    "title_en": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
+    "id": "79f7725b943a",
+    "title_en": "WFP Haiti Country Brief, December 2026",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Syrian Arab Republic</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/29/96/2996e4fc-8128-4a92-b149-d9",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d2/12/d2128df5-dc23-487c-b0e7-d65a8ce98f28.png\" /></p>\n                        <p",
     "excerpt_ar": "",
     "source": "ReliefWeb",
-    "timestamp": "2026-12-29T19:53:06+00:00",
-    "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar",
+    "timestamp": "2026-12-30T11:12:43+00:00",
+    "url": "https://reliefweb.int/report/haiti/wfp-haiti-country-brief-december-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "b35dacf81456",
+    "title_en": "Central African Republic: Situation Report No. 100, as of 29 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Central African Republic</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/35/9a/359a855e-e0cd-4ff4-849",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T10:39:04+00:00",
+    "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-100-29-december-2026",
     "tags": [
       "humanitarian"
     ],
@@ -70,14 +87,14 @@
     "credibility": "high"
   },
   {
-    "id": "5ffcbc30de5d",
-    "title_en": "Venezuela: Humanitarian Response - Who does what, where, when and for whom? (As of 30 November 2026)",
+    "id": "68dac4ff640b",
+    "title_en": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/47/11/47116d12-68d",
+    "excerpt_en": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;",
     "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-29T16:39:17+00:00",
-    "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-humanitarian-response-who-does-what-where-when-and-whom-30-november-2026",
+    "source": "UN News",
+    "timestamp": "2026-12-29T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
     "tags": [
       "health",
       "humanitarian"
@@ -223,24 +240,6 @@
       "Gaza Strip"
     ],
     "credibility": "high"
-  },
-  {
-    "id": "f59829325cb2",
-    "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "title_ar": "",
-    "excerpt_en": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "timestamp": "2026-12-21T22:44:35+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "health",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "medium"
   },
   {
     "id": "8fe1fdbe0ce7",
