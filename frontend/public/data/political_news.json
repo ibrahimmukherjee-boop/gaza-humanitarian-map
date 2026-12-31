@@ -1,5 +1,18 @@
 [
   {
+    "id": "6e4242c4e2d4",
+    "title_en": "Israeli president condemns racism after attacks on Palestinian citizens",
+    "title_ar": "",
+    "excerpt_en": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2026-12-30T23:29:19+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "effca5eb3af4",
     "title_en": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
     "title_ar": "",
@@ -39,10 +52,23 @@
     "credibility": "medium"
   },
   {
+    "id": "da7e66d0e06e",
+    "title_en": "Mexico: Protection Monitoring (July – September 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Mexico, Cuba, El Salvador, Haiti, Honduras, Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Sources: UN Children's Fund, UN High Commissioner for Refugees, World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sit",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-30T19:03:33+00:00",
+    "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
+    "credibility": "medium"
+  },
+  {
     "id": "9a7701bad662",
     "title_en": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
     "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Paraguay, Argentina, Barbados, Bolivia (Plurinational State of), Brazil, Dominica, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Peru, Saint Lucia</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                   ",
+    "excerpt_en": "<div class=\"tag country\">Countries: Paraguay, Argentina, Barbados, Bolivia (Plurinational State of), Brazil, Dominica, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Peru, Saint Lucia, Trinidad and Tobago</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                              ",
     "excerpt_ar": "",
     "source": "ReliefWeb",
     "source_region": "international",

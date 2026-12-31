@@ -1,5 +1,144 @@
 [
   {
+    "id": "da7e66d0e06e",
+    "title_en": "Mexico: Protection Monitoring (July – September 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Mexico, Cuba, El Salvador, Haiti, Honduras, Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Sources: UN Children's Fund, UN High Commissioner for Refugees, World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sit",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T19:03:33+00:00",
+    "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "de1939607302",
+    "title_en": "Today's top news: Sudan, Ukraine, Occupied Palestinian Territory, Yemen",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Sudan, Ukraine, Occupied Palestinian Territory, Yemen</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--typ",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-30T18:09:10+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "9a7701bad662",
+    "title_en": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Countries: Paraguay, Argentina, Barbados, Bolivia (Plurinational State of), Brazil, Dominica, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Peru, Saint Lucia, Trinidad and Tobago</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                              ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T17:02:40+00:00",
+    "url": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "dcf0c9cc3cdb",
+    "title_en": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Bangladesh</div>\n                                      <div class=\"tag source\">Source: Qatar Red Crescent Society</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png\" /></",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T11:59:51+00:00",
+    "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "dc95b8eb660f",
+    "title_en": "Cameroon Humanitarian Update - December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Cameroon</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.p",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T11:35:14+00:00",
+    "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "79f7725b943a",
+    "title_en": "WFP Haiti Country Brief, December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d2/12/d2128df5-dc23-487c-b0e7-d65a8ce98f28.png\" /></p>\n                        <p",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T11:12:43+00:00",
+    "url": "https://reliefweb.int/report/haiti/wfp-haiti-country-brief-december-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "b35dacf81456",
+    "title_en": "Central African Republic: Situation Report No. 100, as of 29 December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Central African Republic</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/35/9a/359a855e-e0cd-4ff4-849",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-30T10:39:04+00:00",
+    "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-100-29-december-2026",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "85bf827ff9c3",
+    "title_en": "Today's top news: Sudan, Ethiopia, Occupied Palestinian Territory, Yemen",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Sudan, Ethiopia, Occupied Palestinian Territory, Yemen</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--ty",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-29T18:10:53+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "68dac4ff640b",
     "title_en": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
     "title_ar": "",
@@ -10,6 +149,23 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
     "tags": [
       "health",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "124eb93fad53",
+    "title_en": "Today's top news: Sudan, Ukraine, Yemen, Occupied Palestinian Territory",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Sudan, Ukraine, Yemen, Occupied Palestinian Territory</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--typ",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-28T17:17:07+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+    "tags": [
       "humanitarian"
     ],
     "location_tags": [
@@ -43,6 +199,40 @@
     "source": "UN News",
     "timestamp": "2026-12-25T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "b068f7817783",
+    "title_en": "Today's top news: Yemen, Occupied Palestinian Territory",
+    "title_ar": "",
+    "excerpt_en": "<span>Today's top news: Yemen, Occupied Palestinian Territory</span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--type-image field--l",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-24T18:15:39+00:00",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "fa4117fa9f15",
+    "title_en": "Southern and Eastern Africa: Why humanitarian funding alone is not enough",
+    "title_ar": "",
+    "excerpt_en": "<span>Southern and Eastern Africa: Why humanitarian funding alone is not enough </span>\n\n            <div class=\"field field--name-field-story-image field--type-entity-reference field--label-hidden field__item\"><article class=\"media media--type-image media--view-mode-media-library\">\n      <div class=\"js-media-library-item-preview\">\n      \n            <div class=\"field field--name-thumbnail field--",
+    "excerpt_ar": "",
+    "source": "OCHA",
+    "timestamp": "2026-12-24T08:52:48+00:00",
+    "url": "https://www.unocha.org/news/southern-and-eastern-africa-why-humanitarian-funding-alone-not-enough",
     "tags": [
       "humanitarian"
     ],
