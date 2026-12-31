@@ -1,5 +1,23 @@
 [
   {
+    "id": "dd4402cda893",
+    "title_en": "WFP Ethiopia Country Brief December 2026",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/ec/d7ec9130-0ae7-4583-91ba-50204eb4062e.png\" /></p>\n     ",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-31T08:24:35+00:00",
+    "url": "https://reliefweb.int/report/ethiopia/wfp-ethiopia-country-brief-december-2026",
+    "tags": [
+      "aid",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "da7e66d0e06e",
     "title_en": "Mexico: Protection Monitoring (July – September 2026)",
     "title_ar": "",
@@ -44,24 +62,6 @@
     "timestamp": "2026-12-30T17:02:40+00:00",
     "url": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "dcf0c9cc3cdb",
-    "title_en": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Bangladesh</div>\n                                      <div class=\"tag source\">Source: Qatar Red Crescent Society</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png\" /></",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-30T11:59:51+00:00",
-    "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
