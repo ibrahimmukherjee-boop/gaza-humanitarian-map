@@ -1,5 +1,23 @@
 [
   {
+    "id": "81e264754b48",
+    "title_en": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: Haiti</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f2/95/f2959ae4-5b88-4c62-a084-bd5f9ea7cfb0.png\"",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-31T17:44:14+00:00",
+    "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
+    "tags": [
+      "displacement",
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "4ad62ace5582",
     "title_en": "Pakistan: Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh",
     "title_ar": "",
@@ -165,24 +183,6 @@
     "timestamp": "2026-12-31T10:03:07+00:00",
     "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
     "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "dd4402cda893",
-    "title_en": "WFP Ethiopia Country Brief December 2026",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Country: Ethiopia</div>\n                                      <div class=\"tag source\">Source: World Food Programme</div>\n                                                                                                <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/ec/d7ec9130-0ae7-4583-91ba-50204eb4062e.png\" /></p>\n     ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-31T08:24:35+00:00",
-    "url": "https://reliefweb.int/report/ethiopia/wfp-ethiopia-country-brief-december-2026",
-    "tags": [
-      "aid",
       "humanitarian"
     ],
     "location_tags": [
