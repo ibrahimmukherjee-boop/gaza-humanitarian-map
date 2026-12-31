@@ -1,5 +1,22 @@
 [
   {
+    "id": "fff450b84d8e",
+    "title_en": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
+    "title_ar": "",
+    "excerpt_en": "<div class=\"tag country\">Country: occupied Palestinian territory</div>\n                                      <div class=\"tag source\">Source: Emergency Telecommunications Cluster</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c",
+    "excerpt_ar": "",
+    "source": "ReliefWeb",
+    "timestamp": "2026-12-31T10:03:07+00:00",
+    "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
+    "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
     "id": "dd4402cda893",
     "title_en": "WFP Ethiopia Country Brief December 2026",
     "title_ar": "",
@@ -18,24 +35,6 @@
     "credibility": "high"
   },
   {
-    "id": "da7e66d0e06e",
-    "title_en": "Mexico: Protection Monitoring (July – September 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Mexico, Cuba, El Salvador, Haiti, Honduras, Venezuela (Bolivarian Republic of)</div>\n                                      <div class=\"tag source\">Sources: UN Children's Fund, UN High Commissioner for Refugees, World Food Programme</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sit",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-30T19:03:33+00:00",
-    "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
-    "tags": [
-      "aid",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
     "id": "de1939607302",
     "title_en": "Today's top news: Sudan, Ukraine, Occupied Palestinian Territory, Yemen",
     "title_ar": "",
@@ -44,23 +43,6 @@
     "source": "OCHA",
     "timestamp": "2026-12-30T18:09:10+00:00",
     "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
-    "tags": [
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "9a7701bad662",
-    "title_en": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
-    "title_ar": "",
-    "excerpt_en": "<div class=\"tag country\">Countries: Paraguay, Argentina, Barbados, Bolivia (Plurinational State of), Brazil, Dominica, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Peru, Saint Lucia, Trinidad and Tobago</div>\n                                      <div class=\"tag source\">Source: UN Office for the Coordination of Humanitarian Affairs</div>\n                                              ",
-    "excerpt_ar": "",
-    "source": "ReliefWeb",
-    "timestamp": "2026-12-30T17:02:40+00:00",
-    "url": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026",
     "tags": [
       "humanitarian"
     ],
