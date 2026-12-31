@@ -1,5 +1,18 @@
 [
   {
+    "id": "73e9af4fc142",
+    "title_en": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+    "title_ar": "",
+    "excerpt_en": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-31T19:25:01+00:00",
+    "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "81e264754b48",
     "title_en": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
     "title_ar": "",
@@ -23,19 +36,6 @@
     "statement_type": "military_announcement",
     "timestamp": "2026-12-31T17:06:28+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "cd0c756d5454",
-    "title_en": "Palestinian-American detained by Israel on hunger strike, says family",
-    "title_ar": "",
-    "excerpt_en": "Hatem Mohtaseb&#039;s family have had no contact with him since Sunday and say they have been left in the dark.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2026-12-31T15:44:30+00:00",
-    "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
     "credibility": "medium"
   },
   {
@@ -88,19 +88,6 @@
     "statement_type": "diplomatic",
     "timestamp": "2026-12-31T12:41:21+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
-    "credibility": "medium"
-  },
-  {
-    "id": "0f8430749be6",
-    "title_en": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-    "title_ar": "",
-    "excerpt_en": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel&#039;s genocidal war on Gaza.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-31T12:29:02+00:00",
-    "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
     "credibility": "medium"
   },
   {
