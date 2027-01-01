@@ -1,9 +1,9 @@
 [
   {
     "id": "4826bd4badbb",
-    "title_en": "Israeli attacks in Gaza kill 14, including two children",
+    "title_en": "Israeli attacks in Gaza kill 15, including two children",
     "title_ar": "",
-    "excerpt_en": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+    "excerpt_en": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
     "excerpt_ar": "",
     "source": "Al Jazeera",
     "source_region": "international",
@@ -23,19 +23,6 @@
     "statement_type": "media_report",
     "timestamp": "2027-01-01T07:10:41+00:00",
     "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "9479c0ec532b",
-    "title_en": "Gaza families live in dire conditions as world ushers in New Year",
-    "title_ar": "",
-    "excerpt_en": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2027-01-01T02:45:44+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
     "credibility": "medium"
   },
   {
