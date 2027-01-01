@@ -1,5 +1,18 @@
 [
   {
+    "id": "7d7192c04cf7",
+    "title_en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "title_ar": "",
+    "excerpt_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2027-01-01T22:20:53+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "credibility": "high"
+  },
+  {
     "id": "c842ab1a7816",
     "title_en": "Two Palestinian children injured during Israeli settler attack in West Bank",
     "title_ar": "",
@@ -10,32 +23,6 @@
     "statement_type": "media_report",
     "timestamp": "2027-01-01T17:06:40+00:00",
     "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "7d7192c04cf7",
-    "title_en": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-    "title_ar": "",
-    "excerpt_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "source_region": "international",
-    "statement_type": "official_statement",
-    "timestamp": "2027-01-01T16:22:45+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "credibility": "high"
-  },
-  {
-    "id": "ff88722adc41",
-    "title_en": "Tens of thousands rally in Istanbul in support of Palestine",
-    "title_ar": "",
-    "excerpt_en": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2027-01-01T15:14:24+00:00",
-    "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
     "credibility": "medium"
   },
   {
