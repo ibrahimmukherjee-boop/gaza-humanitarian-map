@@ -1,5 +1,44 @@
 [
   {
+    "id": "c842ab1a7816",
+    "title_en": "Two Palestinian children injured during Israeli settler attack in West Bank",
+    "title_ar": "",
+    "excerpt_en": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2027-01-01T17:06:40+00:00",
+    "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "7d7192c04cf7",
+    "title_en": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "title_ar": "",
+    "excerpt_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "excerpt_ar": "",
+    "source": "BBC Middle East",
+    "source_region": "international",
+    "statement_type": "official_statement",
+    "timestamp": "2027-01-01T16:22:45+00:00",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "credibility": "high"
+  },
+  {
+    "id": "ff88722adc41",
+    "title_en": "Tens of thousands rally in Istanbul in support of Palestine",
+    "title_ar": "",
+    "excerpt_en": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2027-01-01T15:14:24+00:00",
+    "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "05eacd942e2b",
     "title_en": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
     "title_ar": "",
@@ -11,32 +50,6 @@
     "timestamp": "2027-01-01T13:54:17+00:00",
     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
     "credibility": "medium"
-  },
-  {
-    "id": "eb31724b914e",
-    "title_en": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-    "title_ar": "",
-    "excerpt_en": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2027-01-01T12:54:02+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "7d7192c04cf7",
-    "title_en": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-    "title_ar": "",
-    "excerpt_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2027-01-01T11:03:29+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "credibility": "high"
   },
   {
     "id": "81e264754b48",
@@ -102,6 +115,19 @@
     "timestamp": "2026-12-31T12:41:21+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
     "credibility": "medium"
+  },
+  {
+    "id": "b46b7b316377",
+    "title_en": "Gaza and West Bank: Palestinians still facing death and violence",
+    "title_ar": "",
+    "excerpt_en": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "source_region": "international",
+    "statement_type": "diplomatic",
+    "timestamp": "2026-12-31T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+    "credibility": "high"
   },
   {
     "id": "b5fe3d747037",
@@ -283,19 +309,6 @@
     "statement_type": "military_announcement",
     "timestamp": "2026-12-07T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-    "credibility": "high"
-  },
-  {
-    "id": "51a7ccc4f4e6",
-    "title_en": "Gaza: Suspected meningitis cases quadruple",
-    "title_ar": "",
-    "excerpt_en": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-04T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
     "credibility": "high"
   },
   {

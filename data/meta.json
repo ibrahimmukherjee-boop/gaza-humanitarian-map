@@ -1,5 +1,9 @@
 {
-  "last_updated": "2027-01-01T15:59:48.892747+00:00",
+  "last_updated": "2027-01-01T18:12:30.413514+00:00",
+  "refresh_heartbeat": "2027-01-01T18:12:30.413514+00:00",
+  "news_last_updated": "2027-01-01T18:12:30.413514+00:00",
+  "political_last_updated": "2027-01-01T18:12:30.413514+00:00",
+  "latest_headline_at": "2027-01-01T16:22:45+00:00",
   "sources": [
     "OpenStreetMap",
     "ReliefWeb",
