@@ -1,12 +1,12 @@
 [
   {
     "id": "7d7192c04cf7",
-    "title_en": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "title_en": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
     "title_ar": "",
     "excerpt_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
     "excerpt_ar": "",
     "source": "BBC Middle East",
-    "timestamp": "2027-01-01T11:03:29+00:00",
+    "timestamp": "2027-01-01T15:39:51+00:00",
     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
     "tags": [
       "humanitarian"
@@ -112,6 +112,24 @@
     "timestamp": "2026-12-31T12:41:21+00:00",
     "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
     "tags": [
+      "humanitarian"
+    ],
+    "location_tags": [
+      "Gaza Strip"
+    ],
+    "credibility": "high"
+  },
+  {
+    "id": "b46b7b316377",
+    "title_en": "Gaza and West Bank: Palestinians still facing death and violence",
+    "title_ar": "",
+    "excerpt_en": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+    "excerpt_ar": "",
+    "source": "UN News",
+    "timestamp": "2026-12-31T12:00:00+00:00",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+    "tags": [
+      "displacement",
       "humanitarian"
     ],
     "location_tags": [
@@ -443,24 +461,6 @@
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
     "tags": [
       "displacement",
-      "humanitarian"
-    ],
-    "location_tags": [
-      "Gaza Strip"
-    ],
-    "credibility": "high"
-  },
-  {
-    "id": "51a7ccc4f4e6",
-    "title_en": "Gaza: Suspected meningitis cases quadruple",
-    "title_ar": "",
-    "excerpt_en": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
-    "excerpt_ar": "",
-    "source": "UN News",
-    "timestamp": "2026-12-04T12:00:00+00:00",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-    "tags": [
-      "health",
       "humanitarian"
     ],
     "location_tags": [
