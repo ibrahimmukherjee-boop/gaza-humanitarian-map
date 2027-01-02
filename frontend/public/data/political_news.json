@@ -1,5 +1,31 @@
 [
   {
+    "id": "54142f85087a",
+    "title_en": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+    "title_ar": "",
+    "excerpt_en": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "media_report",
+    "timestamp": "2027-01-02T14:29:26+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
+    "id": "1d9e579a279b",
+    "title_en": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+    "title_ar": "",
+    "excerpt_en": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+    "excerpt_ar": "",
+    "source": "Al Jazeera",
+    "source_region": "international",
+    "statement_type": "military_announcement",
+    "timestamp": "2027-01-02T13:24:32+00:00",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+    "credibility": "medium"
+  },
+  {
     "id": "7d7192c04cf7",
     "title_en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "title_ar": "",
