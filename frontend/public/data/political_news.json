@@ -1,44 +1,5 @@
 [
   {
-    "id": "70aae31e036d",
-    "title_en": "Falling Iranian missile debris kills several across the Middle East",
-    "title_ar": "",
-    "excerpt_en": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2027-01-02T15:08:54+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "f5e31f7670a5",
-    "title_en": "Israeli strike on vehicle in Gaza City kills two Palestinian",
-    "title_ar": "",
-    "excerpt_en": "An Israeli strike targeted a vehicle at the al-Sina&#039;a intersection in western Gaza City. Palestinian media reported.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "military_announcement",
-    "timestamp": "2027-01-02T14:48:11+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
-    "id": "54142f85087a",
-    "title_en": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-    "title_ar": "",
-    "excerpt_en": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
-    "excerpt_ar": "",
-    "source": "Al Jazeera",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2027-01-02T14:29:26+00:00",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
-    "credibility": "medium"
-  },
-  {
     "id": "7d7192c04cf7",
     "title_en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "title_ar": "",
