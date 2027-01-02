@@ -271,18 +271,5 @@
     "timestamp": "2026-12-07T12:00:00+00:00",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
     "credibility": "high"
-  },
-  {
-    "id": "13b0ba75607b",
-    "title_en": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-    "title_ar": "",
-    "excerpt_en": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-    "excerpt_ar": "",
-    "source": "BBC Middle East",
-    "source_region": "international",
-    "statement_type": "media_report",
-    "timestamp": "2026-12-01T06:12:20+00:00",
-    "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-    "credibility": "high"
   }
 ]
